@@ -1,6 +1,6 @@
 {
-  "versionCode": 109,
-  "versionName": "0.3.88",
-  "notes": "把 17 个布局与菜单里 85 条中文硬编码文案搬进 strings.xml，界面文案统一走资源，后续改文案和做多语言不用再逐页找。",
+  "versionCode": 110,
+  "versionName": "0.3.89",
+  "notes": "按最近运行/最常用排序时一次读完整个运行统计表，不再每条规则各查两次 SharedPreferences；补 1 个快照单测。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
