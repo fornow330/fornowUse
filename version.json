@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "0.3.86",
-  "notes": "悬浮球与悬浮面板 inflate 传入父容器，提前解析布局参数，消除 InflateParams 警告。",
+  "versionCode": 108,
+  "versionName": "0.3.87",
+  "notes": "通知汇总发完后释放 Context；长任务手动停止后释放 Context；核对服务单例、条件中心、通知中心的静态 Context 均在停止时清理，并补上防误报声明。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
