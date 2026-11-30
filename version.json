@@ -1,6 +1,6 @@
 {
-  "versionCode": 104,
-  "versionName": "0.3.83",
-  "notes": "应用选择弹窗的搜索框改为停顿 120ms 再筛选，输入过程中不再每敲一个字就清空并重建整张应用列表；弹窗关闭时移除未执行的筛选任务。",
+  "versionCode": 105,
+  "versionName": "0.3.84",
+  "notes": "规则列表、脚本列表、脚本步骤列表开启固定尺寸与 12 个 item 视图缓存，滚动和刷新时少做重复测量与反复 inflate。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
