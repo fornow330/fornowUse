@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "0.3.82",
-  "notes": "悬浮窗进度条已有气泡时不再每次刷新都跨进程查询悬浮窗权限；通知权限未授予时直接跳过规则完成通知，不再为空通知挂 10 秒 Handler。",
+  "versionCode": 104,
+  "versionName": "0.3.83",
+  "notes": "应用选择弹窗的搜索框改为停顿 120ms 再筛选，输入过程中不再每敲一个字就清空并重建整张应用列表；弹窗关闭时移除未执行的筛选任务。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
