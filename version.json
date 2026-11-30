@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "0.3.84",
-  "notes": "规则列表、脚本列表、脚本步骤列表开启固定尺寸与 12 个 item 视图缓存，滚动和刷新时少做重复测量与反复 inflate。",
+  "versionCode": 106,
+  "versionName": "0.3.85",
+  "notes": "录制浮层、弹窗拖拽把手、弹窗点外关闭补 performClick；日志页触摸复制补无障碍点击声明，自动化/读屏点按能正常识别。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
