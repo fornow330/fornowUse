@@ -1,6 +1,6 @@
 {
-  "versionCode": 102,
-  "versionName": "0.3.81",
-  "notes": "录制步数标题改为完全由 onRecorded 回调更新，删掉每秒轮询；日志内存队列从 ArrayList 换成双端队列，满 300 行后 O(1) 丢弃队首，不再每次搬 300 个引用；悬浮球、日志条、录制浮层补 performClick，改善无障碍点击反馈；Lint 从 178 条降到 175 条，ClickableViewAccessibility 从 8 条降到 5 条。",
+  "versionCode": 103,
+  "versionName": "0.3.82",
+  "notes": "悬浮窗进度条已有气泡时不再每次刷新都跨进程查询悬浮窗权限；通知权限未授予时直接跳过规则完成通知，不再为空通知挂 10 秒 Handler。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
