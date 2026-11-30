@@ -1,6 +1,6 @@
 {
-  "versionCode": 106,
-  "versionName": "0.3.85",
-  "notes": "录制浮层、弹窗拖拽把手、弹窗点外关闭补 performClick；日志页触摸复制补无障碍点击声明，自动化/读屏点按能正常识别。",
+  "versionCode": 107,
+  "versionName": "0.3.86",
+  "notes": "悬浮球与悬浮面板 inflate 传入父容器，提前解析布局参数，消除 InflateParams 警告。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
