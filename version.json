@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "0.3.89",
-  "notes": "按最近运行/最常用排序时一次读完整个运行统计表，不再每条规则各查两次 SharedPreferences；补 1 个快照单测。",
+  "versionCode": 111,
+  "versionName": "0.3.90",
+  "notes": "把列表步数、脚本目标、规则副标题、空列表提示、分段标题、脚本元信息、选择计数、权限摘要、长任务状态等 29 处 setText 拼接改为字符串资源占位符。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
