@@ -1,6 +1,6 @@
 {
-  "versionCode": 111,
-  "versionName": "0.3.90",
-  "notes": "把列表步数、脚本目标、规则副标题、空列表提示、分段标题、脚本元信息、选择计数、权限摘要、长任务状态等 29 处 setText 拼接改为字符串资源占位符。",
+  "versionCode": 112,
+  "versionName": "0.3.91",
+  "notes": "剩余 16 条符号/标签硬编码文案收进 strings.xml；悬浮球进度条在权限被收回、View 脱离窗口时自动重建，不再往看不见的控件写状态；Lint 从 175 条降到 31 条，HardcodedText、SetTextI18n、StaticFieldLeak、ClickableViewAccessibility 清零。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
