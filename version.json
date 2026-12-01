@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "0.4.07",
-  "notes": "App 启动时在 IO 线程恢复 AI 长操作排队任务；空队列文件自动清理，不再每次启动读出 0 条恢复记录。",
+  "versionCode": 129,
+  "versionName": "0.4.08",
+  "notes": "每次回到首页都同步桌面动态快捷方式：规则改名、停用、删除或新建后立即反映，不再等下次冷启动。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
