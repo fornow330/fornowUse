@@ -1,6 +1,6 @@
 {
-  "versionCode": 144,
-  "versionName": "0.4.23",
-  "notes": "规则历史回滚改用 lifecycleScope + IO，页面销毁时自动取消，不再用裸 Thread 持 Activity；失败提示写明存储原因。",
+  "versionCode": 145,
+  "versionName": "0.4.24",
+  "notes": "首页手动执行和桌面快捷方式启动失败时给出原因提示（规则停用或系统拒绝后台服务），不再点了没反应。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
