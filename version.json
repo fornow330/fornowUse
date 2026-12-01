@@ -1,6 +1,6 @@
 {
-  "versionCode": 141,
-  "versionName": "0.4.20",
-  "notes": "RuleStore.save 在落盘失败时返回空；规则编辑页和新建规则不再先提示成功，失败会留在原地并提示重试。",
+  "versionCode": 142,
+  "versionName": "0.4.21",
+  "notes": "首页模板创建、AI 规则保存、导入、重命名、复制统一走保存结果检查；落盘失败会提示并停在原操作，不再显示成功提示。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
