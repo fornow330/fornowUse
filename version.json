@@ -1,6 +1,6 @@
 {
-  "versionCode": 137,
-  "versionName": "0.4.16",
-  "notes": "云模板更新时只解析一次 JSON，校验、写盘、日志和返回值共用结果。",
+  "versionCode": 138,
+  "versionName": "0.4.17",
+  "notes": "首页规则列表开启稳定 ID，DiffUtil 增删移动时复用已绑定卡片，减少滚动和搜索时的重复创建。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
