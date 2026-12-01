@@ -1,6 +1,6 @@
 {
-  "versionCode": 124,
-  "versionName": "0.4.03",
-  "notes": "规则和脚本在缓存未命中、从磁盘读到后回填进程内缓存，同一规则再次触发/打开时不再重复反序列化。",
+  "versionCode": 125,
+  "versionName": "0.4.04",
+  "notes": "首页没有规则时不再每次 onResume 都提交一遍空列表，只在真正清空时刷新一次。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
