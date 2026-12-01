@@ -1,6 +1,6 @@
 {
-  "versionCode": 143,
-  "versionName": "0.4.22",
-  "notes": "脚本库新建、重命名、复制和 AI 轨迹存规则都检查落盘结果；失败会提示并停止后续跳转，不再假报成功。",
+  "versionCode": 144,
+  "versionName": "0.4.23",
+  "notes": "规则历史回滚改用 lifecycleScope + IO，页面销毁时自动取消，不再用裸 Thread 持 Activity；失败提示写明存储原因。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
