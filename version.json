@@ -1,6 +1,6 @@
 {
-  "versionCode": 152,
-  "versionName": "0.4.31",
-  "notes": "规则保存改为落盘成功后才生成旧版本历史；保存失败不再留下无效历史快照。",
+  "versionCode": 153,
+  "versionName": "0.4.32",
+  "notes": "录制保存失败返回空并记录日志，悬浮窗提示未写入；规则保存仅在落盘成功后写历史快照，失败不留无效历史。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
