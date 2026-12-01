@@ -1,6 +1,6 @@
 {
-  "versionCode": 135,
-  "versionName": "0.4.14",
-  "notes": "首页动态快捷方式增加签名比对，规则没变时 onResume 不再重复调用系统 ShortcutManager。",
+  "versionCode": 136,
+  "versionName": "0.4.15",
+  "notes": "删除规则时同步清掉触发防抖与任务链防打转记录；移除快捷方式同步函数上不准确的线程注解。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
