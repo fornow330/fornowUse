@@ -1,6 +1,6 @@
 {
-  "versionCode": 123,
-  "versionName": "0.4.02",
-  "notes": "删除规则时同步清掉运行统计；桌面快捷方式在规则删光/停用后同步清空，并即时移除被删规则的快捷方式。",
+  "versionCode": 124,
+  "versionName": "0.4.03",
+  "notes": "规则和脚本在缓存未命中、从磁盘读到后回填进程内缓存，同一规则再次触发/打开时不再重复反序列化。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
