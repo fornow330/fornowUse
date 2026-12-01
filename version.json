@@ -1,6 +1,6 @@
 {
-  "versionCode": 140,
-  "versionName": "0.4.19",
-  "notes": "ScriptStore.save 返回真实落盘结果；脚本编辑器保存失败会提示并留在编辑页，不再先提示“已保存”后丢改动。",
+  "versionCode": 141,
+  "versionName": "0.4.20",
+  "notes": "RuleStore.save 在落盘失败时返回空；规则编辑页和新建规则不再先提示成功，失败会留在原地并提示重试。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
