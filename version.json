@@ -1,6 +1,6 @@
 {
-  "versionCode": 134,
-  "versionName": "0.4.13",
-  "notes": "规则/脚本目录里有损坏 JSON 时在运行日志里写明文件名和原因，不再静默跳过。",
+  "versionCode": 135,
+  "versionName": "0.4.14",
+  "notes": "首页动态快捷方式增加签名比对，规则没变时 onResume 不再重复调用系统 ShortcutManager。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
