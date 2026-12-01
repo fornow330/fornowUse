@@ -1,6 +1,6 @@
 {
-  "versionCode": 146,
-  "versionName": "0.4.25",
-  "notes": "首页守护服务自愈增加 5 秒节流，快速来回切页面时不会重复 startService。",
+  "versionCode": 147,
+  "versionName": "0.4.26",
+  "notes": "模型耗时统计的读改写加同步锁，双通道竞速并发记录时不会互相覆盖。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
