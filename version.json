@@ -1,6 +1,6 @@
 {
-  "versionCode": 133,
-  "versionName": "0.4.12",
-  "notes": "AI 长操作日志只在原本位于底部时跟随滚动，往上翻看历史不再被新日志拉回底部。",
+  "versionCode": 134,
+  "versionName": "0.4.13",
+  "notes": "规则/脚本目录里有损坏 JSON 时在运行日志里写明文件名和原因，不再静默跳过。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
