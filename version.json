@@ -1,6 +1,6 @@
 {
-  "versionCode": 120,
-  "versionName": "0.3.99",
-  "notes": "首页 onResume 刷新先比对搜索词、分组、排序、规则内容与运行统计的指纹，完全没变时跳过过滤、排序和 Diff。",
+  "versionCode": 121,
+  "versionName": "0.4.00",
+  "notes": "桌面快捷方式启动时上报 shortcut used；无障碍配置里 bit30 才生效的截图属性补工具声明；Lint 从 31 条降到 15 条。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
