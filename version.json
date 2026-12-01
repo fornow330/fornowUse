@@ -1,6 +1,6 @@
 {
-  "versionCode": 150,
-  "versionName": "0.4.29",
-  "notes": "RuleStore.delete 返回真实删除结果；首页和规则编辑页删除失败会提示并保留当前页面，不再刷新成已删状态。",
+  "versionCode": 151,
+  "versionName": "0.4.30",
+  "notes": "录制结束保存脚本失败时返回空并记录日志；悬浮窗提示本次录制未写入，不再假报保存成功。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
