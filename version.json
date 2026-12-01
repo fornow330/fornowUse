@@ -1,6 +1,6 @@
 {
-  "versionCode": 118,
-  "versionName": "0.3.97",
-  "notes": "日志页读尾部与等待落盘改到 IO 线程，主线程不再每秒最多等 200ms；同一时间只保留一个读取任务。",
+  "versionCode": 119,
+  "versionName": "0.3.98",
+  "notes": "补 Android 12+ 的数据备份/换机迁移规则，明确排除全部应用数据；同时补 Android 11 及以下的 fullBackupContent 规则。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
