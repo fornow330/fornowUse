@@ -1,6 +1,6 @@
 {
-  "versionCode": 139,
-  "versionName": "0.4.18",
-  "notes": "设置页「测试连接」改用 12 秒连接/读取超时，失败一次就返回，不再按正式调用的 30/75 秒和多轮重试一直转圈。",
+  "versionCode": 140,
+  "versionName": "0.4.19",
+  "notes": "ScriptStore.save 返回真实落盘结果；脚本编辑器保存失败会提示并留在编辑页，不再先提示“已保存”后丢改动。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
