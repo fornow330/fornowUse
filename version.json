@@ -1,6 +1,6 @@
 {
-  "versionCode": 132,
-  "versionName": "0.4.11",
-  "notes": "朗读动作先等 TTS 初始化完成再挂完成回调并开口，短句不再因为 onDone 早于回调注册而被误判为朗读超时。",
+  "versionCode": 133,
+  "versionName": "0.4.12",
+  "notes": "AI 长操作日志只在原本位于底部时跟随滚动，往上翻看历史不再被新日志拉回底部。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
