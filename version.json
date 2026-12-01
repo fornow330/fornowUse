@@ -1,6 +1,6 @@
 {
-  "versionCode": 131,
-  "versionName": "0.4.10",
-  "notes": "漏触发巡检一次发现多条规则时合并成一次 SharedPreferences 提交，减少连续写盘。",
+  "versionCode": 132,
+  "versionName": "0.4.11",
+  "notes": "朗读动作先等 TTS 初始化完成再挂完成回调并开口，短句不再因为 onDone 早于回调注册而被误判为朗读超时。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
