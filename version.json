@@ -1,6 +1,6 @@
 {
-  "versionCode": 116,
-  "versionName": "0.3.95",
-  "notes": "体检页记录权限与服务状态指纹，从别的页面切回来且状态没变时不再重建十几行开关。",
+  "versionCode": 117,
+  "versionName": "0.3.96",
+  "notes": "主题统一窗口底色，9 个页面去掉重复的根布局背景，少画一层全屏背景；页面底色保持同一套浅灰。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
