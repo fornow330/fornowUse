@@ -1,6 +1,6 @@
 {
-  "versionCode": 114,
-  "versionName": "0.3.93",
-  "notes": "旧存储名迁移增加一次性标记，迁移完成后启动不再每次查 10 个旧文件、删 5 个旧通知通道；应用启动时在 IO 线程预读规则与脚本缓存。",
+  "versionCode": 115,
+  "versionName": "0.3.94",
+  "notes": "日志页自动刷新只在用户原本位于底部时跟随滚动；往上翻看旧日志时不再被每秒拽回底部。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
