@@ -1,6 +1,6 @@
 {
-  "versionCode": 130,
-  "versionName": "0.4.09",
-  "notes": "删除规则时一并清理漏触发提醒的 fired/notified 记录，避免 prefs 里留下永久无用的已删规则键。",
+  "versionCode": 131,
+  "versionName": "0.4.10",
+  "notes": "漏触发巡检一次发现多条规则时合并成一次 SharedPreferences 提交，减少连续写盘。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
