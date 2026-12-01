@@ -1,6 +1,6 @@
 {
-  "versionCode": 148,
-  "versionName": "0.4.27",
-  "notes": "规则/脚本删除失败时不清内存缓存并记录日志；界面不再显示已删除、重启后文件又回来。",
+  "versionCode": 149,
+  "versionName": "0.4.28",
+  "notes": "ScriptStore.delete 返回真实删除结果；脚本库批量删除会显示成功数量，文件被占用时不再一律提示全部成功。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
