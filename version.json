@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "0.3.94",
-  "notes": "日志页自动刷新只在用户原本位于底部时跟随滚动；往上翻看旧日志时不再被每秒拽回底部。",
+  "versionCode": 116,
+  "versionName": "0.3.95",
+  "notes": "体检页记录权限与服务状态指纹，从别的页面切回来且状态没变时不再重建十几行开关。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
