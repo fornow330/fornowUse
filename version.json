@@ -1,6 +1,6 @@
 {
-  "versionCode": 122,
-  "versionName": "0.4.01",
-  "notes": "首页、脚本编辑、规则编辑、AI 长操作、设置五页补 adjustResize，软键盘弹出时输入框和底部按钮不再被系统键盘区顶出屏幕。",
+  "versionCode": 123,
+  "versionName": "0.4.02",
+  "notes": "删除规则时同步清掉运行统计；桌面快捷方式在规则删光/停用后同步清空，并即时移除被删规则的快捷方式。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
