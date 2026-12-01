@@ -1,6 +1,6 @@
 {
-  "versionCode": 138,
-  "versionName": "0.4.17",
-  "notes": "首页规则列表开启稳定 ID，DiffUtil 增删移动时复用已绑定卡片，减少滚动和搜索时的重复创建。",
+  "versionCode": 139,
+  "versionName": "0.4.18",
+  "notes": "设置页「测试连接」改用 12 秒连接/读取超时，失败一次就返回，不再按正式调用的 30/75 秒和多轮重试一直转圈。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
