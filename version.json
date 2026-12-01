@@ -1,6 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "0.4.08",
-  "notes": "每次回到首页都同步桌面动态快捷方式：规则改名、停用、删除或新建后立即反映，不再等下次冷启动。",
+  "versionCode": 130,
+  "versionName": "0.4.09",
+  "notes": "删除规则时一并清理漏触发提醒的 fired/notified 记录，避免 prefs 里留下永久无用的已删规则键。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
