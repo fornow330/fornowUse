@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "0.3.91",
-  "notes": "剩余 16 条符号/标签硬编码文案收进 strings.xml；悬浮球进度条在权限被收回、View 脱离窗口时自动重建，不再往看不见的控件写状态；Lint 从 175 条降到 31 条，HardcodedText、SetTextI18n、StaticFieldLeak、ClickableViewAccessibility 清零。",
+  "versionCode": 113,
+  "versionName": "0.3.92",
+  "notes": "四个程序化自定义 View 补 ViewConstructor 说明；脚本列表选择计数补 paddingEnd，新建脚本悬浮按钮补 contentDescription。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
