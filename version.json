@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "0.3.96",
-  "notes": "主题统一窗口底色，9 个页面去掉重复的根布局背景，少画一层全屏背景；页面底色保持同一套浅灰。",
+  "versionCode": 118,
+  "versionName": "0.3.97",
+  "notes": "日志页读尾部与等待落盘改到 IO 线程，主线程不再每秒最多等 200ms；同一时间只保留一个读取任务。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
