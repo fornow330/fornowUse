@@ -1,6 +1,6 @@
 {
-  "versionCode": 113,
-  "versionName": "0.3.92",
-  "notes": "四个程序化自定义 View 补 ViewConstructor 说明；脚本列表选择计数补 paddingEnd，新建脚本悬浮按钮补 contentDescription。",
+  "versionCode": 114,
+  "versionName": "0.3.93",
+  "notes": "旧存储名迁移增加一次性标记，迁移完成后启动不再每次查 10 个旧文件、删 5 个旧通知通道；应用启动时在 IO 线程预读规则与脚本缓存。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
