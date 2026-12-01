@@ -1,6 +1,6 @@
 {
-  "versionCode": 125,
-  "versionName": "0.4.04",
-  "notes": "首页没有规则时不再每次 onResume 都提交一遍空列表，只在真正清空时刷新一次。",
+  "versionCode": 126,
+  "versionName": "0.4.05",
+  "notes": "脚本回放增加 finally 收尾：中途停止、协程取消或异常时也会撤掉接管通知并恢复被隐藏的悬浮球；删掉重复的取消判断。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
