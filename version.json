@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "0.4.05",
-  "notes": "脚本回放增加 finally 收尾：中途停止、协程取消或异常时也会撤掉接管通知并恢复被隐藏的悬浮球；删掉重复的取消判断。",
+  "versionCode": 127,
+  "versionName": "0.4.06",
+  "notes": "规则执行汇总通知直接显示成功/失败条数，多条规则一起跑完时不用逐条点开判断。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
