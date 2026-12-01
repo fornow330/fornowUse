@@ -1,6 +1,6 @@
 {
-  "versionCode": 119,
-  "versionName": "0.3.98",
-  "notes": "补 Android 12+ 的数据备份/换机迁移规则，明确排除全部应用数据；同时补 Android 11 及以下的 fullBackupContent 规则。",
+  "versionCode": 120,
+  "versionName": "0.3.99",
+  "notes": "首页 onResume 刷新先比对搜索词、分组、排序、规则内容与运行统计的指纹，完全没变时跳过过滤、排序和 Diff。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
