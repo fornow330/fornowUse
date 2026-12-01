@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "0.4.15",
-  "notes": "删除规则时同步清掉触发防抖与任务链防打转记录；移除快捷方式同步函数上不准确的线程注解。",
+  "versionCode": 137,
+  "versionName": "0.4.16",
+  "notes": "云模板更新时只解析一次 JSON，校验、写盘、日志和返回值共用结果。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
