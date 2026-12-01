@@ -1,6 +1,6 @@
 {
-  "versionCode": 121,
-  "versionName": "0.4.00",
-  "notes": "桌面快捷方式启动时上报 shortcut used；无障碍配置里 bit30 才生效的截图属性补工具声明；Lint 从 31 条降到 15 条。",
+  "versionCode": 122,
+  "versionName": "0.4.01",
+  "notes": "首页、脚本编辑、规则编辑、AI 长操作、设置五页补 adjustResize，软键盘弹出时输入框和底部按钮不再被系统键盘区顶出屏幕。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
