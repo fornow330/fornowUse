@@ -1,6 +1,6 @@
 {
-  "versionCode": 156,
-  "versionName": "0.4.35",
-  "notes": "修复内置通道到期误清自定义 Key、条件监听半初始化、间隔条件启动即触发、定时闹钟残留与降级崩溃、漏触发提醒权限判断、执行服务被停后状态卡住；回收无障碍控件树副本，降低长列表内存占用。",
+  "versionCode": 157,
+  "versionName": "0.4.36",
+  "notes": "修复点击/重复点击、找字、预检、搜索快路径的无障碍节点泄漏；修复调亮度假成功、手电筒相机异常、非法时间窗全天放行、体检页开关不刷新、截图后缀与内容不符。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
