@@ -1,6 +1,6 @@
 {
-  "versionCode": 163,
-  "versionName": "0.4.42",
-  "notes": "修复定时触发 requestCode 撞码互相覆盖/取消；修复设置时间距当前不足 30 秒被顺延到下一次；修复 RunService 忽略并发触发后 stopSelf 失效、前台通知残留；修复 EngineBus 日志并发丢行；补齐 AgentLoop 的 HOME/OPEN_APP/ASK_USER 动作；修复双通道竞速时两个流式回调交错污染输出；修复自己 Key 401 后过期判断阻止回退内置通道；通知条件非法正则改为记录日志；停止录制后不再接收迟到步骤；崩溃日志读取失败不再删除；录制步骤间隔计算加锁。",
+  "versionCode": 164,
+  "versionName": "0.4.43",
+  "notes": "修复导入规则星期值非法时定时触发被顺延到错误时间；修复更新检查线程池小于线路数导致最后一条线路被 6 秒超时截断；修复模型返回 actions 数组时整批动作被判定解析失败；修复 ASK_USER 之后继续执行同批旧元素动作；短信条件非法正则不再静默失效并记录日志；通知监听忽略本应用自己的通知，避免规则递归触发；规则历史只匹配本规则 id 的时间戳文件，避免 id 前缀串档；取景服务启动失败时清理静态回调，避免 Activity 泄漏；LLM 温度读取钳制到 0..2；更新清单 versionName 为空时回退版本号展示。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
