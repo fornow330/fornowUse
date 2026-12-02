@@ -1,6 +1,6 @@
 {
-  "versionCode": 154,
-  "versionName": "0.4.33",
-  "notes": "录制每轮重置前台包名，避免漏记 Launch；滚动/点击/文本定位回收无障碍节点副本，滑动检测改用文字索引，降低高频操作内存与遍历开销。",
+  "versionCode": 155,
+  "versionName": "0.4.34",
+  "notes": "规则开关/迁移/统计落盘一致性修复；条件监听重复初始化、非法定时、通知汇总并发、重复 UI ticker、列表删除越界等 10 处问题修复。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
