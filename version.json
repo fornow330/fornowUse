@@ -1,6 +1,6 @@
 {
-  "versionCode": 157,
-  "versionName": "0.4.36",
-  "notes": "修复点击/重复点击、找字、预检、搜索快路径的无障碍节点泄漏；修复调亮度假成功、手电筒相机异常、非法时间窗全天放行、体检页开关不刷新、截图后缀与内容不符。",
+  "versionCode": 158,
+  "versionName": "0.4.37",
+  "notes": "修复读屏快照与全树遍历丢弃节点未回收、点击/坐标兜底/输入/回车/滚动等路径的无障碍副本泄漏、录制点击与输入事件源泄漏、长操作每步整屏节点未回收；修复一键体检在精确闹钟或蓝牙未开时仍显示已修复。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
