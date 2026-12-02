@@ -1,6 +1,6 @@
 {
-  "versionCode": 155,
-  "versionName": "0.4.34",
-  "notes": "规则开关/迁移/统计落盘一致性修复；条件监听重复初始化、非法定时、通知汇总并发、重复 UI ticker、列表删除越界等 10 处问题修复。",
+  "versionCode": 156,
+  "versionName": "0.4.35",
+  "notes": "修复内置通道到期误清自定义 Key、条件监听半初始化、间隔条件启动即触发、定时闹钟残留与降级崩溃、漏触发提醒权限判断、执行服务被停后状态卡住；回收无障碍控件树副本，降低长列表内存占用。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
