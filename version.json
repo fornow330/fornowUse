@@ -1,6 +1,6 @@
 {
-  "versionCode": 153,
-  "versionName": "0.4.32",
-  "notes": "录制保存失败返回空并记录日志，悬浮窗提示未写入；规则保存仅在落盘成功后写历史快照，失败不留无效历史。",
+  "versionCode": 154,
+  "versionName": "0.4.33",
+  "notes": "录制每轮重置前台包名，避免漏记 Launch；滚动/点击/文本定位回收无障碍节点副本，滑动检测改用文字索引，降低高频操作内存与遍历开销。",
   "downloadUrl": "https://my.feishu.cn/drive/folder/BJknf1h2Ol4PKXd6StYcFZuAn4d"
 }
