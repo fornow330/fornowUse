@@ -1,6 +1,6 @@
 {
-  "versionCode": 174,
-  "versionName": "0.4.53",
-  "notes": "修复：规则派发把启动前台服务放在锁内会阻塞其他触发；RunReport 结束/摘要/导出并发读写会读到 0 秒和空结果；漏触发检查在主线程读规则文件（改为后台单线程，并清理已删规则的统计键）；耳机条件只看输入设备漏掉无麦耳机/蓝牙耳机；大模型响应 gzip 只认响应头，代理吞头会乱码（改看魔数）；OCR 区域裁剪抛异常时全屏位图不回收导致 OOM；规则历史列表缓存并发覆盖；运行统计清理把带下划线的规则 id 误删；调度器冷却表在全部新鲜时无上限增长。",
+  "versionCode": 175,
+  "versionName": "0.4.54",
+  "notes": "修复：录制滚动时小容器会让 coerceIn 上下限颠倒抛 IllegalArgumentException 崩溃；闪烁框 Handler 在动作线程按需创建与 onDestroy 置空并发会多出一个摘不掉的 Handler，销毁后迟到的 post 还会 addView；前置条件被拦截后不清冷却，用户改完条件仍要等 60 秒；TTS 空闲释放与正在朗读并发时 shutdown 引擎，本次朗读只能干等 10 秒超时。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
