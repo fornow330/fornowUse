@@ -1,6 +1,6 @@
 {
-  "versionCode": 176,
-  "versionName": "0.4.55",
-  "notes": "回放按比例滑动容器过矮时 coerceIn 空区间崩溃；通知 id 跨规则互相覆盖；守护服务启动重排挪后台；已删规则残留定时清理；时区变化广播改异步防 ANR；闹钟重排并发串行化",
+  "versionCode": 177,
+  "versionName": "0.4.56",
+  "notes": "修复 OCR 缓存跨线程竞态导致区域命中错位；界面锁 release 与新 tryLock 竞态致僵死锁永不回收；快路径读屏异常未兜住带崩任务；长操作前台通知缺暂停/停止；滴答任务堆积",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
