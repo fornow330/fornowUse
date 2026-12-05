@@ -1,6 +1,6 @@
 {
-  "versionCode": 175,
-  "versionName": "0.4.54",
-  "notes": "修复：录制滚动时小容器会让 coerceIn 上下限颠倒抛 IllegalArgumentException 崩溃；闪烁框 Handler 在动作线程按需创建与 onDestroy 置空并发会多出一个摘不掉的 Handler，销毁后迟到的 post 还会 addView；前置条件被拦截后不清冷却，用户改完条件仍要等 60 秒；TTS 空闲释放与正在朗读并发时 shutdown 引擎，本次朗读只能干等 10 秒超时。",
+  "versionCode": 176,
+  "versionName": "0.4.55",
+  "notes": "回放按比例滑动容器过矮时 coerceIn 空区间崩溃；通知 id 跨规则互相覆盖；守护服务启动重排挪后台；已删规则残留定时清理；时区变化广播改异步防 ANR；闹钟重排并发串行化",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
