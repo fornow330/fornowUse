@@ -1,6 +1,6 @@
 {
-  "versionCode": 178,
-  "versionName": "0.4.57",
-  "notes": "修复停用规则状态被当残留删除导致误报漏触发；充满电后插电前置条件永久失效；短信广播主线程匹配规则易 ANR；敏感应用小时配额统计并发互相覆盖；守护通知每次都列规则目录",
+  "versionCode": 179,
+  "versionName": "0.4.58",
+  "notes": "本轮修复 5 处：①同页连击先回收节点导致后续点击全部失效；②日志页退到后台仍每秒读日志；③条件触发在主线程列规则卡顿；④扫码识别大图整幅转数组易 OOM；⑤规则 id 未过滤可写出规则目录",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
