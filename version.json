@@ -1,6 +1,6 @@
 {
-  "versionCode": 177,
-  "versionName": "0.4.56",
-  "notes": "修复 OCR 缓存跨线程竞态导致区域命中错位；界面锁 release 与新 tryLock 竞态致僵死锁永不回收；快路径读屏异常未兜住带崩任务；长操作前台通知缺暂停/停止；滴答任务堆积",
+  "versionCode": 178,
+  "versionName": "0.4.57",
+  "notes": "修复停用规则状态被当残留删除导致误报漏触发；充满电后插电前置条件永久失效；短信广播主线程匹配规则易 ANR；敏感应用小时配额统计并发互相覆盖；守护通知每次都列规则目录",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
