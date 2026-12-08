@@ -1,6 +1,6 @@
 {
-  "versionCode": 186,
-  "versionName": "0.4.65",
-  "notes": "修复长操作「暂停→继续」丢失唤醒的竞态：暂停点先判 paused 再建等待门，用户在这一瞬间点继续会落空，任务带着运行中状态空等最多 10 分钟；现在建门与恢复在同一把锁内完成，并在建门后复查 paused。单步调试模式的「下一步」/关闭单步存在同类竞态，改为锁内取门再 complete。轨迹清空改到与异步写入同一个单线程队列，避免刚清空又被排队中的保存写回来。",
-  "downloadUrl": "https://aka.doubaocdn.com/s/zn5TtIzstp"
+  "versionCode": 187,
+  "versionName": "0.4.66",
+  "notes": "朗读引擎补上两参 onError 与 onStop 回调：新版引擎报错或被 stop 时只重写一参 onError，等待回调永不完成，每次都干等满 10 秒；等文字的截止时间改用单调时钟，改系统时间/自动对时不再让等待提前结束或卡住；快路径的 currentPackage/pressImeEnter/clickNode/typeText 全部加了兜底，无障碍服务中途断开时放弃快路径交回大模型，而不是让整条任务判失败。",
+  "downloadUrl": "https://aka.doubaocdn.com/s/vycChmwxSf"
 }
