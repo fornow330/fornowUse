@@ -1,6 +1,6 @@
 {
-  "versionCode": 182,
-  "versionName": "0.4.61",
-  "notes": "回退 0.4.60 的更新弹窗改动：恢复为单一下载入口（下载页链接），去掉「云盘下载」按钮与清单里的 cloudUrl 字段。",
-  "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
+  "versionCode": 183,
+  "versionName": "0.4.62",
+  "notes": "修复：录制滚动探针根节点重复回收；条件滴答服务停止后仍自我排队；长操作失败现场字段跨线程可见性；视觉模板保存漏回收原图；日志轮转整文件读入内存改为只读尾部 256KB",
+  "downloadUrl": "https://aka.doubaocdn.com/s/ofeoZojJS8"
 }
