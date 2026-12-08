@@ -1,7 +1,6 @@
 {
-  "versionCode": 181,
-  "versionName": "0.4.60",
-  "notes": "更新弹窗改版：主按钮「立即更新」走 CDN 直链直接下载 APK，新增「云盘下载」按钮跳飞书云盘做备用；直链失效时仍可走云盘。",
-  "downloadUrl": "https://aka.doubaocdn.com/s/fKPzOHwzOG",
-  "cloudUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
+  "versionCode": 182,
+  "versionName": "0.4.61",
+  "notes": "回退 0.4.60 的更新弹窗改动：恢复为单一下载入口（下载页链接），去掉「云盘下载」按钮与清单里的 cloudUrl 字段。",
+  "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
