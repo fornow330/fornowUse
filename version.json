@@ -1,6 +1,6 @@
 {
-  "versionCode": 185,
-  "versionName": "0.4.64",
-  "notes": "修复：编辑器试运行/悬浮球跑脚本没占全局界面锁，会和正在跑的规则抢界面；OCR 截图失败后立刻重试导致连环截屏；本应用自己的界面事件被算进「点击后界面变没变」判断，会漏掉补点",
-  "downloadUrl": "https://aka.doubaocdn.com/s/1LUc2jNcnJ"
+  "versionCode": 186,
+  "versionName": "0.4.65",
+  "notes": "修复长操作「暂停→继续」丢失唤醒的竞态：暂停点先判 paused 再建等待门，用户在这一瞬间点继续会落空，任务带着运行中状态空等最多 10 分钟；现在建门与恢复在同一把锁内完成，并在建门后复查 paused。单步调试模式的「下一步」/关闭单步存在同类竞态，改为锁内取门再 complete。轨迹清空改到与异步写入同一个单线程队列，避免刚清空又被排队中的保存写回来。",
+  "downloadUrl": "https://aka.doubaocdn.com/s/zn5TtIzstp"
 }
