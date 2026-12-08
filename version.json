@@ -1,6 +1,6 @@
 {
-  "versionCode": 184,
-  "versionName": "0.4.63",
-  "notes": "修复：录制到 500 步上限后静默丢步（改为提示一次）；非滑动步骤成功后未重置\"连续没滚动\"计数会导致提前收尾；条件去抖清理会误删「每隔 N 分钟」基准时间；输入步骤在焦点丢失时直接失败（改为全树找可编辑控件）；清理两个未使用的字段",
-  "downloadUrl": "https://aka.doubaocdn.com/s/VLYdg6vcBu"
+  "versionCode": 185,
+  "versionName": "0.4.64",
+  "notes": "修复：编辑器试运行/悬浮球跑脚本没占全局界面锁，会和正在跑的规则抢界面；OCR 截图失败后立刻重试导致连环截屏；本应用自己的界面事件被算进「点击后界面变没变」判断，会漏掉补点",
+  "downloadUrl": "https://aka.doubaocdn.com/s/1LUc2jNcnJ"
 }
