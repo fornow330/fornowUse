@@ -1,6 +1,6 @@
 {
-  "versionCode": 183,
-  "versionName": "0.4.62",
-  "notes": "修复：录制滚动探针根节点重复回收；条件滴答服务停止后仍自我排队；长操作失败现场字段跨线程可见性；视觉模板保存漏回收原图；日志轮转整文件读入内存改为只读尾部 256KB",
-  "downloadUrl": "https://aka.doubaocdn.com/s/ofeoZojJS8"
+  "versionCode": 184,
+  "versionName": "0.4.63",
+  "notes": "修复：录制到 500 步上限后静默丢步（改为提示一次）；非滑动步骤成功后未重置\"连续没滚动\"计数会导致提前收尾；条件去抖清理会误删「每隔 N 分钟」基准时间；输入步骤在焦点丢失时直接失败（改为全树找可编辑控件）；清理两个未使用的字段",
+  "downloadUrl": "https://aka.doubaocdn.com/s/VLYdg6vcBu"
 }
