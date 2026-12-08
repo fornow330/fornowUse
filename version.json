@@ -1,6 +1,7 @@
 {
-  "versionCode": 180,
-  "versionName": "0.4.59",
-  "notes": "本轮修复 6 处：①首页状态轮询退到后台仍在跑；②长操作「继续/下一步」偶发点击无反应；③点停止后大模型仍在重试继续消耗额度；④每条通知都在主线程扫全部规则；⑤任务看板/历史在主线程读大文件；⑥脚本 id 未过滤可写出脚本目录",
-  "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
+  "versionCode": 181,
+  "versionName": "0.4.60",
+  "notes": "更新弹窗改版：主按钮「立即更新」走 CDN 直链直接下载 APK，新增「云盘下载」按钮跳飞书云盘做备用；直链失效时仍可走云盘。",
+  "downloadUrl": "https://aka.doubaocdn.com/s/fKPzOHwzOG",
+  "cloudUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
