@@ -1,6 +1,6 @@
 {
-  "versionCode": 201,
-  "versionName": "0.4.80",
-  "notes": "本轮只做性能：①「找文字」条件每 400ms 轮询一次，原来把目标文字与整屏 160 条文字逐条做归一化（三条正则 + 同义词查表），查询词固定却重算 160 次；改为查询词只归一化一次，逐条只处理候选文字。② 相似度比对函数拆成「预处理（归一化+同义词）」和「打分」两段，OCR 兜底路径同样复用预处理的查询词，区域内 OCR 命中判断不再重复跑正则。",
-  "downloadUrl": "https://aka.doubaocdn.com/s/UCB24US0II"
+  "versionCode": 202,
+  "versionName": "0.4.81",
+  "notes": "① 修「界面出现英文」：之前文案只在默认资源里，且没声明应用语言，系统语言为英文时 Material 的日期选择器、权限/确认弹窗按系统语言显示英文，与中文界面混排；现在补 values-zh 中文资源、localeConfig 声明 zh-CN，并在启动时固定应用语言为简体中文。② 摇一摇改省电：传感器采样从 UI 速率(约 60ms)降到 NORMAL，并且熄屏自动摘掉监听、亮屏再挂回，不再整夜保持加速度计唤醒。",
+  "downloadUrl": "https://aka.doubaocdn.com/s/bxqVcgbtYW"
 }
