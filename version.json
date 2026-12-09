@@ -1,6 +1,6 @@
 {
-  "versionCode": 202,
-  "versionName": "0.4.81",
-  "notes": "① 修「界面出现英文」：之前文案只在默认资源里，且没声明应用语言，系统语言为英文时 Material 的日期选择器、权限/确认弹窗按系统语言显示英文，与中文界面混排；现在补 values-zh 中文资源、localeConfig 声明 zh-CN，并在启动时固定应用语言为简体中文。② 摇一摇改省电：传感器采样从 UI 速率(约 60ms)降到 NORMAL，并且熄屏自动摘掉监听、亮屏再挂回，不再整夜保持加速度计唤醒。",
-  "downloadUrl": "https://aka.doubaocdn.com/s/bxqVcgbtYW"
+  "versionCode": 203,
+  "versionName": "0.4.82",
+  "notes": "① 安装包文件名改回中文（小羽自动触发_v0.4.82.apk），之前本地为了上传飞书存成拼音名，聊天里显示就成了 xiaoyu_zhidong_0.4.82.apk；上传飞书仍用内部临时拼音名，交付给你的是中文名。② 首页规则卡图标圆底颜色改为按颜色缓存共用 Drawable，原来每次绑定都新建一个，滚动、搜索刷新时一行一次。",
+  "downloadUrl": "https://aka.doubaocdn.com/s/yS0f3U0YwX"
 }
