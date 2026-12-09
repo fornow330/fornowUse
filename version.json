@@ -1,6 +1,6 @@
 {
-  "versionCode": 199,
-  "versionName": "0.4.78",
-  "notes": "本轮只修 bug 与性能：① 动作执行时的占位符渲染原来每步都新建两个 SimpleDateFormat，循环脚本里每秒数百次，改为按线程复用；且参数里没有 {电量} 时不再每次发电池广播。② 日志页每秒刷新会向写线程排队并最多白等 200ms，写线程空闲时改为直接读文件尾（新增未落盘任务计数，被队列拒绝的任务也会正确归还计数）。③ 首页规则卡的「上次 ✗」改为用同一份统计快照算好再传入，绑定卡片时不再逐条读 SharedPreferences；排序所需统计现在一次读取、排序与失败标记共用。",
-  "downloadUrl": "https://aka.doubaocdn.com/s/TZ46UgHshw"
+  "versionCode": 200,
+  "versionName": "0.4.79",
+  "notes": "本轮只修 bug 与性能：① 「界面可操作元素」快照（AI 长操作每一步都调）原来给每个节点造一个 Pair 记录深度，一层几百节点就是几百次装箱；改成按层推进，深度用循环变量，遍历中零装箱。② 快照遍历中途无障碍连接断开抛异常时，已收集的节点副本原来不会回收，每次异常漏一批（RemoteException 反复出现会持续泄漏无障碍节点）；现在异常路径全部回收后再抛出。③ 点击前闪烁框：旧 View 移除后没清引用，addView 失败时会一直抓着一个已失效的 View，现已置空。",
+  "downloadUrl": "https://aka.doubaocdn.com/s/5lenULc6QU"
 }
