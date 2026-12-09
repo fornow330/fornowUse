@@ -1,6 +1,6 @@
 {
-  "versionCode": 187,
-  "versionName": "0.4.66",
-  "notes": "朗读引擎补上两参 onError 与 onStop 回调：新版引擎报错或被 stop 时只重写一参 onError，等待回调永不完成，每次都干等满 10 秒；等文字的截止时间改用单调时钟，改系统时间/自动对时不再让等待提前结束或卡住；快路径的 currentPackage/pressImeEnter/clickNode/typeText 全部加了兜底，无障碍服务中途断开时放弃快路径交回大模型，而不是让整条任务判失败。",
-  "downloadUrl": "https://aka.doubaocdn.com/s/vycChmwxSf"
+  "versionCode": 188,
+  "versionName": "0.4.67",
+  "notes": "修好「上次崩溃了」弹窗一直不弹：真正记录未捕获异常的是 CrashCatcher，写的是 crash.log，而首页读的是从没被写过的 last_crash.txt，现在两处打通、清空时一起删。日志页抬手就复制一行，拖动滚动日志也会误复制并覆盖剪贴板，加了触摸 slop 判定。导出日志的读取（等落盘 200ms + 读尾部文件）从主线程挪到 IO。",
+  "downloadUrl": "https://aka.doubaocdn.com/s/q1l5KHULyg"
 }
