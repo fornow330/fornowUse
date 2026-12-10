@@ -1,6 +1,6 @@
 {
-  "versionCode": 203,
-  "versionName": "0.4.82",
-  "notes": "① 安装包文件名改回中文（小羽自动触发_v0.4.82.apk），之前本地为了上传飞书存成拼音名，聊天里显示就成了 xiaoyu_zhidong_0.4.82.apk；上传飞书仍用内部临时拼音名，交付给你的是中文名。② 首页规则卡图标圆底颜色改为按颜色缓存共用 Drawable，原来每次绑定都新建一个，滚动、搜索刷新时一行一次。",
-  "downloadUrl": "https://aka.doubaocdn.com/s/yS0f3U0YwX"
+  "versionCode": 204,
+  "versionName": "0.4.83",
+  "notes": "① 更新下载地址统一改为云盘里的 APK 文件本身（my.feishu.cn/file/…），原来清单指向 CDN 直链、App 内兜底指向云盘文件夹，现在都指向同一个文件，点「下载最新版」直接进云盘文件页。② 校验仍只允许 http/https 链接，其他 scheme 一律拒绝。",
+  "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
