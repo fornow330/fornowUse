@@ -1,6 +1,6 @@
 {
-  "versionCode": 204,
-  "versionName": "0.4.83",
-  "notes": "① 更新下载地址统一改为云盘里的 APK 文件本身（my.feishu.cn/file/…），原来清单指向 CDN 直链、App 内兜底指向云盘文件夹，现在都指向同一个文件，点「下载最新版」直接进云盘文件页。② 校验仍只允许 http/https 链接，其他 scheme 一律拒绝。",
+  "versionCode": 205,
+  "versionName": "0.4.84",
+  "notes": "① 修 AI 长操作「找不到目标控件」：界面元素到 40 个上限后，长列表里排在后面的按钮/输入框会被整批截掉；现在到上限后再补一轮只挑「可点/可输入」的元素，最多补 20 个，前 40 个顺序与索引完全不变。② 日志页每秒刷新时，若没有新日志且页面设置未变，直接跳过读盘（用未落盘任务数+文件长度+修改时间判断），停在日志页不再无意义地每秒读 500 行。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
