@@ -1,7 +1,7 @@
 {
-  "versionCode": 231,
-  "versionName": "0.5.10",
-  "notes": "读屏快照省掉多余跨进程调用：先判断节点有没有文字/可点/可输入，再取坐标；长列表里大量纯布局节点不再白取一次 boundss。",
+  "versionCode": 232,
+  "versionName": "0.5.11",
+  "notes": "桌面小组件与快捷磁贴的刷新不再每次新建线程，统一走一条后台单线程队列：反复下拉通知栏、切主屏时不会堆积几十个临时线程。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "45e8091259bb58f9cc1ce8d96d54a98e8313cf9c6cd1382cf24d453b0a9df9c1"
+  "sha256": "2080999d6ec27c77690c036d78e46c953fbd4cab6223bc0b1b816e670a335106"
 }
