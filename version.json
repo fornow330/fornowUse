@@ -1,7 +1,7 @@
 {
-  "versionCode": 222,
-  "versionName": "0.5.01",
-  "notes": "读屏取「当前前台包名」加了 300ms 缓存：这个值在每次点按、每条触发判来源、等前台切换的轮询里被几十次调用，每次都跨进程取整棵界面树，现在同一瞬间只取一次。",
+  "versionCode": 223,
+  "versionName": "0.5.02",
+  "notes": "脚本编辑页退到后台时的静默保存不再重写没变的脚本：录制/试跑反复进出这个页面，以前每次退出都要序列化并写一遍整份 JSON。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "82246752d4ff63363ee35f927589d713f6670386780fe511f998ece218c18827"
+  "sha256": "e415d24ee1f093cff2b33827389002d84f7834d0fe530e6fb0799f6643802dab"
 }
