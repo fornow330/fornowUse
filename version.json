@@ -1,7 +1,7 @@
 {
-  "versionCode": 237,
-  "versionName": "0.5.16",
-  "notes": "日志页的版本戳改到 IO 线程计算：原来每秒在主线程 stat 一次日志文件，慢存储上会造成刷字抖动。",
+  "versionCode": 238,
+  "versionName": "0.5.17",
+  "notes": "规则列表缓存时间从 300 毫秒放宽到 800 毫秒：通知/短信/电量类事件一秒来好几条，每条都列目录 stat 是白花的；本机写入路径仍会立刻刷新指纹，不会读到旧规则。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5f0fc292b456a29d971f8bc5a60a908620b136457a1bcc817cd7c02883ea3b53"
+  "sha256": "a693aea5fb59016eb5674da931138703651a77d56f06d4dd57f33fe0bdcc6f1a"
 }
