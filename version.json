@@ -1,7 +1,7 @@
 {
-  "versionCode": 235,
-  "versionName": "0.5.14",
-  "notes": "脚本回放不再每步重读设置：接管级别、悬浮球隐藏这几项在一次回放里不会变，循环外读一次，上百步的脚本省掉上百次偏好读取。",
+  "versionCode": 236,
+  "versionName": "0.5.15",
+  "notes": "点击热区学习的淘汰扫描降频：原来超过上限后每存一条就全量拆解+排序，现在攒一批（上限+50）才扫一次、一次清 100 条。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "bb153ca03080583c943c682ea237e33f1edac2503ed0abf82028839afc2c932f"
+  "sha256": "3a8f1b8c194fc022e5fa85a2239516d5f90328963b933b644601f47746d423fb"
 }
