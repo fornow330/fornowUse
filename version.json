@@ -1,7 +1,7 @@
 {
-  "versionCode": 218,
-  "versionName": "0.4.97",
-  "notes": "修「AI 长操作和规则同时点屏幕」：AI 长操作以前完全不占界面锁，跑到一半有规则触发，两边会同时点、读屏结果还互相串。现在长操作全程持锁并每步打心跳，看门狗不会把十几分钟的长任务误判成僵死锁放掉；任务排队的交接用锁令牌区分，上一单收尾不会误放下一单的锁。",
+  "versionCode": 219,
+  "versionName": "0.4.98",
+  "notes": "修「输入」步骤在部分 App 里必然失败：淘宝、微信这类搜索框是外层可点布局包着真正的输入框，按锚点命中的是外层，SET_TEXT 直接返回 false，回放断在这里。现在没落在可编辑控件上时会下钻一级去找真正的输入框再输入，并记一条日志说明用了子控件。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "24c9a2352a4d189542deee4ed7199ca1708f21f4ef2602480f6ef6c72acd732a"
+  "sha256": "c50b50d69ceb95a092002c2bf5adf2325c76ac79dd7c522795372695027c528c"
 }
