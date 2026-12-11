@@ -1,7 +1,7 @@
 {
-  "versionCode": 227,
-  "versionName": "0.5.06",
-  "notes": "全局暂停期间，30 秒的条件滴答不再空转：以前暂停后仍每 30 秒列一遍规则、逐条判条件，还替每条被挡的规则写一行日志，只白耗电、把日志刷满。",
+  "versionCode": 228,
+  "versionName": "0.5.07",
+  "notes": "全局暂停期间，通知类规则不再逐条匹配：以前每条通知都要列一遍规则、跑一次正则才被挡掉，通知多的手机上纯白耗电。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "80ab3c94047bc315cf676f70354f5950c70776248acaf7c26fcd2e2e08a7cbeb"
+  "sha256": "b4dc4183bc47a75cfa8b9f458fd3987ef486d9049bd5fc595fec56ac29da3012"
 }
