@@ -1,7 +1,7 @@
 {
-  "versionCode": 228,
-  "versionName": "0.5.07",
-  "notes": "全局暂停期间，通知类规则不再逐条匹配：以前每条通知都要列一遍规则、跑一次正则才被挡掉，通知多的手机上纯白耗电。",
+  "versionCode": 229,
+  "versionName": "0.5.08",
+  "notes": "任务报告导出的 HTML 只留最近 20 份，之前每导一次就存一份，长期使用会攒出几十 MB。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b4dc4183bc47a75cfa8b9f458fd3987ef486d9049bd5fc595fec56ac29da3012"
+  "sha256": "24b75d2bd0a825ed9b5b2db5cc531004e5baa0700939dfbb153688fbbccd3426"
 }
