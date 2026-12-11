@@ -1,7 +1,7 @@
 {
-  "versionCode": 229,
-  "versionName": "0.5.08",
-  "notes": "任务报告导出的 HTML 只留最近 20 份，之前每导一次就存一份，长期使用会攒出几十 MB。",
+  "versionCode": 230,
+  "versionName": "0.5.09",
+  "notes": "大模型请求的首试读超时从 75 秒放宽到 100 秒、重试 140 秒：长操作的规划提示词很长，带思考的模型首答常超 75 秒，超时被杀后还要再烧一整轮重试。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "24b75d2bd0a825ed9b5b2db5cc531004e5baa0700939dfbb153688fbbccd3426"
+  "sha256": "89a5dd6987a465aa6b995448d238607acdb7925bedeffff6ccbdf26ca58fc464"
 }
