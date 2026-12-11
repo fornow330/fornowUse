@@ -1,7 +1,7 @@
 {
-  "versionCode": 220,
-  "versionName": "0.4.99",
-  "notes": "「截图」动作不再无限占存储：常被定时规则使用的截图动作会一直往 Pictures 里堆文件，现在只保留最近 100 张，超出从最旧删起。",
+  "versionCode": 221,
+  "versionName": "0.5.00",
+  "notes": "桌面小组件刷新不再压在广播主线程：刷新时要读全部规则文件，主屏刷新小组件时会掉帧甚至 ANR，现在改到后台线程做。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2dae94d7a71b3cba4a0874cbfae282b86d8d7dfdb88b1f1ddaddbf28a95963ea"
+  "sha256": "84535296c5e9629cc49642a92816bae5eeee6ec79d06eb1c88960a63505b63d7"
 }
