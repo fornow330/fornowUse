@@ -1,7 +1,7 @@
 {
-  "versionCode": 233,
-  "versionName": "0.5.12",
-  "notes": "规则编辑器保存后的定时器重排移到后台：编辑器每改一处都会静默保存，原来每次都要在主线程把所有规则过一遍 setExact，输入有卡顿。",
+  "versionCode": 234,
+  "versionName": "0.5.13",
+  "notes": "屏幕尺寸读取加 60 秒缓存：点击换算、坐标还原、OCR 对齐每一步都要取一次窗口指标，高频跨服务调用被省掉。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "fbfb04d27bef6038328f32b4b4a433189dddbd8607d580a4354cc1381644d0c0"
+  "sha256": "01d04db4531f74363025d4cce1e83742bc0627f46dad902820a25b51e98e4a13"
 }
