@@ -1,7 +1,7 @@
 {
-  "versionCode": 238,
-  "versionName": "0.5.17",
-  "notes": "规则列表缓存时间从 300 毫秒放宽到 800 毫秒：通知/短信/电量类事件一秒来好几条，每条都列目录 stat 是白花的；本机写入路径仍会立刻刷新指纹，不会读到旧规则。",
+  "versionCode": 239,
+  "versionName": "0.5.18",
+  "notes": "按 id 取规则的路径改走内存缓存：缓存为空时用一次全量列表建缓存，触发链路里每条规则都被问一次，不再逐个 stat + 反序列化文件。本版跑了全量单测 16 项 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a693aea5fb59016eb5674da931138703651a77d56f06d4dd57f33fe0bdcc6f1a"
+  "sha256": "39b657a201afde95dc04496559ae4c1aa8fd30fde826c17884a59e999e924dd2"
 }
