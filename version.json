@@ -1,7 +1,7 @@
 {
-  "versionCode": 243,
-  "versionName": "0.5.22",
-  "notes": "长任务进度通知限频：状态文字相同的不再重复推送，最快 500 毫秒一次；原来每步都新建一个通知对象并跨进程推一次。",
+  "versionCode": 244,
+  "versionName": "0.5.23",
+  "notes": "运行报告的步骤记录改为攒够再批量裁剪：原来每多一步就 removeAt(0) 搬动整个列表，现在累计到 500 条才一次清掉 50 条。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "6486c8af40c250fd7282015d6bf6fa740eb36e65c4c82a54a93fd8f43efdd380"
+  "sha256": "7d68783d7e4058aca0ded424c7fde9c7b5439aafbbbdbf15d5dbee6b862c39ce"
 }
