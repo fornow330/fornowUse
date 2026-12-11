@@ -1,7 +1,7 @@
 {
-  "versionCode": 232,
-  "versionName": "0.5.11",
-  "notes": "桌面小组件与快捷磁贴的刷新不再每次新建线程，统一走一条后台单线程队列：反复下拉通知栏、切主屏时不会堆积几十个临时线程。",
+  "versionCode": 233,
+  "versionName": "0.5.12",
+  "notes": "规则编辑器保存后的定时器重排移到后台：编辑器每改一处都会静默保存，原来每次都要在主线程把所有规则过一遍 setExact，输入有卡顿。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2080999d6ec27c77690c036d78e46c953fbd4cab6223bc0b1b816e670a335106"
+  "sha256": "fbfb04d27bef6038328f32b4b4a433189dddbd8607d580a4354cc1381644d0c0"
 }
