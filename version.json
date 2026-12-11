@@ -1,7 +1,7 @@
 {
-  "versionCode": 241,
-  "versionName": "0.5.20",
-  "notes": "动作参数里的电量占位符改为 30 秒内复用上次结果：原来每一步都向系统取一次粘性电量广播（跨进程调用），长脚本一步一次是白花的开销。",
+  "versionCode": 242,
+  "versionName": "0.5.21",
+  "notes": "「选择应用」不再卡界面：枚举桌面图标和逐个取显示名从主线程挪到后台，并缓存 5 分钟，应用多的机器上不会再点一下就冻住。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1973a743cc296402626d62ac1d469b8305b889e3f924c47508a6b99b229f8db8"
+  "sha256": "e4603e3b9531e28c6102deb46e6ad85b1ca18eff627580a403e8bb71b756fdb1"
 }
