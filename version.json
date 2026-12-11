@@ -1,7 +1,7 @@
 {
-  "versionCode": 223,
-  "versionName": "0.5.02",
-  "notes": "脚本编辑页退到后台时的静默保存不再重写没变的脚本：录制/试跑反复进出这个页面，以前每次退出都要序列化并写一遍整份 JSON。",
+  "versionCode": 224,
+  "versionName": "0.5.03",
+  "notes": "通知栏「一键触发」磁贴：下拉面板展开时不再在主线程读全部规则文件，规则列表放后台算完再回主线程更新磁贴标题，面板展开更跟手。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e415d24ee1f093cff2b33827389002d84f7834d0fe530e6fb0799f6643802dab"
+  "sha256": "6c5a9dc1767193d20b1938ffda556dd6d0dcf9e0a2b2bcefbea13b1dd552935f"
 }
