@@ -1,7 +1,7 @@
 {
-  "versionCode": 226,
-  "versionName": "0.5.05",
-  "notes": "首页运行统计（上次跑的时间、次数、成功与否）加了 500ms 缓存：首页每次刷新都要读整份统计，之前每次 onResume、每个操作后都全表读一遍。",
+  "versionCode": 227,
+  "versionName": "0.5.06",
+  "notes": "全局暂停期间，30 秒的条件滴答不再空转：以前暂停后仍每 30 秒列一遍规则、逐条判条件，还替每条被挡的规则写一行日志，只白耗电、把日志刷满。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "9d5bb3ba329f016485e53da4def89c76167395a9c12a513f6a5d05480649bcd4"
+  "sha256": "80ab3c94047bc315cf676f70354f5950c70776248acaf7c26fcd2e2e08a7cbeb"
 }
