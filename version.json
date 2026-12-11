@@ -1,7 +1,7 @@
 {
-  "versionCode": 240,
-  "versionName": "0.5.19",
-  "notes": "等待下一步控件出现时的轮询改成逐步拉长间隔（120→600 毫秒）：原来固定 150 毫秒，3 秒内最多做 20 次全树查找，现在约 8 次，界面已经出来的情况照样第一步就命中。",
+  "versionCode": 241,
+  "versionName": "0.5.20",
+  "notes": "动作参数里的电量占位符改为 30 秒内复用上次结果：原来每一步都向系统取一次粘性电量广播（跨进程调用），长脚本一步一次是白花的开销。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "731bc47098698ba6fb2924a9306d52bf9540ecf1122a218c78bd671e1c6f0027"
+  "sha256": "1973a743cc296402626d62ac1d469b8305b889e3f924c47508a6b99b229f8db8"
 }
