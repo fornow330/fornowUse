@@ -1,7 +1,7 @@
 {
-  "versionCode": 236,
-  "versionName": "0.5.15",
-  "notes": "点击热区学习的淘汰扫描降频：原来超过上限后每存一条就全量拆解+排序，现在攒一批（上限+50）才扫一次、一次清 100 条。",
+  "versionCode": 237,
+  "versionName": "0.5.16",
+  "notes": "日志页的版本戳改到 IO 线程计算：原来每秒在主线程 stat 一次日志文件，慢存储上会造成刷字抖动。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "3a8f1b8c194fc022e5fa85a2239516d5f90328963b933b644601f47746d423fb"
+  "sha256": "5f0fc292b456a29d971f8bc5a60a908620b136457a1bcc817cd7c02883ea3b53"
 }
