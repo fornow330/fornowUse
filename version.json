@@ -1,7 +1,7 @@
 {
-  "versionCode": 224,
-  "versionName": "0.5.03",
-  "notes": "通知栏「一键触发」磁贴：下拉面板展开时不再在主线程读全部规则文件，规则列表放后台算完再回主线程更新磁贴标题，面板展开更跟手。",
+  "versionCode": 225,
+  "versionName": "0.5.04",
+  "notes": "脚本回放的安全检查（密码框/验证码/支付页识别）不再每步都读整棵界面树，只取前 60 个元素，够用还省一半读取时间。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "6c5a9dc1767193d20b1938ffda556dd6d0dcf9e0a2b2bcefbea13b1dd552935f"
+  "sha256": "9a4040a63741439ffa5f752e8aef722a6abae6c5ba8e28d330835de3726a5973"
 }
