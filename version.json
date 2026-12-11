@@ -1,7 +1,7 @@
 {
-  "versionCode": 239,
-  "versionName": "0.5.18",
-  "notes": "按 id 取规则的路径改走内存缓存：缓存为空时用一次全量列表建缓存，触发链路里每条规则都被问一次，不再逐个 stat + 反序列化文件。本版跑了全量单测 16 项 0 失败。",
+  "versionCode": 240,
+  "versionName": "0.5.19",
+  "notes": "等待下一步控件出现时的轮询改成逐步拉长间隔（120→600 毫秒）：原来固定 150 毫秒，3 秒内最多做 20 次全树查找，现在约 8 次，界面已经出来的情况照样第一步就命中。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "39b657a201afde95dc04496559ae4c1aa8fd30fde826c17884a59e999e924dd2"
+  "sha256": "731bc47098698ba6fb2924a9306d52bf9540ecf1122a218c78bd671e1c6f0027"
 }
