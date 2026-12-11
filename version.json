@@ -1,7 +1,7 @@
 {
-  "versionCode": 219,
-  "versionName": "0.4.98",
-  "notes": "修「输入」步骤在部分 App 里必然失败：淘宝、微信这类搜索框是外层可点布局包着真正的输入框，按锚点命中的是外层，SET_TEXT 直接返回 false，回放断在这里。现在没落在可编辑控件上时会下钻一级去找真正的输入框再输入，并记一条日志说明用了子控件。",
+  "versionCode": 220,
+  "versionName": "0.4.99",
+  "notes": "「截图」动作不再无限占存储：常被定时规则使用的截图动作会一直往 Pictures 里堆文件，现在只保留最近 100 张，超出从最旧删起。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c50b50d69ceb95a092002c2bf5adf2325c76ac79dd7c522795372695027c528c"
+  "sha256": "2dae94d7a71b3cba4a0874cbfae282b86d8d7dfdb88b1f1ddaddbf28a95963ea"
 }
