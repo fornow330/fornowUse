@@ -1,7 +1,7 @@
 {
-  "versionCode": 221,
-  "versionName": "0.5.00",
-  "notes": "桌面小组件刷新不再压在广播主线程：刷新时要读全部规则文件，主屏刷新小组件时会掉帧甚至 ANR，现在改到后台线程做。",
+  "versionCode": 222,
+  "versionName": "0.5.01",
+  "notes": "读屏取「当前前台包名」加了 300ms 缓存：这个值在每次点按、每条触发判来源、等前台切换的轮询里被几十次调用，每次都跨进程取整棵界面树，现在同一瞬间只取一次。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "84535296c5e9629cc49642a92816bae5eeee6ec79d06eb1c88960a63505b63d7"
+  "sha256": "82246752d4ff63363ee35f927589d713f6670386780fe511f998ece218c18827"
 }
