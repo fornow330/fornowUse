@@ -1,7 +1,7 @@
 {
-  "versionCode": 225,
-  "versionName": "0.5.04",
-  "notes": "脚本回放的安全检查（密码框/验证码/支付页识别）不再每步都读整棵界面树，只取前 60 个元素，够用还省一半读取时间。",
+  "versionCode": 226,
+  "versionName": "0.5.05",
+  "notes": "首页运行统计（上次跑的时间、次数、成功与否）加了 500ms 缓存：首页每次刷新都要读整份统计，之前每次 onResume、每个操作后都全表读一遍。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "9a4040a63741439ffa5f752e8aef722a6abae6c5ba8e28d330835de3726a5973"
+  "sha256": "9d5bb3ba329f016485e53da4def89c76167395a9c12a513f6a5d05480649bcd4"
 }
