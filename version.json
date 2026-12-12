@@ -1,7 +1,7 @@
 {
-  "versionCode": 254,
-  "versionName": "0.5.33",
-  "notes": "日志写入复用时间对象：无障碍每一步都写日志，原来每行都新建一个 Date。本版跑全量单测 16 项 0 失败。",
+  "versionCode": 255,
+  "versionName": "0.5.34",
+  "notes": "「无障碍是否开启」加 2 秒缓存：体检页、悬浮球、长任务入口、首页状态行原来每次都向系统枚举一遍已启用无障碍服务。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1d643e22b23612b2f3075c11c60640df11a794ed89b2621fcb251586a535aef0"
+  "sha256": "0e123cebc5262b178249c4924b94c7cdc9ad4a8188ffd250262871b3e80d4351"
 }
