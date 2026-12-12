@@ -1,7 +1,7 @@
 {
-  "versionCode": 245,
-  "versionName": "0.5.24",
-  "notes": "OCR 结果增加备用缓存槽：找字条件看区域、长操作看整屏，两种区域交替调用时不再每次都重新截图识别。",
+  "versionCode": 246,
+  "versionName": "0.5.25",
+  "notes": "找字时的编辑距离计算改用线程内复用缓冲区：原来跟 160 个元素逐一比较时每个都 new 一个数组，短时间堆出上百个小数组造成 GC 抖动。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "69474a4c0feb7571cc6ee976ba61dfed083cd0862f4c872646af104727dc8089"
+  "sha256": "f7d03a5269dcd55b19cf0f65c6c5d4a3248f305d0fe5eb267cce703f4d04f7e0"
 }
