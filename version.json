@@ -1,7 +1,7 @@
 {
-  "versionCode": 253,
-  "versionName": "0.5.32",
-  "notes": "前置条件里的电量、充电判断共用一份 10 秒缓存：一条规则一次触发原来要向系统取两三次粘性电量广播（跨进程调用）。",
+  "versionCode": 254,
+  "versionName": "0.5.33",
+  "notes": "日志写入复用时间对象：无障碍每一步都写日志，原来每行都新建一个 Date。本版跑全量单测 16 项 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "f10cc2c7464cae0ba856d0ac7dbea0851e8838407492412d00fc959b73b1cc09"
+  "sha256": "1d643e22b23612b2f3075c11c60640df11a794ed89b2621fcb251586a535aef0"
 }
