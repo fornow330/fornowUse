@@ -1,7 +1,7 @@
 {
-  "versionCode": 257,
-  "versionName": "0.5.36",
-  "notes": "版本号 bug 修复：此前 APK 内部版本一直停在 236 / 0.5.15，与更新清单的 256 / 0.5.35 对不上，导致装完新版仍提示「有新版本」。本次起 APK 真实版本为 257 / 0.5.36；另修无障碍状态缓存不失效、滑动方向日志反了、后台任务异常被静默吞掉三处问题。",
+  "versionCode": 258,
+  "versionName": "0.5.37",
+  "notes": "修复一句话建规则的解析丢项：找字点/找图点/批量点/Webhook/串联规则这些动作，以及等文字出现、区域找字这类条件，以前都被清洗白名单当成未知 kind 丢掉，生成的规则看起来像「空规则」；同时 similarity、timeoutMs、waitMs、maxCount、gapMs、minutes 这些数字字段以前会被写成字符串，严格反序列化直接失败。新增 RuleJsonRepairTest 两个用例锁住这两类问题。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "41443f77a478e35cab302497817bcc0a1e7a525d767462b6eb1e4a3536b5e2a9"
+  "sha256": "d92b94379ac8213d2e8e117de1abbc7969e57fa3c64b9c63693910b6304d2440"
 }
