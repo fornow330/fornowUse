@@ -1,7 +1,7 @@
 {
-  "versionCode": 252,
-  "versionName": "0.5.31",
-  "notes": "规则编辑器的静默保存加 500 毫秒节流：原来每处改动都整份落盘 + 重写历史快照 + 重排定时器，连续打字等于持续写盘；离开页面（onPause）仍立即写盘，不会丢改动。",
+  "versionCode": 253,
+  "versionName": "0.5.32",
+  "notes": "前置条件里的电量、充电判断共用一份 10 秒缓存：一条规则一次触发原来要向系统取两三次粘性电量广播（跨进程调用）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "fdaba989d68844d64d3ca9e20626eabf1734cb1d3d174d959dcbca966debe055"
+  "sha256": "f10cc2c7464cae0ba856d0ac7dbea0851e8838407492412d00fc959b73b1cc09"
 }
