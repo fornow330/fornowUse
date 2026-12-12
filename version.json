@@ -1,7 +1,7 @@
 {
-  "versionCode": 246,
-  "versionName": "0.5.25",
-  "notes": "找字时的编辑距离计算改用线程内复用缓冲区：原来跟 160 个元素逐一比较时每个都 new 一个数组，短时间堆出上百个小数组造成 GC 抖动。",
+  "versionCode": 247,
+  "versionName": "0.5.26",
+  "notes": "成就统计不再给每条历史记录新建一个 Calendar：首页每次刷新都要遍历全部历史，原来几百条就要造几百个对象。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "f7d03a5269dcd55b19cf0f65c6c5d4a3248f305d0fe5eb267cce703f4d04f7e0"
+  "sha256": "e470088702f1ae21775230933d402670ee2d5835b8ea73bfff7df5030798cdbd"
 }
