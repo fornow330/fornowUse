@@ -1,7 +1,7 @@
 {
-  "versionCode": 248,
-  "versionName": "0.5.27",
-  "notes": "修安全问题：失败重试原来直接重放这一步，绕过了「密码/验证码/银行支付界面先接管」的安全闸——重试同样会过闸，且一次等待上限 5 分钟。",
+  "versionCode": 249,
+  "versionName": "0.5.28",
+  "notes": "条件校验里的「当前时间」改为线程内复用格式化器：原来每次校验都新建 SimpleDateFormat，构造时区/语言资源的开销比格式化本身大得多。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "fe8cfea1c508be3395f81d1001c2f89874f26be83806f567638f281f353113cf"
+  "sha256": "dfaaefa8088a6cef207956e38b183f7b90f61437789e88ffff98aaa54a0245e9"
 }
