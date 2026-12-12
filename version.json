@@ -1,7 +1,7 @@
 {
-  "versionCode": 261,
-  "versionName": "0.5.40",
-  "notes": "继续逐个文件审计，修三处并发/资源问题：① 界面锁 RunLock 的 release(token) 守卫多要求了 owner != null——锁被看门狗判定僵死回收、又被不带 token 的规则/脚本抢到后，迟到的 token 持有者仍会执行放锁，把别人的锁放掉，两边同时点屏幕；改为只有 owner 就是自己时才放。② 僵死锁回收时没清 owner，旧标记会一直冒充当前持有者；一并清掉。③ AI 长操作队列交接处用无 token 的 release()，空档期锁若已被回收给别人会误放；改为释放自己那把。另外 webhook 动作在超时/写失败抛异常时不 disconnect，连接只能等 GC 回收，改为 finally 里统一关闭。",
+  "versionCode": 262,
+  "versionName": "0.5.41",
+  "notes": "本轮找到一个会让大模型调用必然失败的严重 bug：读取模型返回前要先看 2 字节 gzip 魔数再放回流，原来是「读 b1、读 b2，再 unread(b1)、unread(b2)」，而 PushbackInputStream.unread 是往缓冲区头部塞、后放的排在前面，两个字节被换成「b2,b1」——非 gzip 正文变成「\"{…」解析失败报「返回格式异常」，gzip 正文的 1f 8b 变成 8b 1f 直接抛「Not in GZIP format」。改为一次性 unread(byte[],off,len)，并修正 0x8b 按有符号 Byte 比较永不成立的问题（必须 and 0xFF）；新增 3 项单测锁住普通流/ gzip 流/极短流三种情况。另修 AI 长操作「成败判定靠猜文案」：以前 history 里 ok 恒为 true、报告用 note 里有没有「未生效/不存在」判成败，于是「打不开」「缺少要输入的文字」「不支持的动作」都被记成成功，模型看到「成功但界面没变」就原地重试；改为执行分支显式置失败标记，提示词里失败统一渲染成 FAILED，报告列也如实标「失败」。任务级成功率同样扩了失败收尾词（自动停下、异常终止、打不开、没找到、超时）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "4c49855007bb37ce9ba39244bbb6975afb0a5066a90f306a59bac45ae91425d7"
+  "sha256": "89483e7232b46b4b7e3a9d4b6aac20fc62e19cdc38162bcf090dc8134d4b0498"
 }
