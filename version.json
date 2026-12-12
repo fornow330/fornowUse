@@ -1,7 +1,7 @@
 {
-  "versionCode": 244,
-  "versionName": "0.5.23",
-  "notes": "运行报告的步骤记录改为攒够再批量裁剪：原来每多一步就 removeAt(0) 搬动整个列表，现在累计到 500 条才一次清掉 50 条。",
+  "versionCode": 245,
+  "versionName": "0.5.24",
+  "notes": "OCR 结果增加备用缓存槽：找字条件看区域、长操作看整屏，两种区域交替调用时不再每次都重新截图识别。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "7d68783d7e4058aca0ded424c7fde9c7b5439aafbbbdbf15d5dbee6b862c39ce"
+  "sha256": "69474a4c0feb7571cc6ee976ba61dfed083cd0862f4c872646af104727dc8089"
 }
