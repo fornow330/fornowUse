@@ -1,7 +1,7 @@
 {
-  "versionCode": 247,
-  "versionName": "0.5.26",
-  "notes": "成就统计不再给每条历史记录新建一个 Calendar：首页每次刷新都要遍历全部历史，原来几百条就要造几百个对象。",
+  "versionCode": 248,
+  "versionName": "0.5.27",
+  "notes": "修安全问题：失败重试原来直接重放这一步，绕过了「密码/验证码/银行支付界面先接管」的安全闸——重试同样会过闸，且一次等待上限 5 分钟。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e470088702f1ae21775230933d402670ee2d5835b8ea73bfff7df5030798cdbd"
+  "sha256": "fe8cfea1c508be3395f81d1001c2f89874f26be83806f567638f281f353113cf"
 }
