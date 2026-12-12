@@ -1,7 +1,7 @@
 {
-  "versionCode": 259,
-  "versionName": "0.5.38",
-  "notes": "逐文件审计修掉四处：① 规则列表图标圆底共用一个 Drawable 实例，会把 bounds/callback 互相抢（滚到行高不同处圆底画歪），改成按 ConstantState 每次新建；② 模板图缓存在淘汰/替换时 recycle，可能与正在找图的线程撞车崩掉，改为只摘引用交给 GC，并让找图条件走同一份缓存，不再每 400ms 重解码一次；③ 长操作历史把「界面没变化」当成执行失败写进提示词（模型看到自己失败就反复重试同一步），改为 ok 与 changed 分开记并在提示词里区分 ok-no-change；④ 断点恢复同步补上 changed 字段。",
+  "versionCode": 260,
+  "versionName": "0.5.39",
+  "notes": "继续逐文件审计，修两处：① 长操作里「界面有没有变化」的指纹用的是被截断到 18 条的列表，和下一步 40 条比长度必然不同，导致 changed 永远为 true——「连续 5 步无变化自动停下」「给模型加换招提示」从来没生效过；改用完整快照算指纹。② 无障碍 findNode 的系统索引命中但一条都没匹配（锚点带 cls/desc 时常见）就直接返回 null，注释承诺的全树回退并不生效，带类的锚点永远点不到；补上真正的回退。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "facf2ce0f5710360677ad5d2f4c61e6fd16afcc19e642667c48ebe036debc0e2"
+  "sha256": "4c2856271d792c42bf153708358903a4237cfc3f04842c19a735758b6fe19ebf"
 }
