@@ -1,7 +1,7 @@
 {
-  "versionCode": 255,
-  "versionName": "0.5.34",
-  "notes": "「无障碍是否开启」加 2 秒缓存：体检页、悬浮球、长任务入口、首页状态行原来每次都向系统枚举一遍已启用无障碍服务。",
+  "versionCode": 256,
+  "versionName": "0.5.35",
+  "notes": "点击热区记忆加内存层：一次点击里找字和坐标两条路径都要查上次成功的位置，原来每次都从偏好读字符串再拆三段。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "0e123cebc5262b178249c4924b94c7cdc9ad4a8188ffd250262871b3e80d4351"
+  "sha256": "a0eabfa8a4645e817bfaa4d0146fa3c84b21ae4885779ce29dba157b3be7d400"
 }
