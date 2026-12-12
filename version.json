@@ -1,7 +1,7 @@
 {
-  "versionCode": 260,
-  "versionName": "0.5.39",
-  "notes": "继续逐文件审计，修两处：① 长操作里「界面有没有变化」的指纹用的是被截断到 18 条的列表，和下一步 40 条比长度必然不同，导致 changed 永远为 true——「连续 5 步无变化自动停下」「给模型加换招提示」从来没生效过；改用完整快照算指纹。② 无障碍 findNode 的系统索引命中但一条都没匹配（锚点带 cls/desc 时常见）就直接返回 null，注释承诺的全树回退并不生效，带类的锚点永远点不到；补上真正的回退。",
+  "versionCode": 261,
+  "versionName": "0.5.40",
+  "notes": "继续逐个文件审计，修三处并发/资源问题：① 界面锁 RunLock 的 release(token) 守卫多要求了 owner != null——锁被看门狗判定僵死回收、又被不带 token 的规则/脚本抢到后，迟到的 token 持有者仍会执行放锁，把别人的锁放掉，两边同时点屏幕；改为只有 owner 就是自己时才放。② 僵死锁回收时没清 owner，旧标记会一直冒充当前持有者；一并清掉。③ AI 长操作队列交接处用无 token 的 release()，空档期锁若已被回收给别人会误放；改为释放自己那把。另外 webhook 动作在超时/写失败抛异常时不 disconnect，连接只能等 GC 回收，改为 finally 里统一关闭。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "4c2856271d792c42bf153708358903a4237cfc3f04842c19a735758b6fe19ebf"
+  "sha256": "4c49855007bb37ce9ba39244bbb6975afb0a5066a90f306a59bac45ae91425d7"
 }
