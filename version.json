@@ -1,7 +1,7 @@
 {
-  "versionCode": 258,
-  "versionName": "0.5.37",
-  "notes": "修复一句话建规则的解析丢项：找字点/找图点/批量点/Webhook/串联规则这些动作，以及等文字出现、区域找字这类条件，以前都被清洗白名单当成未知 kind 丢掉，生成的规则看起来像「空规则」；同时 similarity、timeoutMs、waitMs、maxCount、gapMs、minutes 这些数字字段以前会被写成字符串，严格反序列化直接失败。新增 RuleJsonRepairTest 两个用例锁住这两类问题。",
+  "versionCode": 259,
+  "versionName": "0.5.38",
+  "notes": "逐文件审计修掉四处：① 规则列表图标圆底共用一个 Drawable 实例，会把 bounds/callback 互相抢（滚到行高不同处圆底画歪），改成按 ConstantState 每次新建；② 模板图缓存在淘汰/替换时 recycle，可能与正在找图的线程撞车崩掉，改为只摘引用交给 GC，并让找图条件走同一份缓存，不再每 400ms 重解码一次；③ 长操作历史把「界面没变化」当成执行失败写进提示词（模型看到自己失败就反复重试同一步），改为 ok 与 changed 分开记并在提示词里区分 ok-no-change；④ 断点恢复同步补上 changed 字段。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d92b94379ac8213d2e8e117de1abbc7969e57fa3c64b9c63693910b6304d2440"
+  "sha256": "facf2ce0f5710360677ad5d2f4c61e6fd16afcc19e642667c48ebe036debc0e2"
 }
