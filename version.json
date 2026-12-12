@@ -1,7 +1,7 @@
 {
-  "versionCode": 256,
-  "versionName": "0.5.35",
-  "notes": "点击热区记忆加内存层：一次点击里找字和坐标两条路径都要查上次成功的位置，原来每次都从偏好读字符串再拆三段。",
+  "versionCode": 257,
+  "versionName": "0.5.36",
+  "notes": "版本号 bug 修复：此前 APK 内部版本一直停在 236 / 0.5.15，与更新清单的 256 / 0.5.35 对不上，导致装完新版仍提示「有新版本」。本次起 APK 真实版本为 257 / 0.5.36；另修无障碍状态缓存不失效、滑动方向日志反了、后台任务异常被静默吞掉三处问题。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a0eabfa8a4645e817bfaa4d0146fa3c84b21ae4885779ce29dba157b3be7d400"
+  "sha256": "41443f77a478e35cab302497817bcc0a1e7a525d767462b6eb1e4a3536b5e2a9"
 }
