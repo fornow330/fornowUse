@@ -1,7 +1,7 @@
 {
-  "versionCode": 250,
-  "versionName": "0.5.29",
-  "notes": "守护服务的健康检查挪到后台线程：无障碍状态、通知使用权、电池白名单这些跨进程查询原来每分钟在主线程做一遍。",
+  "versionCode": 251,
+  "versionName": "0.5.30",
+  "notes": "「总闸暂停」状态加 1 秒缓存并在写入时立即失效：每条规则每次判断、每条通知、每分钟看门狗都要读一次它，原来每次都走偏好同步读。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "0f7d23a5331d62181385f54a40fba978ac4e93cc38c9e14dfc029acf8942fa60"
+  "sha256": "869a7e7a263cffcd8cbd4f93b61118057c0c19f20cbedf6a4b7e074ad2fb6b33"
 }
