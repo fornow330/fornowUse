@@ -1,7 +1,7 @@
 {
-  "versionCode": 263,
-  "versionName": "0.5.42",
-  "notes": "本轮逐个检查触发与通知链路，修两处会让通知/闪退出问题的地方：① 守护服务看门狗在 onDestroy 那一刻被主线程派发时，io 线程池已被 shutdown，io.execute 抛 RejectedExecutionException 直接崩主线程（偶发闪退）；改为调度包 try/catch，并把检查体抽成 watchdogTick，异常只记日志不中断下一拍。② AI 长操作进度通知 500ms 限频是「直接丢掉」后续文字，任务最后一步的状态可能永远推不上去，通知栏停在旧文字；改为记住待推文字并在限频窗口结束时补推一次，onDestroy 时清掉延时任务。",
+  "versionCode": 264,
+  "versionName": "0.5.43",
+  "notes": "继续逐个检查：① 通知监听服务（NotifyListener）的规则匹配线程池从来不关，而系统会反复重建这个服务（换账号、通知权限关了又开），每重建一次就多留一个常驻线程，还攥着旧规则缓存；已在 onDestroy 里 shutdownNow，并给 onNotificationPosted 的 submit 加 try/catch（销毁后提交会抛 RejectedExecutionException，直接在系统回调线程上崩）。② OCR 识别可被取消，但调用方 finally 里会立刻 recycle 位图，ML Kit 原生层可能还在读这张图，停任务/超时正好落在 OCR 上时是「读已回收内存」的撞车；把 recognize 包进 NonCancellable，等识别跑完再回收（一次 OCR 最多一两秒）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d10b51a486844dcd245c5adfbd518612a750d9931786395f9e4067b2dc858578"
+  "sha256": "a5ede88ba4ba72e1d159cbfde56f544677e54a57558b8aa226f077891d06f419"
 }
