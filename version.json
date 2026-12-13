@@ -1,7 +1,7 @@
 {
-  "versionCode": 268,
-  "versionName": "0.5.47",
-  "notes": "修复：云模板更新只认 raw.githubusercontent 一个地址，部分网络直连不通时「云模板」永远更新不了，改为镜像链依次尝试（ghproxy.net / ghfast.top / 直连 / jsdelivr）。修复：从旧版触发器迁移出来的定时规则不排闹钟，升级后要等下次打开 App 才会响，迁移时就当场排队。",
+  "versionCode": 269,
+  "versionName": "0.5.48",
+  "notes": "修复 HH:mm 只校形状不校范围（25:99 会导致定时静默变 08:00、时间段 gate 永不成立）；脚本/动作手输坐标全部按当前屏幕钳制，越界值不再让点击滑动落到屏幕外；长按/滑动时长限幅。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "dd406659acdcb5e1a66585dd92b95685add9bfe055b44e0e2f117175f9171acc"
+  "sha256": "1f647dce099d956b2f571f5a9bb1127dc86c53c04755a66bb193adafb0dc2754"
 }
