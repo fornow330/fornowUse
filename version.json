@@ -1,7 +1,7 @@
 {
-  "versionCode": 266,
-  "versionName": "0.5.45",
-  "notes": "修复：底部弹窗（填表/输入框）按返回键或点遮罩关闭时不会回调取消，AI 长操作提问后一旦这样关掉，就一直以为弹窗还开着，后面的提问全部被跳过、任务卡住；弹窗关闭一律按取消收尾。清理长任务页遗留的无用输入框。",
+  "versionCode": 267,
+  "versionName": "0.5.46",
+  "notes": "修复：首页规则列表先按旧数据发「行变化」通知、再派发增删移动，RecyclerView 会拿到自相矛盾的位置，滚动/搜索时偶发 Inconsistency detected 崩溃，改为先交数据再补失败标记。修复：长任务页「轨迹重放」跑在页面作用域，切到别的应用看效果时重放会被中断，改为进程级作用域跑完。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1744dda5fde2e3d59ede5baaa9f9e49ca281b1458ee05436f9a82f7bdad98ea4"
+  "sha256": "60e86331c0223620456972f45f912d447dca699182d0852eeece32386bbf97cf"
 }
