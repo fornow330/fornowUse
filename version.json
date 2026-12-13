@@ -1,7 +1,7 @@
 {
-  "versionCode": 267,
-  "versionName": "0.5.46",
-  "notes": "修复：首页规则列表先按旧数据发「行变化」通知、再派发增删移动，RecyclerView 会拿到自相矛盾的位置，滚动/搜索时偶发 Inconsistency detected 崩溃，改为先交数据再补失败标记。修复：长任务页「轨迹重放」跑在页面作用域，切到别的应用看效果时重放会被中断，改为进程级作用域跑完。",
+  "versionCode": 268,
+  "versionName": "0.5.47",
+  "notes": "修复：云模板更新只认 raw.githubusercontent 一个地址，部分网络直连不通时「云模板」永远更新不了，改为镜像链依次尝试（ghproxy.net / ghfast.top / 直连 / jsdelivr）。修复：从旧版触发器迁移出来的定时规则不排闹钟，升级后要等下次打开 App 才会响，迁移时就当场排队。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "60e86331c0223620456972f45f912d447dca699182d0852eeece32386bbf97cf"
+  "sha256": "dd406659acdcb5e1a66585dd92b95685add9bfe055b44e0e2f117175f9171acc"
 }
