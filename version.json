@@ -1,7 +1,7 @@
 {
-  "versionCode": 264,
-  "versionName": "0.5.43",
-  "notes": "继续逐个检查：① 通知监听服务（NotifyListener）的规则匹配线程池从来不关，而系统会反复重建这个服务（换账号、通知权限关了又开），每重建一次就多留一个常驻线程，还攥着旧规则缓存；已在 onDestroy 里 shutdownNow，并给 onNotificationPosted 的 submit 加 try/catch（销毁后提交会抛 RejectedExecutionException，直接在系统回调线程上崩）。② OCR 识别可被取消，但调用方 finally 里会立刻 recycle 位图，ML Kit 原生层可能还在读这张图，停任务/超时正好落在 OCR 上时是「读已回收内存」的撞车；把 recognize 包进 NonCancellable，等识别跑完再回收（一次 OCR 最多一两秒）。",
+  "versionCode": 265,
+  "versionName": "0.5.44",
+  "notes": "修复：日志页刷新会等错落盘状态（空探测任务被拒后计数越减越负，日志页显示旧内容）；界面锁令牌补齐：规则执行/单独跑脚本/长任务心跳都只放自己那把锁，避免看门狗回收后互相误放导致两条任务同时点屏幕。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a5ede88ba4ba72e1d159cbfde56f544677e54a57558b8aa226f077891d06f419"
+  "sha256": "9e0785dc15bc6a16021a2b5d08f43b5ac836365df76de05c4bed6c930588fc6a"
 }
