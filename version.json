@@ -1,7 +1,7 @@
 {
-  "versionCode": 272,
-  "versionName": "0.5.51",
-  "notes": "修「只填应用名不填包名」导致的玩法异常：AI 生成或手输应用名的「打开应用」动作/「打开某应用时」条件以前一律失效（应用未安装、条件永不成立），现在会先按应用名解析成真实包名；白名单判断同步修正。",
+  "versionCode": 273,
+  "versionName": "0.5.52",
+  "notes": "修复并发触发/无效规则时前台服务未重建通知导致的闪退；守护通知改为中文应用名",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e5a4575d3b2957de438d99afe0c73682152bb7654a6994082686119fa5ee03e6"
+  "sha256": "3270af5dcaf880654a4d268a73e651a0194b38e39e14577005382d67f45f87b4"
 }
