@@ -1,7 +1,7 @@
 {
-  "versionCode": 274,
-  "versionName": "0.5.53",
-  "notes": "本地 Ollama / LM Studio 无 API Key 也能用；长操作进度通知不再回退成旧文案",
+  "versionCode": 275,
+  "versionName": "0.5.54",
+  "notes": "设置里的「视觉回退」开关真正生效；找图模板不再误回收调用方位图；设置文案去掉已下线的内置通道说明",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "7f76e7106ddb7a89285ae7e22e840db136143ea683c9786f4fb8c71a9a4461a2"
+  "sha256": "8eeb1429d45ccabce34c1e807bc41493d1f69c45b8f5fb6d07e7ec63dca6a754"
 }
