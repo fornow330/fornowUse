@@ -1,7 +1,7 @@
 {
-  "versionCode": 270,
-  "versionName": "0.5.49",
-  "notes": "只填「点某个文字」没填坐标的点击，找不到该文字时不再退化成点屏幕左上角(0,0)：改为跳过并提示；手输坐标统一按真实屏幕钳制。",
+  "versionCode": 271,
+  "versionName": "0.5.50",
+  "notes": "修四处信息错误/玩法异常：区域名按中心判断（不再把「下半屏/屏幕中间」显示成「上半屏 左区域」）；{剪贴板} 占位符真正生效；失败建议里的内置通道文案与过期日期改成设置页真实操作路径；悬浮条标题变长后点按热区不再错位。新增区域名单元测试 6 条。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "79115533c35904ba7b546a7f7ee239d5b03c243aa5e0d76c888d8394917ad0cc"
+  "sha256": "a96cac046816a38e1ceafef5bbf0c134b761a0f261eca33ddbc3c671fd152a77"
 }
