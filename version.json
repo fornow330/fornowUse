@@ -1,7 +1,7 @@
 {
-  "versionCode": 276,
-  "versionName": "0.5.55",
-  "notes": "1) 通知栏一键触发磁贴点击不再在主线程读全量规则，规则多时下拉面板不再发顿；2) 修复 AI 长操作提问超时后弹窗标记不复位、后续问题被静默丢弃的问题；3) 玩法中心条数改为动态统计，与内置玩法数保持一致",
+  "versionCode": 277,
+  "versionName": "0.5.56",
+  "notes": "1) 修复导入/AI 生成的规则里星期值越界（0、8）时规则列表渲染直接闪退；2) 修复通知只有标题没有正文时，{通知内容} 会沿用上一条别的应用消息内容的问题；3) 动作「设置延迟」对话框在列表被改动后按下标写回可能越界",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5b4e23d4f633a9d7fd71c40b60c2aa402217d363b2b4b7dfbe4f9bdc178f58a9"
+  "sha256": "fb0ced20a509dbabf18f47d26c32528634714fda5e91416e76a2830670327646"
 }
