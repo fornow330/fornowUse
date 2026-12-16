@@ -1,7 +1,7 @@
 {
-  "versionCode": 279,
-  "versionName": "0.5.58",
-  "notes": "1) 修复「AI 与自动化设置」菜单项与功能错位：点备用通道会打开 App 卡片编辑、点模型速度会打开备用通道、点编辑 App 卡片只弹一行耗时；2) 备用通道不再强制要求 API Key，本地 Ollama/LM Studio 等无 Key 的内网接口可以正常作为备用；3) 云模板同步失败与「云端没有模板」区分开，连不上时不再误报「云端暂无更新」",
+  "versionCode": 280,
+  "versionName": "0.5.59",
+  "notes": "修复：桌面小组件与定时闹钟的自定义广播改为不导出接收器，外部应用无法再借同名广播触发规则；定时命中已删除规则时自动清理残留闹钟",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "3b4ef86c8488fc9deb2cf89965ea9327e42ab77c1e276db74e04c575b11f49ba"
+  "sha256": "84fb1d1b2a2bd33e70598f9bc037e91b698ebeb90e92f6fc9f60c1ff571cd1d5"
 }
