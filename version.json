@@ -1,7 +1,7 @@
 {
-  "versionCode": 275,
-  "versionName": "0.5.54",
-  "notes": "设置里的「视觉回退」开关真正生效；找图模板不再误回收调用方位图；设置文案去掉已下线的内置通道说明",
+  "versionCode": 276,
+  "versionName": "0.5.55",
+  "notes": "1) 通知栏一键触发磁贴点击不再在主线程读全量规则，规则多时下拉面板不再发顿；2) 修复 AI 长操作提问超时后弹窗标记不复位、后续问题被静默丢弃的问题；3) 玩法中心条数改为动态统计，与内置玩法数保持一致",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8eeb1429d45ccabce34c1e807bc41493d1f69c45b8f5fb6d07e7ec63dca6a754"
+  "sha256": "5b4e23d4f633a9d7fd71c40b60c2aa402217d363b2b4b7dfbe4f9bdc178f58a9"
 }
