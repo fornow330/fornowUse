@@ -1,7 +1,7 @@
 {
-  "versionCode": 282,
-  "versionName": "0.5.61",
-  "notes": "修复：脚本编辑页重命名后永远不落盘（静默保存只比较步骤）；规则卡片对「手动+其他条件」的规则误判为手动，藏掉了启用开关；App 卡片提示词把自定义包名当应用名喂给模型",
+  "versionCode": 283,
+  "versionName": "0.5.62",
+  "notes": "修复：复制出来的规则不会排定时闹钟（要等下次启动 App 才生效）；缺「修改系统设置」权限时一键恢复把音量改动也一起跳过了",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "3e961566adc543edb6e32b97fe2dc7a70fb01a0dacd456b8e9d67dc3696d2317"
+  "sha256": "e176dbb20689c50f0b7371e0bf3aaeab2f44a65a6de8ffe67cd98f3a80118bb2"
 }
