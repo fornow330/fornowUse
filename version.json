@@ -1,7 +1,7 @@
 {
-  "versionCode": 278,
-  "versionName": "0.5.57",
-  "notes": "1) 一句话建规则的提示词补齐缺失的触发条件与动作（每隔N分钟、离开应用、区域找字、等文字、延时、媒体控制、截图、复制、朗读、振动、批量点击、执行其他规则），并修正重复的规则编号；2) 成就「百步穿杨/老玩家」文案与实际判定一致化",
+  "versionCode": 279,
+  "versionName": "0.5.58",
+  "notes": "1) 修复「AI 与自动化设置」菜单项与功能错位：点备用通道会打开 App 卡片编辑、点模型速度会打开备用通道、点编辑 App 卡片只弹一行耗时；2) 备用通道不再强制要求 API Key，本地 Ollama/LM Studio 等无 Key 的内网接口可以正常作为备用；3) 云模板同步失败与「云端没有模板」区分开，连不上时不再误报「云端暂无更新」",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "483f2f018b6f514c61e34c3f34f143f3bc4eb59ca95cb82153857a1e514bbac7"
+  "sha256": "3b4ef86c8488fc9deb2cf89965ea9327e42ab77c1e276db74e04c575b11f49ba"
 }
