@@ -1,7 +1,7 @@
 {
-  "versionCode": 281,
-  "versionName": "0.5.60",
-  "notes": "修复：AI 长操作失败后通知栏的「继续上次任务」按钮从未出现过（断点在收尾前已清），改为按失败现场给「从失败处重试」；比价导出的 CSV 屏号列一直为空；等待动作填超过 60 秒被静默截短",
+  "versionCode": 282,
+  "versionName": "0.5.61",
+  "notes": "修复：脚本编辑页重命名后永远不落盘（静默保存只比较步骤）；规则卡片对「手动+其他条件」的规则误判为手动，藏掉了启用开关；App 卡片提示词把自定义包名当应用名喂给模型",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "6bda5a549d13a6333b2266c099c5bdf14e97863b5ae400aef9311d71687335e8"
+  "sha256": "3e961566adc543edb6e32b97fe2dc7a70fb01a0dacd456b8e9d67dc3696d2317"
 }
