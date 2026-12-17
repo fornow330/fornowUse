@@ -1,7 +1,7 @@
 {
-  "versionCode": 287,
-  "versionName": "0.5.66",
-  "notes": "Webhook 支持自定义请求头与 GET；{规则名}{结果}{耗时}{错误} 变量；超时/5xx 自动重试一次；新增「任务结束自动推送」（长操作/脚本跑完自动发结果）",
+  "versionCode": 288,
+  "versionName": "0.5.67",
+  "notes": "动作录制保真度：滑动记录轨迹点（回放走折线，拖动/画笔类操作不再变形）；坐标录制点按优先走节点点击，坐标仅兜底；点击自动补锚点，回放更稳",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "6960761e4aa6132a405511072807fc5a276abbfdfc96f3919dacfcee20222fc9"
+  "sha256": "667a1b5d9eaf1e279f413f7f702db32a4e0a0789c7c14ca6022bcb8021949e15"
 }
