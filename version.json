@@ -1,7 +1,7 @@
 {
-  "versionCode": 289,
-  "versionName": "0.5.68",
-  "notes": "修复：空脚本回放后状态一直卡“运行中”；按轨迹滑动后误判“已到列表底部”提前收尾；边用边录时控件树遍历在主线程造成连点掉帧、节点点击被重复录成双击；只有类名的锚点会点错控件；HTTP 请求阻塞 CPU 线程池。优化：规则编辑静默保存在后台线程落盘，打字不再卡。更正隐私页网络与录制说明",
+  "versionCode": 290,
+  "versionName": "0.5.69",
+  "notes": "修复：改系统时间/换时区后规则被“刚跑过”永久挡住不跑；僵死锁判定用墙上时钟导致锁要么不回收、要么被误判；开代理/VPN 时“断网”条件在正常 WiFi 下被误触",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "350100a507c18f00e042119cb62b69431c30a261432f53f4fbc9ec544a1dac75"
+  "sha256": "cc6fd8abca0c3ce9ad821da6c2776b612bf4324cbdeacafc70ff47829099ef84"
 }
