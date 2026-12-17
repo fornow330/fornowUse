@@ -1,7 +1,7 @@
 {
-  "versionCode": 286,
-  "versionName": "0.5.65",
-  "notes": "录制补齐返回/主页/多任务按键；同一次点击只记一次；清空输入框不再漏记；下拉/单选选中可补录；密码框内容不写入脚本；新增双指缩放步骤（可录制可回放）",
+  "versionCode": 287,
+  "versionName": "0.5.66",
+  "notes": "Webhook 支持自定义请求头与 GET；{规则名}{结果}{耗时}{错误} 变量；超时/5xx 自动重试一次；新增「任务结束自动推送」（长操作/脚本跑完自动发结果）",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "9a248990450f95fdb1a806af6fd65aa91efad079c29a1930572a1e0279afa515"
+  "sha256": "6960761e4aa6132a405511072807fc5a276abbfdfc96f3919dacfcee20222fc9"
 }
