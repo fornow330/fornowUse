@@ -1,7 +1,7 @@
 {
-  "versionCode": 283,
-  "versionName": "0.5.62",
-  "notes": "修复：复制出来的规则不会排定时闹钟（要等下次启动 App 才生效）；缺「修改系统设置」权限时一键恢复把音量改动也一起跳过了",
+  "versionCode": 284,
+  "versionName": "0.5.63",
+  "notes": "录制补齐返回/主页/多任务按键；重复点击合并；清空输入框不再漏记；双指手势不再记成错误滑动",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e176dbb20689c50f0b7371e0bf3aaeab2f44a65a6de8ffe67cd98f3a80118bb2"
+  "sha256": "69cf371f3fced6dfb469787654db86526339041ab7316e972674b0c6e964c1e2"
 }
