@@ -1,7 +1,7 @@
 {
-  "versionCode": 285,
-  "versionName": "0.5.64",
-  "notes": "录制补齐返回/主页/多任务按键；同一次点击只记一次；清空输入框不再漏记；下拉/单选选中可补录；密码框内容不写入脚本；双指手势不再记成错误滑动",
+  "versionCode": 286,
+  "versionName": "0.5.65",
+  "notes": "录制补齐返回/主页/多任务按键；同一次点击只记一次；清空输入框不再漏记；下拉/单选选中可补录；密码框内容不写入脚本；新增双指缩放步骤（可录制可回放）",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "18a89bdb245c979c4ef780f9a583638dc760dc7488bac38fe71b206f695cbacc"
+  "sha256": "9a248990450f95fdb1a806af6fd65aa91efad079c29a1930572a1e0279afa515"
 }
