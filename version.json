@@ -1,7 +1,7 @@
 {
-  "versionCode": 295,
-  "versionName": "0.5.74",
-  "notes": "0.5.74：修复通知触发去重被时钟回拨卡死、无障碍未开仍开始坐标录制、调亮度关闭自动亮度后恢复不回来、录制回调每步跨进程取包名掉帧",
+  "versionCode": 296,
+  "versionName": "0.5.75",
+  "notes": "0.5.75：修复连点时前一步锚点补不上、滑动步骤说明里「轨迹N点」被吞掉、录制撤销按钮文案误导（App 里的操作其实不回退）",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "3afa7ae85425d70f6f315cc22cfd2d287903fc2722ae112a384ef2b465e01fc1"
+  "sha256": "c8bc7920385985a029fa409d8542f3eb44702b96131181e27fabb6bfd65f3e32"
 }
