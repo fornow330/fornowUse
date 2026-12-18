@@ -1,7 +1,7 @@
 {
-  "versionCode": 300,
-  "versionName": "0.5.79",
-  "notes": "0.5.79：云模板时间非法会造出一条永不触发的规则；「今日推荐玩法」原来按 UTC 日界换、早上 8 点才跳变",
+  "versionCode": 301,
+  "versionName": "0.5.80",
+  "notes": "0.5.80：转屏后一分钟内坐标仍按旧屏幕尺寸换算（会点错位置）；无障碍状态缓存遇到时间回拨卡死",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e9b275f762642e150c35c4e3dc36186f77d49bbc5220c0d9bd55f7e3f7664676"
+  "sha256": "56d8b136ac6a4bf740c15014c45bed408ee668f06f81b64a4ac39ed3f994177a"
 }
