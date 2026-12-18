@@ -1,7 +1,7 @@
 {
-  "versionCode": 294,
-  "versionName": "0.5.73",
-  "notes": "0.5.73：修复找图/找字等待上限、脚本等下一步控件、长操作等界面事件等循环在系统时间回拨时卡死；删规则后统计缓存残留；全局暂停缓存时钟；重复日期全不勾时不再吞掉操作",
+  "versionCode": 295,
+  "versionName": "0.5.74",
+  "notes": "0.5.74：修复通知触发去重被时钟回拨卡死、无障碍未开仍开始坐标录制、调亮度关闭自动亮度后恢复不回来、录制回调每步跨进程取包名掉帧",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2d5d76f3009542a79f4352e75fd9378f85bd3fd13c730463c28ef5e7adb09b98"
+  "sha256": "3afa7ae85425d70f6f315cc22cfd2d287903fc2722ae112a384ef2b465e01fc1"
 }
