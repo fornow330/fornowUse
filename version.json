@@ -1,7 +1,7 @@
 {
-  "versionCode": 299,
-  "versionName": "0.5.78",
-  "notes": "0.5.78：修「到步数上限」的失败建议指向不存在的设置项；已有任务在跑时再点开始不会再假提示",
+  "versionCode": 300,
+  "versionName": "0.5.79",
+  "notes": "0.5.79：云模板时间非法会造出一条永不触发的规则；「今日推荐玩法」原来按 UTC 日界换、早上 8 点才跳变",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d3965cf366d9018d7231ce6413909bcf5396ec9dd2ff09475788147e150dc63c"
+  "sha256": "e9b275f762642e150c35c4e3dc36186f77d49bbc5220c0d9bd55f7e3f7664676"
 }
