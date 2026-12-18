@@ -1,7 +1,7 @@
 {
-  "versionCode": 293,
-  "versionName": "0.5.72",
-  "notes": "0.5.72：修复找字相似度短路误杀、任务链防打转被墙上时钟永久卡死、等待循环改时钟回拨会卡住、恢复改动时缺权限仍清空记录、OCR 缓存时钟等问题",
+  "versionCode": 294,
+  "versionName": "0.5.73",
+  "notes": "0.5.73：修复找图/找字等待上限、脚本等下一步控件、长操作等界面事件等循环在系统时间回拨时卡死；删规则后统计缓存残留；全局暂停缓存时钟；重复日期全不勾时不再吞掉操作",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e08ed05ed68b7ae2dad2e880cf5139c80ae762b9d3efa4b802fa2a5d9c2982b5"
+  "sha256": "2d5d76f3009542a79f4352e75fd9378f85bd3fd13c730463c28ef5e7adb09b98"
 }
