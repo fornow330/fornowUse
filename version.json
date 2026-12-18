@@ -1,7 +1,7 @@
 {
-  "versionCode": 296,
-  "versionName": "0.5.75",
-  "notes": "0.5.75：修复连点时前一步锚点补不上、滑动步骤说明里「轨迹N点」被吞掉、录制撤销按钮文案误导（App 里的操作其实不回退）",
+  "versionCode": 297,
+  "versionName": "0.5.76",
+  "notes": "0.5.76：分段规则「跳过这一段」不再算失败；任务报告里的失败截图真的显示图片了",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c8bc7920385985a029fa409d8542f3eb44702b96131181e27fabb6bfd65f3e32"
+  "sha256": "448bae2589049ab530f3b21b6865ac1741b606c71eec62b06f413ad7a89ca2f5"
 }
