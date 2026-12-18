@@ -1,7 +1,7 @@
 {
-  "versionCode": 292,
-  "versionName": "0.5.71",
-  "notes": "0.5.71：修复「重复日期」全不勾静默变成每天、时间窗输入非法仍可保存、时间轴跨夜不报重叠、「任一满足」被延时/事件条件恒真、电量缓存用墙上时钟等问题",
+  "versionCode": 293,
+  "versionName": "0.5.72",
+  "notes": "0.5.72：修复找字相似度短路误杀、任务链防打转被墙上时钟永久卡死、等待循环改时钟回拨会卡住、恢复改动时缺权限仍清空记录、OCR 缓存时钟等问题",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a7aac0c7cd13ea35d6d0401b7df6bb2fc4f0a1a0dc0103c2dc4f5d1c64505ad9"
+  "sha256": "e08ed05ed68b7ae2dad2e880cf5139c80ae762b9d3efa4b802fa2a5d9c2982b5"
 }
