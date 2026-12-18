@@ -1,7 +1,7 @@
 {
-  "versionCode": 298,
-  "versionName": "0.5.77",
-  "notes": "0.5.77：改系统时间后「自动检查更新」停摆、点击热区旧坐标被当成新的，两处时间回拨缺陷已修",
+  "versionCode": 299,
+  "versionName": "0.5.78",
+  "notes": "0.5.78：修「到步数上限」的失败建议指向不存在的设置项；已有任务在跑时再点开始不会再假提示",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c1a545fdddce129bb82d31a9ae4d4867b1a2658db25c5223508f4e4aad51ce33"
+  "sha256": "d3965cf366d9018d7231ce6413909bcf5396ec9dd2ff09475788147e150dc63c"
 }
