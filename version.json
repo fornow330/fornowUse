@@ -1,7 +1,7 @@
 {
-  "versionCode": 291,
-  "versionName": "0.5.70",
-  "notes": "合规加固：录制时主动跳过验证码/一次性口令输入框（不再把验证码写进脚本）；关闭接管保护、关闭敏感应用保护前加风险确认；服务条款明确不提供验证码识别、不伪造设备指纹/第三方请求头、不绕过平台风控",
+  "versionCode": 292,
+  "versionName": "0.5.71",
+  "notes": "0.5.71：修复「重复日期」全不勾静默变成每天、时间窗输入非法仍可保存、时间轴跨夜不报重叠、「任一满足」被延时/事件条件恒真、电量缓存用墙上时钟等问题",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "03d1d410c6e3d4997f1c4854ea1405da40cae04792bcd9659d686ee44f868371"
+  "sha256": "a7aac0c7cd13ea35d6d0401b7df6bb2fc4f0a1a0dc0103c2dc4f5d1c64505ad9"
 }
