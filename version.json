@@ -1,7 +1,7 @@
 {
-  "versionCode": 310,
-  "versionName": "0.5.89",
-  "notes": "0.5.89：脚本编辑页改等待时间不再越界崩溃；无障碍/通知监听关掉后断线计数清零；断开提醒通道改名",
+  "versionCode": 311,
+  "versionName": "0.5.90",
+  "notes": "0.5.90：数字输入框允许小数点，「1.5 秒」不再输不进去；AI 长操作理解完就收起前台服务，通知栏不再一直挂「运行中」",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d63ea69c4f3ef8fc6ee473f86e5cbf93de43a88394e283af1cb12e7631ed870c"
+  "sha256": "904518c48b81ce0d4051578ee71f81c55fccafee643e9d68c28ff55c115d5840"
 }
