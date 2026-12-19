@@ -1,7 +1,7 @@
 {
-  "versionCode": 305,
-  "versionName": "0.5.84",
-  "notes": "0.5.84：规则耗时改用单调时钟，改系统时间不再出现负耗时；离线兜底如实报「只跑前 12 步」",
+  "versionCode": 306,
+  "versionName": "0.5.85",
+  "notes": "0.5.85：等待控件/断言类步骤超时夹到 60 秒并能被停止；大模型决策步数填 0 不再一步不跑",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5573549920bac228199982e038bb70f88d9a8ec28a5a667b24336c6ad741d37d"
+  "sha256": "1dd1aeb020b4abfe2601d5b639ed9889a2d7bfd9d650ce367eae9724a62f50e9"
 }
