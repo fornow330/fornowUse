@@ -1,7 +1,7 @@
 {
-  "versionCode": 309,
-  "versionName": "0.5.88",
-  "notes": "0.5.88：编辑规则时增删条件/动作、调整顺序、改重复次数都即时落盘；拖动后没真挪位置不再误报「顺序已调整」",
+  "versionCode": 310,
+  "versionName": "0.5.89",
+  "notes": "0.5.89：脚本编辑页改等待时间不再越界崩溃；无障碍/通知监听关掉后断线计数清零；断开提醒通道改名",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "3c71fba36786ae25b98aac06043390fb4a221a5d56fa874591a1d33f4473fac4"
+  "sha256": "d63ea69c4f3ef8fc6ee473f86e5cbf93de43a88394e283af1cb12e7631ed870c"
 }
