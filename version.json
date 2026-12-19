@@ -1,7 +1,7 @@
 {
-  "versionCode": 308,
-  "versionName": "0.5.87",
-  "notes": "0.5.87：AI 长操作能识别模型写的 text 字段；未知动作不再一击终止；已执行步骤提示词只带最近 8 步",
+  "versionCode": 309,
+  "versionName": "0.5.88",
+  "notes": "0.5.88：编辑规则时增删条件/动作、调整顺序、改重复次数都即时落盘；拖动后没真挪位置不再误报「顺序已调整」",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b8a48003cec9dc5b8331713dbf6305cc038dedd04232846b2a3785d00ea8135c"
+  "sha256": "3c71fba36786ae25b98aac06043390fb4a221a5d56fa874591a1d33f4473fac4"
 }
