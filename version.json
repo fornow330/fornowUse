@@ -1,7 +1,7 @@
 {
-  "versionCode": 306,
-  "versionName": "0.5.85",
-  "notes": "0.5.85：等待控件/断言类步骤超时夹到 60 秒并能被停止；大模型决策步数填 0 不再一步不跑",
+  "versionCode": 307,
+  "versionName": "0.5.86",
+  "notes": "0.5.86：修正规则生成提示词的编号错位；AI 删掉不存在的应用/脚本动作时会记日志；大模型决策状态栏步数显示纠正",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1dd1aeb020b4abfe2601d5b639ed9889a2d7bfd9d650ce367eae9724a62f50e9"
+  "sha256": "0f32663402ab33fd325b43fb311f18214283529a30397b3b6db39c6d013bc8fb"
 }
