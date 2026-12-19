@@ -1,7 +1,7 @@
 {
-  "versionCode": 304,
-  "versionName": "0.5.83",
-  "notes": "0.5.83：延时/等文字条件被上下限调整时，日志里如实写出实际等待时长",
+  "versionCode": 305,
+  "versionName": "0.5.84",
+  "notes": "0.5.84：规则耗时改用单调时钟，改系统时间不再出现负耗时；离线兜底如实报「只跑前 12 步」",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "ea03484b438f36e04837b84edfe08009414dad12c916367f539af5ed77bcde0e"
+  "sha256": "5573549920bac228199982e038bb70f88d9a8ec28a5a667b24336c6ad741d37d"
 }
