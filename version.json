@@ -1,7 +1,7 @@
 {
-  "versionCode": 301,
-  "versionName": "0.5.80",
-  "notes": "0.5.80：转屏后一分钟内坐标仍按旧屏幕尺寸换算（会点错位置）；无障碍状态缓存遇到时间回拨卡死",
+  "versionCode": 302,
+  "versionName": "0.5.81",
+  "notes": "0.5.81：脚本里的超长等待会卡死回放且停止无效；本地模型报错正文被空 Key 打码成乱码",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "56d8b136ac6a4bf740c15014c45bed408ee668f06f81b64a4ac39ed3f994177a"
+  "sha256": "8d5d2372f60b5db856a7dea5eca4f345d9e36f3a67e037d20ab8a5429ad403c8"
 }
