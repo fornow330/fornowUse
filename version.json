@@ -1,7 +1,7 @@
 {
-  "versionCode": 311,
-  "versionName": "0.5.90",
-  "notes": "0.5.90：数字输入框允许小数点，「1.5 秒」不再输不进去；AI 长操作理解完就收起前台服务，通知栏不再一直挂「运行中」",
+  "versionCode": 312,
+  "versionName": "0.5.91",
+  "notes": "0.5.91：修复「网络类型」条件存不进磁盘（带该条件保存必失败）；选「连上 WiFi」不再变成「切到移动数据」",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "904518c48b81ce0d4051578ee71f81c55fccafee643e9d68c28ff55c115d5840"
+  "sha256": "9f382930919ab395678a3ddfaa4fb28a550e8567cf40892c8e1c026d986d6a7f"
 }
