@@ -1,7 +1,7 @@
 {
-  "versionCode": 312,
-  "versionName": "0.5.91",
-  "notes": "0.5.91：修复「网络类型」条件存不进磁盘（带该条件保存必失败）；选「连上 WiFi」不再变成「切到移动数据」",
+  "versionCode": 313,
+  "versionName": "0.5.92",
+  "notes": "0.5.92：AI 长操作手动停止/异常终止也会写入任务报告归档；「最近结果」不再把内部 history.json 当结果列出，文件名补上日期与类型",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "9f382930919ab395678a3ddfaa4fb28a550e8567cf40892c8e1c026d986d6a7f"
+  "sha256": "7f5f650b147822a6d3b2ae8ef6cbbc9f1e4c898c9878d7f63f3ec863096ad538"
 }
