@@ -1,7 +1,7 @@
 {
-  "versionCode": 302,
-  "versionName": "0.5.81",
-  "notes": "0.5.81：脚本里的超长等待会卡死回放且停止无效；本地模型报错正文被空 Key 打码成乱码",
+  "versionCode": 303,
+  "versionName": "0.5.82",
+  "notes": "0.5.82：未知系统按键原来会静默执行「返回」，现改为忽略并记日志；接管提醒发送失败不再无声无息",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8d5d2372f60b5db856a7dea5eca4f345d9e36f3a67e037d20ab8a5429ad403c8"
+  "sha256": "5c1255fa523fe84ae1e7601b5f5b31942b5eedaed3e4687ce2993177ee81795d"
 }
