@@ -1,7 +1,7 @@
 {
-  "versionCode": 313,
-  "versionName": "0.5.92",
-  "notes": "0.5.92：AI 长操作手动停止/异常终止也会写入任务报告归档；「最近结果」不再把内部 history.json 当结果列出，文件名补上日期与类型",
+  "versionCode": 314,
+  "versionName": "0.5.93",
+  "notes": "0.5.93：修复规则「执行其他规则」在重复多轮时被误判成嵌套成环而跳过；等待类动作支持中途停止、超时秒数按实际值显示",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "7f5f650b147822a6d3b2ae8ef6cbbc9f1e4c898c9878d7f63f3ec863096ad538"
+  "sha256": "09783bb65eca33cb80bc2c8413fcc908c61cd858185c273322439828debc102a"
 }
