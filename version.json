@@ -1,7 +1,7 @@
 {
-  "versionCode": 326,
-  "versionName": "0.5.105",
-  "notes": "修复坐标录制：点“撤销”那一下会被当成一次点击再录一步、并转发给下层 App 多点一次；现在按下即标记，抬手直接吞掉",
+  "versionCode": 327,
+  "versionName": "0.5.106",
+  "notes": "修复按键录制从未生效：无障碍配置只有 canRequestFilterKeyEvents，没加 flagRequestFilterKeyEvents，系统不会派发返回/主页/多任务键，录制里从来没有按键步骤",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1845774cf9664864fd8ba2dce4205127a5457e97c6eea37e9453d7a2a441ce01"
+  "sha256": "96da1ab0a05ed824e686327f0fedddfc66f528177dd1570c6f726699e42574dc"
 }
