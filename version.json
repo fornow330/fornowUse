@@ -1,7 +1,7 @@
 {
-  "versionCode": 330,
-  "versionName": "0.5.109",
-  "notes": "1. 修「一句话建规则」把 null 写进规则：JsonNull 也是 JsonPrimitive，content 恰好是字符串 \"null\"，模型把 name/icon/text/url/group 写成 null 时，规则名会变成「null」、动作变成「复制文本 null」「输入 null」「打开链接 null」。现在清洗阶段把 JSON null 与字符串 \"null\"/\"None\" 一律按缺失处理，新增单测 NullFieldRepairTest。\n2. 沿用上版：断点续跑沿用原任务步数上限、录制可录返回/主页/多任务键、导入规则动作前等待夹 60 秒。",
+  "versionCode": 331,
+  "versionName": "0.5.110",
+  "notes": "1. 修「批量点击」被 60 秒限时截断：动作限时原来写死 60 秒，「点 100 次、每次隔 3 秒」需要 300 秒，跑到第 20 次判「动作超时（60s）」，按钮只点一半还怪超时。现在按 次数×(间隔+每轮读屏余量) 计算，最多 25 分钟。\n2. 批量点击间隔显示与执行对齐：执行端夹 300–5000ms，但编辑器不夹、描述也不写间隔——填 9000 会静默变 5000。现在编辑器夹取并在输入框标注范围，动作描述按夹后值显示「每次间隔 X 秒」，新增单测 RepeatClickDescTest。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "7912371b5d40f1b00dc94ba282170b51e50a0ce967098f5de710734084cff2cf"
+  "sha256": "960b2f030a2ff993838e1ef844d1ea749cc62388bbf12bc203b30d05d216b8c0"
 }
