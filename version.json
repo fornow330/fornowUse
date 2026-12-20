@@ -1,7 +1,7 @@
 {
-  "versionCode": 325,
-  "versionName": "0.5.104",
-  "notes": "修复脚本回放收尾口径：手动停止 / 敏感应用 40 步上限 / 连续空滑判断到底，都不再笼统写成“部分步骤失败”，改为各自原因",
+  "versionCode": 326,
+  "versionName": "0.5.105",
+  "notes": "修复坐标录制：点“撤销”那一下会被当成一次点击再录一步、并转发给下层 App 多点一次；现在按下即标记，抬手直接吞掉",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "fab0a014f0facc0bdfa5d6a2314b36cd6583089862ab6c1685dea300842418a9"
+  "sha256": "1845774cf9664864fd8ba2dce4205127a5457e97c6eea37e9453d7a2a441ce01"
 }
