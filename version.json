@@ -1,7 +1,7 @@
 {
-  "versionCode": 319,
-  "versionName": "0.5.98",
-  "notes": "0.5.98：比价结果导出的 CSV 第一格价格不再带「价格：」前缀（采集列前的空格导致去前缀失效）。",
+  "versionCode": 320,
+  "versionName": "0.5.99",
+  "notes": "0.5.99：双指缩放手势落点限制在屏幕内（贴边时不再静默失败）；规则编辑器删除分段立刻排落盘。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8facb3ee199ea24993eb7506136cb294370a1782d8c7439f3de5a9d2540a52c5"
+  "sha256": "5db881cb57c3e63250832943ced133472028390be7cbdfe62964da753aa3c83a"
 }
