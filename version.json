@@ -1,7 +1,7 @@
 {
-  "versionCode": 328,
-  "versionName": "0.5.107",
-  "notes": "修复导入的规则/脚本可带超大 delayBefore，导致执行时无声卡住几小时：动作前等待与脚本每步等待统一夹到 0–60 秒并留日志",
+  "versionCode": 329,
+  "versionName": "0.5.108",
+  "notes": "1. 断点续跑不再一律按 30 步重开：原来步数上限设成 10 的任务，从第 8 步「继续上次」会多给 22 步，页面还显示「第 8/30 步」；现在断点里一并保存原任务的步数上限，续跑沿用它，老断点缺字段时按 30 兜底。\n2. 沿用上版：录制可录返回/主页/多任务键、导入规则的动作前等待夹 60 秒、脚本收尾按真实原因提示。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e07293de649476d7395ac5d83a6af945097da04529fc62829fc80b0e7e4dfcdc"
+  "sha256": "d1951804a35368a87a4d2c5d2d0ef9e5a739adee08b97be78a1a1a6a8bc9a689"
 }
