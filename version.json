@@ -1,7 +1,7 @@
 {
-  "versionCode": 320,
-  "versionName": "0.5.99",
-  "notes": "0.5.99：双指缩放手势落点限制在屏幕内（贴边时不再静默失败）；规则编辑器删除分段立刻排落盘。",
+  "versionCode": 321,
+  "versionName": "0.5.100",
+  "notes": "修正用时显示（<1s 显示毫秒、1 分钟以上显示分秒）；延时条件描述不再出现 3.0/1.234 这种不定位数",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5db881cb57c3e63250832943ced133472028390be7cbdfe62964da753aa3c83a"
+  "sha256": "c31d2808a30966350e2690537fae32e516c60e8cee47805f7023feaf0e0a21b0"
 }
