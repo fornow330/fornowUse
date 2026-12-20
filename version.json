@@ -1,7 +1,7 @@
 {
-  "versionCode": 324,
-  "versionName": "0.5.103",
-  "notes": "修复：AI 长操作提示词谎称坐标是 0–1000（实际只接受 element_index，模型因此乱猜）；一句话建规则的“需真实操作界面”判定把 买/输入/关注/发送 等泛词也算进去，误伤纯提醒需求",
+  "versionCode": 325,
+  "versionName": "0.5.104",
+  "notes": "修复脚本回放收尾口径：手动停止 / 敏感应用 40 步上限 / 连续空滑判断到底，都不再笼统写成“部分步骤失败”，改为各自原因",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d3cad348758b88fa90697f93cdefc4b1e4a19b61ca92bb25143c4eca6a28e519"
+  "sha256": "fab0a014f0facc0bdfa5d6a2314b36cd6583089862ab6c1685dea300842418a9"
 }
