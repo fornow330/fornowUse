@@ -1,7 +1,7 @@
 {
-  "versionCode": 314,
-  "versionName": "0.5.93",
-  "notes": "0.5.93：修复规则「执行其他规则」在重复多轮时被误判成嵌套成环而跳过；等待类动作支持中途停止、超时秒数按实际值显示",
+  "versionCode": 315,
+  "versionName": "0.5.94",
+  "notes": "0.5.94：悬浮条不再吞手势——顶部 150dp 宽带内的滑动/长按/拖动按「点/长按/滑」还原注入给下层 App，录制时顶区滑不动、长按没反应的问题已修；回放条同改。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "09783bb65eca33cb80bc2c8413fcc908c61cd858185c273322439828debc102a"
+  "sha256": "44cc3450fff82bf0bb1c0eb74b2d0ce92c4f743d53b1bc94f3decbee695508ee"
 }
