@@ -1,7 +1,7 @@
 {
-  "versionCode": 322,
-  "versionName": "0.5.101",
-  "notes": "修复：复制崩溃日志后崩溃记录未清除，同一崩溃每次启动重复弹窗；触发器主文件损坏时从备份恢复后写回主文件",
+  "versionCode": 323,
+  "versionName": "0.5.102",
+  "notes": "修复：清空任务回放时目录解析不一致（外置存储不可用会残留旧截图）；接管等待超时的日志误导为“接管完成”；回放与说明文案改为“每 3 步一张”；导入规则提示不再截断名字",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c86c8e3d52fa0497e49b6bc1405402881d2e5f2fa47d938ffba415766007ab5f"
+  "sha256": "2eef08b08029aebe37d0ffe6ebc0f690fa8db22a19a86068c1d339c2a22154c1"
 }
