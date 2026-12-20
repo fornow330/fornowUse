@@ -1,7 +1,7 @@
 {
-  "versionCode": 327,
-  "versionName": "0.5.106",
-  "notes": "修复按键录制从未生效：无障碍配置只有 canRequestFilterKeyEvents，没加 flagRequestFilterKeyEvents，系统不会派发返回/主页/多任务键，录制里从来没有按键步骤",
+  "versionCode": 328,
+  "versionName": "0.5.107",
+  "notes": "修复导入的规则/脚本可带超大 delayBefore，导致执行时无声卡住几小时：动作前等待与脚本每步等待统一夹到 0–60 秒并留日志",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "96da1ab0a05ed824e686327f0fedddfc66f528177dd1570c6f726699e42574dc"
+  "sha256": "e07293de649476d7395ac5d83a6af945097da04529fc62829fc80b0e7e4dfcdc"
 }
