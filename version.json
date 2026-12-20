@@ -1,7 +1,7 @@
 {
-  "versionCode": 323,
-  "versionName": "0.5.102",
-  "notes": "修复：清空任务回放时目录解析不一致（外置存储不可用会残留旧截图）；接管等待超时的日志误导为“接管完成”；回放与说明文案改为“每 3 步一张”；导入规则提示不再截断名字",
+  "versionCode": 324,
+  "versionName": "0.5.103",
+  "notes": "修复：AI 长操作提示词谎称坐标是 0–1000（实际只接受 element_index，模型因此乱猜）；一句话建规则的“需真实操作界面”判定把 买/输入/关注/发送 等泛词也算进去，误伤纯提醒需求",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2eef08b08029aebe37d0ffe6ebc0f690fa8db22a19a86068c1d339c2a22154c1"
+  "sha256": "d3cad348758b88fa90697f93cdefc4b1e4a19b61ca92bb25143c4eca6a28e519"
 }
