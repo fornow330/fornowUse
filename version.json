@@ -1,7 +1,7 @@
 {
-  "versionCode": 318,
-  "versionName": "0.5.97",
-  "notes": "0.5.97：任务战绩平均耗时不显示「0 秒」（不足 1 秒按毫秒显示）；AI 长操作「存进脚本库」写盘失败不再谎报成功。",
+  "versionCode": 319,
+  "versionName": "0.5.98",
+  "notes": "0.5.98：比价结果导出的 CSV 第一格价格不再带「价格：」前缀（采集列前的空格导致去前缀失效）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b4252332227bccfa2b196f34eb5c00476c235ec2c62f9be72854214d18619063"
+  "sha256": "8facb3ee199ea24993eb7506136cb294370a1782d8c7439f3de5a9d2540a52c5"
 }
