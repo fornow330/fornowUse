@@ -1,7 +1,7 @@
 {
-  "versionCode": 321,
-  "versionName": "0.5.100",
-  "notes": "修正用时显示（<1s 显示毫秒、1 分钟以上显示分秒）；延时条件描述不再出现 3.0/1.234 这种不定位数",
+  "versionCode": 322,
+  "versionName": "0.5.101",
+  "notes": "修复：复制崩溃日志后崩溃记录未清除，同一崩溃每次启动重复弹窗；触发器主文件损坏时从备份恢复后写回主文件",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c31d2808a30966350e2690537fae32e516c60e8cee47805f7023feaf0e0a21b0"
+  "sha256": "c86c8e3d52fa0497e49b6bc1405402881d2e5f2fa47d938ffba415766007ab5f"
 }
