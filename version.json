@@ -1,7 +1,7 @@
 {
-  "versionCode": 317,
-  "versionName": "0.5.96",
-  "notes": "0.5.96：脚本编辑页删/插中间步骤后，后面各行序号不再停在旧值；步骤列表按位置重绑。",
+  "versionCode": 318,
+  "versionName": "0.5.97",
+  "notes": "0.5.97：任务战绩平均耗时不显示「0 秒」（不足 1 秒按毫秒显示）；AI 长操作「存进脚本库」写盘失败不再谎报成功。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a25a55145784ac75ed8fa194b356ffc23caa5f65c5476353c6ee3e29a44e9ad1"
+  "sha256": "b4252332227bccfa2b196f34eb5c00476c235ec2c62f9be72854214d18619063"
 }
