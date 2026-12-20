@@ -1,7 +1,7 @@
 {
-  "versionCode": 316,
-  "versionName": "0.5.95",
-  "notes": "0.5.95：修复一句话建规则时「网络类型」字段被清洗丢掉（说移动数据却存成 WiFi）；模型速度统计不再显示「0 秒」。",
+  "versionCode": 317,
+  "versionName": "0.5.96",
+  "notes": "0.5.96：脚本编辑页删/插中间步骤后，后面各行序号不再停在旧值；步骤列表按位置重绑。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e83848e9abb71485a4175873f8bd4e4d6eeddecdc83323e764f43aea8336b4f0"
+  "sha256": "a25a55145784ac75ed8fa194b356ffc23caa5f65c5476353c6ee3e29a44e9ad1"
 }
