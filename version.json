@@ -1,7 +1,7 @@
 {
-  "versionCode": 338,
-  "versionName": "0.5.117",
-  "notes": "修复分段规则被判成「没有动作」：一键运行、悬浮球、摇一摇、通知栏磁贴、桌面小组件、桌面快捷方式、长按图标快捷入口全部会拦下或干脆不列出分段规则。",
+  "versionCode": 339,
+  "versionName": "0.5.118",
+  "notes": "修复更新检查的竞态：8 条线路并发取清单时，最后一条结果刚入队就可能被判成「所有线路都没拿到版本清单」，误报网络不通；版本号比较收敛成统一规则并补单测。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "dc23a57cb557c7922aa4f2cc23c54db5130d9081a028bd1c539cf03fac866c6e"
+  "sha256": "c7b3281f0b9c2b668a8c44e33e3fd4e77241002618221c5f5b464d8fe13af543"
 }
