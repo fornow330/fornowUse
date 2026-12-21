@@ -1,7 +1,7 @@
 {
-  "versionCode": 354,
-  "versionName": "0.5.133",
-  "notes": "悬浮球一键运行不再执行已停用规则；动作「运行规则」不再绕过子规则的停用状态（跳过不计失败）；首页「立即运行」被拦时给出提示",
+  "versionCode": 355,
+  "versionName": "0.5.134",
+  "notes": "结果推送支持企业微信/飞书机器人（自动换成对方要求的请求体，原来必被 4xx 拒）；录制滚动的内容位移兜底与合并结算改用单调钟，系统对时后不再漏录滚动",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "21d9e8920806b7103821298ab65140b218835d20afcfcc198e7d62a90fd0ab37"
+  "sha256": "9f1825c461ae2b3bb549cfe7bb2a838d613eaa7a3bcb008c9c4f8f635ae743ae"
 }
