@@ -1,7 +1,7 @@
 {
-  "versionCode": 353,
-  "versionName": "0.5.132",
-  "notes": "敏感应用一小时配额在系统时间回拨后不再长期误拦；删除规则时回收已分配的闹钟 requestCode；断点续跑在时间回拨后按过期作废",
+  "versionCode": 354,
+  "versionName": "0.5.133",
+  "notes": "悬浮球一键运行不再执行已停用规则；动作「运行规则」不再绕过子规则的停用状态（跳过不计失败）；首页「立即运行」被拦时给出提示",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a777e41239768677c0d03be65197fa826bcb3b3f1811d3a8764a57d6c6af3fbe"
+  "sha256": "21d9e8920806b7103821298ab65140b218835d20afcfcc198e7d62a90fd0ab37"
 }
