@@ -1,7 +1,7 @@
 {
-  "versionCode": 341,
-  "versionName": "0.5.120",
-  "notes": "任务链加总环数上限（12 环）：两条规则互相接力且各自耗时超 3 秒时，原来会无限循环，前台服务与通知一直挂着。",
+  "versionCode": 342,
+  "versionName": "0.5.121",
+  "notes": "0.5.121：比价采集滚不动时不再重复读同一屏（避免同一商品重复出现）；比价 CSV 带 UTF-8 BOM，Excel 打开不再乱码",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a468b43a3fb0b1b56b7cd35b8a0bf8b0993959ce625c6aa9af828963716517f6"
+  "sha256": "a6d698c5a6527cd82de3c2a65706c42710f45c6b3f976d5a3c0afd9178c3cf11"
 }
