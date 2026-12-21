@@ -1,7 +1,7 @@
 {
-  "versionCode": 350,
-  "versionName": "0.5.129",
-  "notes": "1. 任务结束推送（Webhook）原来不分状态码一律记「结果推送 500」，推送被服务端拒绝也像成功；现在 2xx 才记成功，失败会写明 HTTP 码并带出对方返回的 errcode/errmsg（最多 300 字）；\n2. 新增 3 项推送 JSON 转义单测；\n3. 继续逐文件巡检，未发现新的玩法/逻辑异常。",
+  "versionCode": 351,
+  "versionName": "0.5.130",
+  "notes": "1. 已装应用列表缓存在系统时间被回拨后会永远不刷新，新装/卸载的 App 一直看不到，改为负差值按过期；\n2. 失败归因文案「固定 30 步」与实际可变上限不符，改成「默认 30 步」；\n3. OCR 空文本块不再进缓存（避免界面描述里出现空段、浪费字数预算）；裁剪位图创建失败时退回整屏识别，不再把异常抛给找字/长操作调用方。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "946e27a8ba681cf975075cb343dba83c769c8e67769ce0f14e54b048ebf8af7c"
+  "sha256": "c0232a5d8e6097b452030bfc4954c1c9d4d224ce64bc4c6b099a89e88a7add9c"
 }
