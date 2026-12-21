@@ -1,7 +1,7 @@
 {
-  "versionCode": 349,
-  "versionName": "0.5.128",
-  "notes": "1. 敏感应用保护的滑动时长抖动原本 2 秒封顶，录制的慢速拖动（拖拽排序/精确滚动）回放时被砍短导致拖不准，改为 15 秒封顶并新增 3 项单测；\n2. 继续逐文件巡检，未发现新的玩法/逻辑异常。",
+  "versionCode": 350,
+  "versionName": "0.5.129",
+  "notes": "1. 任务结束推送（Webhook）原来不分状态码一律记「结果推送 500」，推送被服务端拒绝也像成功；现在 2xx 才记成功，失败会写明 HTTP 码并带出对方返回的 errcode/errmsg（最多 300 字）；\n2. 新增 3 项推送 JSON 转义单测；\n3. 继续逐文件巡检，未发现新的玩法/逻辑异常。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "eb021cd345f50fa2b0ee9cad95a8e2f060bf059bdcc8ddb165b0e23c4a12e719"
+  "sha256": "946e27a8ba681cf975075cb343dba83c769c8e67769ce0f14e54b048ebf8af7c"
 }
