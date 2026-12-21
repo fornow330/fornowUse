@@ -1,7 +1,7 @@
 {
-  "versionCode": 343,
-  "versionName": "0.5.122",
-  "notes": "0.5.122：修「规则时间轴」遇到导入规则里非法星期值(days 含 0/8)时整页闪退；首页搜索现在能搜到分段规则里的动作",
+  "versionCode": 344,
+  "versionName": "0.5.123",
+  "notes": "0.5.123：修「运行脚本」「执行其他规则」两个动作被 10 秒限时掐断（日志误报动作超时）；改为各给 10 分钟，脚本/嵌套规则不再跑一半",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "58c8f69bcc6b2080ca9185a99823a818b3bdb76f9136eab573a9e5c5740d8e05"
+  "sha256": "861bb91260dfc70bfbf8aad8d3269fb98393fdb1acbefda8b3d183220e247a0e"
 }
