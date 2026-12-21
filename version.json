@@ -1,7 +1,7 @@
 {
-  "versionCode": 336,
-  "versionName": "0.5.115",
-  "notes": "修复任务看板把「等待接管超时/输入密码超时/模型乱返回」等真失败误判为手动停止、导致成功率被抬高；失败原因排行新增「等待接管超时」。",
+  "versionCode": 337,
+  "versionName": "0.5.116",
+  "notes": "修复找图忽略识别区域：规则里框了「右上角」找图/找图条件，实际仍全屏匹配，会点到别处同款图标；顺带修复「选择应用」打开时列表空白（必须输入字才出现）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c4cb09f23feae343b6fd5617c4ed21dccb736c573a63bd453e6a8b7f36583597"
+  "sha256": "2af99ad135f7b038ecb5e515795fb3501f51f8e825b15ef24a19fec5ac733b3b"
 }
