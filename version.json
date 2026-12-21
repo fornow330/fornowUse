@@ -1,7 +1,7 @@
 {
-  "versionCode": 352,
-  "versionName": "0.5.131",
-  "notes": "修复脚本并发运行抢占：先抢锁再置运行态，抢锁失败不再把正在跑的任务误标为结束；脚本列表运行前提示已有任务在跑；云模板自动刷新在系统时间回拨后仍能刷新",
+  "versionCode": 353,
+  "versionName": "0.5.132",
+  "notes": "敏感应用一小时配额在系统时间回拨后不再长期误拦；删除规则时回收已分配的闹钟 requestCode；断点续跑在时间回拨后按过期作废",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e02445d1ecbdf50e8e72550369cbb85fb5b3d8826cef4baf044c3114b88cf297"
+  "sha256": "a777e41239768677c0d03be65197fa826bcb3b3f1811d3a8764a57d6c6af3fbe"
 }
