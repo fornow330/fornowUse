@@ -1,7 +1,7 @@
 {
-  "versionCode": 344,
-  "versionName": "0.5.123",
-  "notes": "0.5.123：修「运行脚本」「执行其他规则」两个动作被 10 秒限时掐断（日志误报动作超时）；改为各给 10 分钟，脚本/嵌套规则不再跑一半",
+  "versionCode": 345,
+  "versionName": "0.5.124",
+  "notes": "0.5.124：修 Android 8/9（minSdk 26）上录制「双指缩放」一点就闪退——getRawX(index)/getRawY(index) 是 API 29 才有的重载，已加低版本兼容取坐标",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "861bb91260dfc70bfbf8aad8d3269fb98393fdb1acbefda8b3d183220e247a0e"
+  "sha256": "532211a4541e34107b6a2d566716f3f3ac7716e03edfb26d0cbdcb4e9442020b"
 }
