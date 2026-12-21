@@ -1,7 +1,7 @@
 {
-  "versionCode": 347,
-  "versionName": "0.5.126",
-  "notes": "1. 坐标录制时点击事件来源节点用完未回收，长时间录制内存持续上涨，已修复；\n2. 自动检查更新进行中手动点「检查更新」原来毫无反应，现在会提示「正在检查更新」。\n3. 继续逐个文件巡检其余代码，未发现新的玩法/逻辑异常。",
+  "versionCode": 348,
+  "versionName": "0.5.127",
+  "notes": "1. HTTP 请求动作的响应体原来无上限读取，对端返回超大响应会直接吃掉内存，现限制 64KB；\n2. 继续逐文件巡检，未发现新的玩法/逻辑异常。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "f765183ad0d9bb6a3d527b6ab72084fab52df9dc9105ab7b6b4fd5c1617bf1f1"
+  "sha256": "c89b511c39015790a4491d4de18a0c00b66fc23c1576ad6877ffe8b5f757d9f9"
 }
