@@ -1,7 +1,7 @@
 {
-  "versionCode": 348,
-  "versionName": "0.5.127",
-  "notes": "1. HTTP 请求动作的响应体原来无上限读取，对端返回超大响应会直接吃掉内存，现限制 64KB；\n2. 继续逐文件巡检，未发现新的玩法/逻辑异常。",
+  "versionCode": 349,
+  "versionName": "0.5.128",
+  "notes": "1. 敏感应用保护的滑动时长抖动原本 2 秒封顶，录制的慢速拖动（拖拽排序/精确滚动）回放时被砍短导致拖不准，改为 15 秒封顶并新增 3 项单测；\n2. 继续逐文件巡检，未发现新的玩法/逻辑异常。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c89b511c39015790a4491d4de18a0c00b66fc23c1576ad6877ffe8b5f757d9f9"
+  "sha256": "eb021cd345f50fa2b0ee9cad95a8e2f060bf059bdcc8ddb165b0e23c4a12e719"
 }
