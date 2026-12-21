@@ -1,7 +1,7 @@
 {
-  "versionCode": 337,
-  "versionName": "0.5.116",
-  "notes": "修复找图忽略识别区域：规则里框了「右上角」找图/找图条件，实际仍全屏匹配，会点到别处同款图标；顺带修复「选择应用」打开时列表空白（必须输入字才出现）。",
+  "versionCode": 338,
+  "versionName": "0.5.117",
+  "notes": "修复分段规则被判成「没有动作」：一键运行、悬浮球、摇一摇、通知栏磁贴、桌面小组件、桌面快捷方式、长按图标快捷入口全部会拦下或干脆不列出分段规则。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2af99ad135f7b038ecb5e515795fb3501f51f8e825b15ef24a19fec5ac733b3b"
+  "sha256": "dc23a57cb557c7922aa4f2cc23c54db5130d9081a028bd1c539cf03fac866c6e"
 }
