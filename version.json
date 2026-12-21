@@ -1,7 +1,7 @@
 {
-  "versionCode": 342,
-  "versionName": "0.5.121",
-  "notes": "0.5.121：比价采集滚不动时不再重复读同一屏（避免同一商品重复出现）；比价 CSV 带 UTF-8 BOM，Excel 打开不再乱码",
+  "versionCode": 343,
+  "versionName": "0.5.122",
+  "notes": "0.5.122：修「规则时间轴」遇到导入规则里非法星期值(days 含 0/8)时整页闪退；首页搜索现在能搜到分段规则里的动作",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a6d698c5a6527cd82de3c2a65706c42710f45c6b3f976d5a3c0afd9178c3cf11"
+  "sha256": "58c8f69bcc6b2080ca9185a99823a818b3bdb76f9136eab573a9e5c5740d8e05"
 }
