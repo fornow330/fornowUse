@@ -1,7 +1,7 @@
 {
-  "versionCode": 339,
-  "versionName": "0.5.118",
-  "notes": "修复更新检查的竞态：8 条线路并发取清单时，最后一条结果刚入队就可能被判成「所有线路都没拿到版本清单」，误报网络不通；版本号比较收敛成统一规则并补单测。",
+  "versionCode": 340,
+  "versionName": "0.5.119",
+  "notes": "修复分段规则无视规则级前置条件：设了「只在 WiFi 下」「只在 8:00–22:00」等前置后，分段规则仍会照跑。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c7b3281f0b9c2b668a8c44e33e3fd4e77241002618221c5f5b464d8fe13af543"
+  "sha256": "f2ead3c6f94e6ffebf147830eecbe0100a5f140c95a90de9e184d86bd5e52131"
 }
