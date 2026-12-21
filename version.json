@@ -1,7 +1,7 @@
 {
-  "versionCode": 340,
-  "versionName": "0.5.119",
-  "notes": "修复分段规则无视规则级前置条件：设了「只在 WiFi 下」「只在 8:00–22:00」等前置后，分段规则仍会照跑。",
+  "versionCode": 341,
+  "versionName": "0.5.120",
+  "notes": "任务链加总环数上限（12 环）：两条规则互相接力且各自耗时超 3 秒时，原来会无限循环，前台服务与通知一直挂着。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "f2ead3c6f94e6ffebf147830eecbe0100a5f140c95a90de9e184d86bd5e52131"
+  "sha256": "a468b43a3fb0b1b56b7cd35b8a0bf8b0993959ce625c6aa9af828963716517f6"
 }
