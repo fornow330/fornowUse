@@ -1,7 +1,7 @@
 {
-  "versionCode": 335,
-  "versionName": "0.5.114",
-  "notes": "1. 补白名单漏洞：「限定运行的应用」漏了「运行另一条规则」这个动作。原来它直接放行，嵌套规则里的点击/滑动/找字找图可以在任意应用里跑，等于一键绕过用户设的应用限制。现在把 RunRule 也纳入前台应用校验（与点击、滑动、运行脚本同一口径）。\n2. 沿用上版：找字/找图动作限时按各自 waitMs 计算，不再被固定 30 秒截断。",
+  "versionCode": 336,
+  "versionName": "0.5.115",
+  "notes": "修复任务看板把「等待接管超时/输入密码超时/模型乱返回」等真失败误判为手动停止、导致成功率被抬高；失败原因排行新增「等待接管超时」。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "0c4b40bf5d0a01286a152d7cffff12705bb6eb3e01c0ef3ed6dd2c102806f854"
+  "sha256": "c4cb09f23feae343b6fd5617c4ed21dccb736c573a63bd453e6a8b7f36583597"
 }
