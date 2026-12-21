@@ -1,7 +1,7 @@
 {
-  "versionCode": 345,
-  "versionName": "0.5.124",
-  "notes": "0.5.124：修 Android 8/9（minSdk 26）上录制「双指缩放」一点就闪退——getRawX(index)/getRawY(index) 是 API 29 才有的重载，已加低版本兼容取坐标",
+  "versionCode": 346,
+  "versionName": "0.5.125",
+  "notes": "0.5.125：修比价采集的价格被截断——千元以上（1299元/¥1299.00）只取前三位变 129，比价结论会反；新增 PriceText 统一识别与归一化",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "532211a4541e34107b6a2d566716f3f3ac7716e03edfb26d0cbdcb4e9442020b"
+  "sha256": "38f574dab10cf8ad59c554d8b02d56b72e64bfb3db27d5870f049f31fea59896"
 }
