@@ -1,7 +1,7 @@
 {
-  "versionCode": 346,
-  "versionName": "0.5.125",
-  "notes": "0.5.125：修比价采集的价格被截断——千元以上（1299元/¥1299.00）只取前三位变 129，比价结论会反；新增 PriceText 统一识别与归一化",
+  "versionCode": 347,
+  "versionName": "0.5.126",
+  "notes": "1. 坐标录制时点击事件来源节点用完未回收，长时间录制内存持续上涨，已修复；\n2. 自动检查更新进行中手动点「检查更新」原来毫无反应，现在会提示「正在检查更新」。\n3. 继续逐个文件巡检其余代码，未发现新的玩法/逻辑异常。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "38f574dab10cf8ad59c554d8b02d56b72e64bfb3db27d5870f049f31fea59896"
+  "sha256": "f765183ad0d9bb6a3d527b6ab72084fab52df9dc9105ab7b6b4fd5c1617bf1f1"
 }
