@@ -1,8 +1,8 @@
 {
-  "versionCode": 370,
-  "versionName": "0.5.149",
-  "notes": "漏触发提醒不再把「暂停自动」当成故障：暂停期间不报警，恢复时重置计时基准；撤销 0.5.148 里与派发器重复的「最近规则」写入。",
+  "versionCode": 371,
+  "versionName": "0.5.150",
+  "notes": "打开应用失败原因区分（未选应用/无启动界面/未安装）；云模板下载加1MB上限防OOM；保存规则不再主线程全量读盘，静默保存不再反复拉起守护服务",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "bba23c1dd638f45f8dab0ce09807f81a4fed0477ba7833b8fc23f0f925506b64",
-  "size": 9266292
+  "sha256": "7f5d33c3342067513f024f2a4ed00104d5d102daeb4ed75457e5335be56f3040",
+  "size": 9266896
 }
