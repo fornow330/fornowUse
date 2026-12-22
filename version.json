@@ -1,7 +1,7 @@
 {
-  "versionCode": 361,
-  "versionName": "0.5.140",
-  "notes": "更新清单读取加上限，防止自定义地址指向大文件时内存暴涨；守护服务关闭后不再执行排队中的条件触发",
+  "versionCode": 362,
+  "versionName": "0.5.141",
+  "notes": "框选区域逐边夹紧（拖边框不再整框漂移）；转屏/分屏后取景坐标与模板裁剪跟随新窗口尺寸",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b6b96a1574e812bd54d9b37e007c31642cba764d56c5d891cf995472c2bd2ba0"
+  "sha256": "277666d1938b5398e49a98002156b8a49e64ebc3d98d17c93707bc5c0f6e026e"
 }
