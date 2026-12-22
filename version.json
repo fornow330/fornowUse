@@ -1,8 +1,8 @@
 {
-  "versionCode": 363,
-  "versionName": "0.5.142",
-  "notes": "修复规则编辑页“停止输入前最后一次修改可能不落盘”；修复模型返回大小写变体动作类型被静默丢弃；其余全量巡检无新增缺陷",
+  "versionCode": 364,
+  "versionName": "0.5.143",
+  "notes": "修复刚启用的规则被误报「一直没跑起来」；分段规则卡片动作数显示为空；输入时无障碍节点泄漏",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "954525d0be01bd522e55ab4319241872dad7d0f8ed565868f57fcc42f492c45d",
-  "size": 9264912
+  "sha256": "fe5043620a1269ccfbe28d8c089f4e8174034b27b9845d59ba9d4df45e749d0d",
+  "size": 9265120
 }
