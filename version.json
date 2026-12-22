@@ -1,7 +1,7 @@
 {
-  "versionCode": 358,
-  "versionName": "0.5.137",
-  "notes": "图标颜色下标防越界；屏幕尺寸缓存跟随窗口变化；恢复设置项计数修正",
+  "versionCode": 359,
+  "versionName": "0.5.138",
+  "notes": "取景小球拖出屏幕后自动夹回可视区；模式切换刷新小球文案；取景「取消」可直接退出；悬浮层不可用不再丢失取景回调",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "f2763952a1bc03167f27c08811007bf8fc7e80ce2c421757b4d1ee18c0306630"
+  "sha256": "0b0ea0b1c7de7f96ab1e1fc46618adbb33f587a9544b8be7fffe1fc66d96c159"
 }
