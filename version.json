@@ -1,7 +1,7 @@
 {
-  "versionCode": 359,
-  "versionName": "0.5.138",
-  "notes": "取景小球拖出屏幕后自动夹回可视区；模式切换刷新小球文案；取景「取消」可直接退出；悬浮层不可用不再丢失取景回调",
+  "versionCode": 360,
+  "versionName": "0.5.139",
+  "notes": "守护通知启用条数随规则变化实时刷新；清空日志不再把落盘计数减成负数（日志页刷新更准）",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "0b0ea0b1c7de7f96ab1e1fc46618adbb33f587a9544b8be7fffe1fc66d96c159"
+  "sha256": "37ee6c5ffd7b1cf2c79bf4bd62633826ed49c6a4d56215171772dba42e516a24"
 }
