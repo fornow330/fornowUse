@@ -1,8 +1,8 @@
 {
-  "versionCode": 369,
-  "versionName": "0.5.148",
-  "notes": "修复「最近手动跑过的规则」从未被记录：摇一摇此前永远提示还没手动跑过、磁贴/小组件/悬浮球也只会跑第一条；现在手动执行后会记住，下次快捷入口默认跑它。",
+  "versionCode": 370,
+  "versionName": "0.5.149",
+  "notes": "漏触发提醒不再把「暂停自动」当成故障：暂停期间不报警，恢复时重置计时基准；撤销 0.5.148 里与派发器重复的「最近规则」写入。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "9a41f689fcf3a34f54787c2ff20f65b7b689a7480ef630d0e4aa946861712067",
-  "size": 9266044
+  "sha256": "bba23c1dd638f45f8dab0ce09807f81a4fed0477ba7833b8fc23f0f925506b64",
+  "size": 9266292
 }
