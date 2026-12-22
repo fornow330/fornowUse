@@ -1,8 +1,8 @@
 {
-  "versionCode": 364,
-  "versionName": "0.5.143",
-  "notes": "修复刚启用的规则被误报「一直没跑起来」；分段规则卡片动作数显示为空；输入时无障碍节点泄漏",
+  "versionCode": 365,
+  "versionName": "0.5.144",
+  "notes": "长操作引擎：重跑失败步骤在界面被占用时不再丢失失败现场；排队任务交接抢不到界面锁时重试4次，仍失败则保留在队列首并落盘，不再凭空消失。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "fe5043620a1269ccfbe28d8c089f4e8174034b27b9845d59ba9d4df45e749d0d",
-  "size": 9265120
+  "sha256": "1cc95c0d79e6f6b271227dc1ce3e3480edc2072d0f85033cd928260531739e7e",
+  "size": 9265480
 }
