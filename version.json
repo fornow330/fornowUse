@@ -1,8 +1,8 @@
 {
-  "versionCode": 366,
-  "versionName": "0.5.145",
-  "notes": "排队任务续跑历史随队列一起落盘，进程被杀后恢复不再从零开始；清空推送地址时同步关闭自动推送，避免显示「开」却一条不推。",
+  "versionCode": 367,
+  "versionName": "0.5.146",
+  "notes": "续跑/开始按钮在界面被占用或队列已满时不再假装已开始（三处提示）；语音下任务没听清给提示；录制锚点补充不再因设备慢而放弃。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e4a7fef1acae6d0cf5bb680554956406c2f973f8465f34e693853e81daa4a5d8",
-  "size": 9265760
+  "sha256": "8fe130c35b66d3e1051be68ad14cd97636cc0be200eee7babe46da0fd058adfc",
+  "size": 9265932
 }
