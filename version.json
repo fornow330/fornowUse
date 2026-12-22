@@ -1,7 +1,8 @@
 {
-  "versionCode": 362,
-  "versionName": "0.5.141",
-  "notes": "框选区域逐边夹紧（拖边框不再整框漂移）；转屏/分屏后取景坐标与模板裁剪跟随新窗口尺寸",
+  "versionCode": 363,
+  "versionName": "0.5.142",
+  "notes": "修复规则编辑页“停止输入前最后一次修改可能不落盘”；修复模型返回大小写变体动作类型被静默丢弃；其余全量巡检无新增缺陷",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "277666d1938b5398e49a98002156b8a49e64ebc3d98d17c93707bc5c0f6e026e"
+  "sha256": "954525d0be01bd522e55ab4319241872dad7d0f8ed565868f57fcc42f492c45d",
+  "size": 9264912
 }
