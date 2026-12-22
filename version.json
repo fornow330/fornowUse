@@ -1,7 +1,7 @@
 {
-  "versionCode": 360,
-  "versionName": "0.5.139",
-  "notes": "守护通知启用条数随规则变化实时刷新；清空日志不再把落盘计数减成负数（日志页刷新更准）",
+  "versionCode": 361,
+  "versionName": "0.5.140",
+  "notes": "更新清单读取加上限，防止自定义地址指向大文件时内存暴涨；守护服务关闭后不再执行排队中的条件触发",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "37ee6c5ffd7b1cf2c79bf4bd62633826ed49c6a4d56215171772dba42e516a24"
+  "sha256": "b6b96a1574e812bd54d9b37e007c31642cba764d56c5d891cf995472c2bd2ba0"
 }
