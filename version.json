@@ -1,8 +1,8 @@
 {
-  "versionCode": 367,
-  "versionName": "0.5.146",
-  "notes": "续跑/开始按钮在界面被占用或队列已满时不再假装已开始（三处提示）；语音下任务没听清给提示；录制锚点补充不再因设备慢而放弃。",
+  "versionCode": 368,
+  "versionName": "0.5.147",
+  "notes": "后台线程拆分：规则派发不再堵住编辑器保存与桌面组件刷新；「等待」动作对话框按执行端上限夹取并提示。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8fe130c35b66d3e1051be68ad14cd97636cc0be200eee7babe46da0fd058adfc",
-  "size": 9265932
+  "sha256": "8d4e4018d25ae3e325d17ab271978a263f5f308ce33a26c3f230d5a2ba6172a2",
+  "size": 9265840
 }
