@@ -1,7 +1,7 @@
 {
-  "versionCode": 357,
-  "versionName": "0.5.136",
-  "notes": "严格级别英文风险词改整词匹配；长操作计时改用单调时钟",
+  "versionCode": 358,
+  "versionName": "0.5.137",
+  "notes": "图标颜色下标防越界；屏幕尺寸缓存跟随窗口变化；恢复设置项计数修正",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "97ea77929185d9521a2ad7f3714151fbf053c85bf0727cf2e004e4f381c2b236"
+  "sha256": "f2763952a1bc03167f27c08811007bf8fc7e80ce2c421757b4d1ee18c0306630"
 }
