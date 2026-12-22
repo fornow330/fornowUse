@@ -1,8 +1,8 @@
 {
-  "versionCode": 365,
-  "versionName": "0.5.144",
-  "notes": "长操作引擎：重跑失败步骤在界面被占用时不再丢失失败现场；排队任务交接抢不到界面锁时重试4次，仍失败则保留在队列首并落盘，不再凭空消失。",
+  "versionCode": 366,
+  "versionName": "0.5.145",
+  "notes": "排队任务续跑历史随队列一起落盘，进程被杀后恢复不再从零开始；清空推送地址时同步关闭自动推送，避免显示「开」却一条不推。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1cc95c0d79e6f6b271227dc1ce3e3480edc2072d0f85033cd928260531739e7e",
-  "size": 9265480
+  "sha256": "e4a7fef1acae6d0cf5bb680554956406c2f973f8465f34e693853e81daa4a5d8",
+  "size": 9265760
 }
