@@ -1,8 +1,8 @@
 {
-  "versionCode": 375,
-  "versionName": "0.5.154",
-  "notes": "修复：录制时同一段文字输入到第二个输入框会被当成重复上报丢掉；输入内容合并只替换刚录的那一条，避免吞掉中间插入的点击；录制保存失败提示改为与实际情况一致",
+  "versionCode": 376,
+  "versionName": "0.5.155",
+  "notes": "修复：微信等聊天列表里一条含「验证码」的长消息不再误判为需要接管；长操作失败提示补齐时间用完/锁屏/模型输出无法解析/等待接管超时等真实收尾语（原来两条提示永远弹不出来）；屏幕方向或比例与录制时不一致时，回放前明确提示坐标可能偏差",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "614e9c4dbd99359ec61de05429aa2394f872fd2a21cc2f3e26784c3d5486a552",
-  "size": 9267368
+  "sha256": "b10cc26b0a9db9d1cdc7ff59d2e9c7f5289e1cdc52526d2d2c4fdc655ba12a4a",
+  "size": 9267784
 }
