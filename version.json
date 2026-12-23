@@ -1,8 +1,8 @@
 {
-  "versionCode": 372,
-  "versionName": "0.5.151",
-  "notes": "重跑失败步失败时给出明确原因（界面被占用/队列已满）并修正提示步号；版本历史列表改为可读时间不再重复同一时间戳；动作单步延迟超 60 秒时给出提示",
+  "versionCode": 373,
+  "versionName": "0.5.152",
+  "notes": "坐标录制点「停止」更可靠（按下即停，不再多录一步或误触下层 App）；导入脚本文件名不会互相覆盖；脚本步骤上移/下移到头尾时有提示",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "69ee821197051738b3195247c8111af17062816ea66e982397e64cb5f51910af",
-  "size": 9267196
+  "sha256": "33760526df47d0232d2fcce2e75e7c7aca04ce39fc8bf2e949ab30bbe8c8b978",
+  "size": 9267044
 }
