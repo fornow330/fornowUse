@@ -1,8 +1,8 @@
 {
-  "versionCode": 371,
-  "versionName": "0.5.150",
-  "notes": "打开应用失败原因区分（未选应用/无启动界面/未安装）；云模板下载加1MB上限防OOM；保存规则不再主线程全量读盘，静默保存不再反复拉起守护服务",
+  "versionCode": 372,
+  "versionName": "0.5.151",
+  "notes": "重跑失败步失败时给出明确原因（界面被占用/队列已满）并修正提示步号；版本历史列表改为可读时间不再重复同一时间戳；动作单步延迟超 60 秒时给出提示",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "7f5d33c3342067513f024f2a4ed00104d5d102daeb4ed75457e5335be56f3040",
-  "size": 9266896
+  "sha256": "69ee821197051738b3195247c8111af17062816ea66e982397e64cb5f51910af",
+  "size": 9267196
 }
