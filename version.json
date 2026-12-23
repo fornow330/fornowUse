@@ -1,8 +1,8 @@
 {
-  "versionCode": 378,
-  "versionName": "0.5.157",
-  "notes": "修复：分段规则（动作放在「分段」里的规则）被当成「没用到该脚本 / 没有动作」——删脚本前不再提示、AI 生成的纯分段规则被直接丢弃；新增「模型赛马」开关，可关掉主备双发省一半用量",
+  "versionCode": 379,
+  "versionName": "0.5.158",
+  "notes": "修复：同一条规则既配了顶层动作又配了分段时，顶层动作完全不执行却不提示——摘要明示「顶层 N 个动作不执行」、运行日志告警，添加分段时可直接把现有动作并进第 1 段",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "635204212de8e4b0cbf5806f902ae53c201927224d02da38e6bad796f3cedc27",
-  "size": 9268560
+  "sha256": "9ef149fcf8895c9a7546007abbf0afa0a6e2593f2936e6a5a06464631975e9f1",
+  "size": 9269044
 }
