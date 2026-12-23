@@ -1,8 +1,8 @@
 {
-  "versionCode": 379,
-  "versionName": "0.5.158",
-  "notes": "修复：同一条规则既配了顶层动作又配了分段时，顶层动作完全不执行却不提示——摘要明示「顶层 N 个动作不执行」、运行日志告警，添加分段时可直接把现有动作并进第 1 段",
+  "versionCode": 380,
+  "versionName": "0.5.159",
+  "notes": "修复：企业微信/飞书机器人在 key 失效、超频时回 200，被记成「推送成功」其实一条没发出去——现在读正文 errcode/code 判真失败并写明原因；性能：点击热区每次保存不再全量扫偏好表",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "9ef149fcf8895c9a7546007abbf0afa0a6e2593f2936e6a5a06464631975e9f1",
-  "size": 9269044
+  "sha256": "d42df2de0ee422f0aa70b253cfc74b42495a3d0b5613c789ada823ca328ed98e",
+  "size": 9269324
 }
