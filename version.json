@@ -1,8 +1,8 @@
 {
-  "versionCode": 374,
-  "versionName": "0.5.153",
-  "notes": "模型温度填写超出 0.0–2.0 或不是数字时，明确提示并按合法值保存（原来静默改写）；脚本定时触发的星期显示不再出现「日一一」这类乱码，非法星期值按每天处理",
+  "versionCode": 375,
+  "versionName": "0.5.154",
+  "notes": "修复：录制时同一段文字输入到第二个输入框会被当成重复上报丢掉；输入内容合并只替换刚录的那一条，避免吞掉中间插入的点击；录制保存失败提示改为与实际情况一致",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d3aa54da81cd2a148408d5c36ee79542743fab568f5b73d7bacb3fbf5e106377",
-  "size": 9267344
+  "sha256": "614e9c4dbd99359ec61de05429aa2394f872fd2a21cc2f3e26784c3d5486a552",
+  "size": 9267368
 }
