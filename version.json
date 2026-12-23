@@ -1,8 +1,8 @@
 {
-  "versionCode": 373,
-  "versionName": "0.5.152",
-  "notes": "坐标录制点「停止」更可靠（按下即停，不再多录一步或误触下层 App）；导入脚本文件名不会互相覆盖；脚本步骤上移/下移到头尾时有提示",
+  "versionCode": 374,
+  "versionName": "0.5.153",
+  "notes": "模型温度填写超出 0.0–2.0 或不是数字时，明确提示并按合法值保存（原来静默改写）；脚本定时触发的星期显示不再出现「日一一」这类乱码，非法星期值按每天处理",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "33760526df47d0232d2fcce2e75e7c7aca04ce39fc8bf2e949ab30bbe8c8b978",
-  "size": 9267044
+  "sha256": "d3aa54da81cd2a148408d5c36ee79542743fab568f5b73d7bacb3fbf5e106377",
+  "size": 9267344
 }
