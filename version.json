@@ -1,8 +1,8 @@
 {
-  "versionCode": 386,
-  "versionName": "0.5.165",
-  "notes": "0.5.165：修日志页切筛选/清空后可能空白不刷新；日志文件轮转按真实字节计，中文日志不再拖到 1.5MB 才切",
+  "versionCode": 387,
+  "versionName": "0.5.166",
+  "notes": "0.5.166：手动点规则不再被 60 秒冷却挡住（自动触发仍限频）；全局暂停期间不再累加任务链环数，恢复后链式触发不会被误判「连跑 12 环」",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "719229e57a5242865cad1844e3934b870dac1b951d4598f524339d3a6e9a99a2",
-  "size": 9272044
+  "sha256": "5790e8fd660c8c6eab3ee9a27a41bcd8e29cfbb64e9b01f622a4680de03725c0",
+  "size": 9272040
 }
