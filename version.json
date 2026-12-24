@@ -1,8 +1,8 @@
 {
-  "versionCode": 385,
-  "versionName": "0.5.164",
-  "notes": "0.5.164：通知触发只扫描带「通知栏文字」条件的规则（规则多时不再逐条白扫）；旧版设置迁移完成后清理旧配置文件，避免重启后被旧值覆盖",
+  "versionCode": 386,
+  "versionName": "0.5.165",
+  "notes": "0.5.165：修日志页切筛选/清空后可能空白不刷新；日志文件轮转按真实字节计，中文日志不再拖到 1.5MB 才切",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "108010690a3f0afe0bedc122ee0a1e39e7d8129186fc067ea245bb40d587c80f",
-  "size": 9271892
+  "sha256": "719229e57a5242865cad1844e3934b870dac1b951d4598f524339d3a6e9a99a2",
+  "size": 9272044
 }
