@@ -1,8 +1,8 @@
 {
-  "versionCode": 380,
-  "versionName": "0.5.159",
-  "notes": "修复：企业微信/飞书机器人在 key 失效、超频时回 200，被记成「推送成功」其实一条没发出去——现在读正文 errcode/code 判真失败并写明原因；性能：点击热区每次保存不再全量扫偏好表",
+  "versionCode": 381,
+  "versionName": "0.5.160",
+  "notes": "修复：脚本回放被你手动停止时，推送里写成「中途有步骤失败」引起误判；归档报告不再无限增长（单文件超 256KB 只留尾部 200 行，自动清理 60 天前的归档）",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d42df2de0ee422f0aa70b253cfc74b42495a3d0b5613c789ada823ca328ed98e",
-  "size": 9269324
+  "sha256": "2227f8a41db8225d5cda14b4fa4177521f94a2843033fa02da65219daaaa77a9",
+  "size": 9270400
 }
