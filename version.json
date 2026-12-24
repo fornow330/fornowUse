@@ -1,8 +1,8 @@
 {
-  "versionCode": 384,
-  "versionName": "0.5.163",
-  "notes": "修复：摇一摇要「晃两下」才触发，但一次甩动的连续采样被当成两下，甩一下就跑了规则——现在同一下里的连续峰值只算一下",
+  "versionCode": 385,
+  "versionName": "0.5.164",
+  "notes": "0.5.164：通知触发只扫描带「通知栏文字」条件的规则（规则多时不再逐条白扫）；旧版设置迁移完成后清理旧配置文件，避免重启后被旧值覆盖",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "ddd460f7fd117c47deed4e47579d6c7d25b5a3e87386db756e753519df8070d7",
-  "size": 9271988
+  "sha256": "108010690a3f0afe0bedc122ee0a1e39e7d8129186fc067ea245bb40d587c80f",
+  "size": 9271892
 }
