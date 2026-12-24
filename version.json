@@ -1,8 +1,8 @@
 {
-  "versionCode": 388,
-  "versionName": "0.5.167",
-  "notes": "0.5.167：规则文件名统一过滤+指纹，避免异常 id 互相覆盖或跳出目录；修掉保存时把 id 换成新 UUID 导致规则越存越多的问题；历史版本文件同步用安全名",
+  "versionCode": 389,
+  "versionName": "0.5.168",
+  "notes": "修复：任一满足型前置条件里混入「通知栏/定时/手动」等事件型条件时整组恒成立、前置形同失效（现按可判定条件过滤）；点击前的热区记忆改用当前界面快照校验，界面变化后不再按老坐标盲点；规则编辑器对不可作前置的条件给出提示",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "03369aeff5cb4bd068657d815755a60d3532d4293a7a2b02b148caada7e5b1b0",
-  "size": 9272036
+  "sha256": "cfe01f543208c6155fb8910d057b495dc3013e27fb2f60495b5780d94e32662c",
+  "size": 9272332
 }
