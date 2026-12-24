@@ -1,8 +1,8 @@
 {
-  "versionCode": 387,
-  "versionName": "0.5.166",
-  "notes": "0.5.166：手动点规则不再被 60 秒冷却挡住（自动触发仍限频）；全局暂停期间不再累加任务链环数，恢复后链式触发不会被误判「连跑 12 环」",
+  "versionCode": 388,
+  "versionName": "0.5.167",
+  "notes": "0.5.167：规则文件名统一过滤+指纹，避免异常 id 互相覆盖或跳出目录；修掉保存时把 id 换成新 UUID 导致规则越存越多的问题；历史版本文件同步用安全名",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5790e8fd660c8c6eab3ee9a27a41bcd8e29cfbb64e9b01f622a4680de03725c0",
-  "size": 9272040
+  "sha256": "03369aeff5cb4bd068657d815755a60d3532d4293a7a2b02b148caada7e5b1b0",
+  "size": 9272036
 }
