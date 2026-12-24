@@ -1,8 +1,8 @@
 {
-  "versionCode": 390,
-  "versionName": "0.5.169",
-  "notes": "修复：区域找字在裁剪失败时会退到整屏图但坐标仍加偏移，点击整体错位（现按实际使用的位图算偏移）；找图模板改为等比缩放，细长按钮/小图标不再被压扁导致找不到",
+  "versionCode": 391,
+  "versionName": "0.5.170",
+  "notes": "选择器支持正则/所在区域/第N个；云模板规则包加入版本号与指纹校验、拒绝回退；长操作新增自检反思（原地打转先提示后收尾）",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "ad208e4967d340d6853fba26fa56114348e917222025d3d6a345fc8de1b8bbee",
-  "size": 9272648
+  "sha256": "926f80898e597bb5020476d3ec2276f7fd0686847c90f38fbf2b4e4dc7cadc0f",
+  "size": 9276704
 }
