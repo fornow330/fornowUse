@@ -1,8 +1,8 @@
 {
-  "versionCode": 381,
-  "versionName": "0.5.160",
-  "notes": "修复：脚本回放被你手动停止时，推送里写成「中途有步骤失败」引起误判；归档报告不再无限增长（单文件超 256KB 只留尾部 200 行，自动清理 60 天前的归档）",
+  "versionCode": 382,
+  "versionName": "0.5.161",
+  "notes": "性能：AI 长操作轨迹（最多 200 步）从 SharedPreferences 搬到私有文件，冷启动不再为它解析上百 KB 的 XML；旧版轨迹首次读取时自动迁移",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2227f8a41db8225d5cda14b4fa4177521f94a2843033fa02da65219daaaa77a9",
-  "size": 9270400
+  "sha256": "d244858be18be54b792b946658e803db5ed40e616482d5df81e0b803c98d587b",
+  "size": 9271604
 }
