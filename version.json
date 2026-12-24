@@ -1,8 +1,8 @@
 {
-  "versionCode": 383,
-  "versionName": "0.5.162",
-  "notes": "修复：AI 建规则的缓存只按 7 天判过期、从不删键，用得越久偏好文件越臃肿拖慢启动——现在攒到一定量自动清过期与超量条目，只留最近 40 条",
+  "versionCode": 384,
+  "versionName": "0.5.163",
+  "notes": "修复：摇一摇要「晃两下」才触发，但一次甩动的连续采样被当成两下，甩一下就跑了规则——现在同一下里的连续峰值只算一下",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e28049fd92580a2a14a2e7da4967adc6627ebe38018381f230e2d80e44c07ff9",
-  "size": 9272036
+  "sha256": "ddd460f7fd117c47deed4e47579d6c7d25b5a3e87386db756e753519df8070d7",
+  "size": 9271988
 }
