@@ -1,8 +1,8 @@
 {
-  "versionCode": 393,
-  "versionName": "0.5.172",
-  "notes": "修复：滑动坐标越界未钳制导致手势被系统丢弃；找字等待填 0 秒时一次都不找就报超时；找字/找图点击失败一律误报“无障碍服务未开启”；规划结果解析在 JSON 后有示例或被截断时整步白跑",
+  "versionCode": 394,
+  "versionName": "0.5.173",
+  "notes": "修复：FINISH/规划者 done 给出的收尾语不含「已完成」时，成功任务被判失败（存失败截图、给重跑入口、推送报失败）；长操作换招点热区记忆前不校验位置是否还有控件",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b84f688c1591b9131466420a477f84aa17804e219398f315a13120e53f1f36a1",
-  "size": 9277572
+  "sha256": "255c615e827fd44cf62c6e2f361ebc2103eb587f03ce97275366c885549c1fe6",
+  "size": 9278960
 }
