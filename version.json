@@ -1,8 +1,8 @@
 {
-  "versionCode": 394,
-  "versionName": "0.5.173",
-  "notes": "修复：FINISH/规划者 done 给出的收尾语不含「已完成」时，成功任务被判失败（存失败截图、给重跑入口、推送报失败）；长操作换招点热区记忆前不校验位置是否还有控件",
+  "versionCode": 395,
+  "versionName": "0.5.174",
+  "notes": "拟人操作：点击改用真实手势注入、输入框逐字写入；敏感应用保护接入规则执行与 AI 长操作；跑微信/抖音时自动隐藏悬浮球",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "255c615e827fd44cf62c6e2f361ebc2103eb587f03ce97275366c885549c1fe6",
-  "size": 9278960
+  "sha256": "a70e2216bfc726b4825b8d450d16bb5436b18669b372b05530c88f1589f88f2f",
+  "size": 9286948
 }
