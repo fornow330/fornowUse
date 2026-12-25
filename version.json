@@ -1,8 +1,8 @@
 {
-  "versionCode": 397,
-  "versionName": "0.5.176",
-  "notes": "修复：前置条件里的「延时 / 文字出现 / 等待文字 / 找图」以前恒判不成立（规则被永久拦下），现改由条件轮询判定；「任一满足」不再受事件型条件干扰。",
+  "versionCode": 398,
+  "versionName": "0.5.177",
+  "notes": "修复：插着电时电量每变 1% 都会把「接入电源」规则重复触发一次；通知条件读不到微信/QQ 的展开长文正文；同一规则里描述相同的两个条件共用去抖键。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b1d6200f510e67a04376ba655d89edcacc2849f1e0654445f4b63da6027dd93a",
-  "size": 9288040
+  "sha256": "2f67ce7e1b3f112be93f46529d66ee1f51e22093f084457c1a11b338f5b43361",
+  "size": 9288528
 }
