@@ -1,8 +1,8 @@
 {
-  "versionCode": 395,
-  "versionName": "0.5.174",
-  "notes": "拟人操作：点击改用真实手势注入、输入框逐字写入；敏感应用保护接入规则执行与 AI 长操作；跑微信/抖音时自动隐藏悬浮球",
+  "versionCode": 396,
+  "versionName": "0.5.175",
+  "notes": "修「任一满足」条件会白等第一条超时；规则在敏感应用里补上降速；隐藏悬浮球覆盖规则与长操作",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a70e2216bfc726b4825b8d450d16bb5436b18669b372b05530c88f1589f88f2f",
-  "size": 9286948
+  "sha256": "74caac128d364f959be8f2053af9218ea406fed80b514668ee15d282b6a23c7b",
+  "size": 9287308
 }
