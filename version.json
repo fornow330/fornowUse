@@ -1,8 +1,8 @@
 {
-  "versionCode": 398,
-  "versionName": "0.5.177",
-  "notes": "修复：插着电时电量每变 1% 都会把「接入电源」规则重复触发一次；通知条件读不到微信/QQ 的展开长文正文；同一规则里描述相同的两个条件共用去抖键。",
+  "versionCode": 399,
+  "versionName": "0.5.178",
+  "notes": "新增：一句话建规则支持「打开网址 / Webhook 推送 / 找字点击 / 找图点击」四类动作，成功失败可直接推送到服务器或群机器人。修复：耳机条件读设备列表的常量写法、磁贴返回 App 的废弃调用提示。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2f67ce7e1b3f112be93f46529d66ee1f51e22093f084457c1a11b338f5b43361",
-  "size": 9288528
+  "sha256": "aa8339160e362ac452ef72b160ce8f95c6aa1f673ffe5f71a10c8fe56af945cb",
+  "size": 9289044
 }
