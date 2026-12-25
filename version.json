@@ -1,8 +1,8 @@
 {
-  "versionCode": 391,
-  "versionName": "0.5.170",
-  "notes": "选择器支持正则/所在区域/第N个；云模板规则包加入版本号与指纹校验、拒绝回退；长操作新增自检反思（原地打转先提示后收尾）",
+  "versionCode": 392,
+  "versionName": "0.5.171",
+  "notes": "修复：手动停止被记成「步骤失败」并白等一次重试；只有序号/区域的锚点回退为文字匹配；点击热区计数虚高导致常用热区被提前淘汰；屏幕宽度取不到时区域 OCR 坐标全归零；云模板版本/指纹文案与实际不符",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "926f80898e597bb5020476d3ec2276f7fd0686847c90f38fbf2b4e4dc7cadc0f",
-  "size": 9276704
+  "sha256": "e1e0459cbb62cc938cc6eb3bf21032b934cf59f7e2603424cbd651f626826b47",
+  "size": 9276948
 }
