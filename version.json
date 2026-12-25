@@ -1,8 +1,8 @@
 {
-  "versionCode": 396,
-  "versionName": "0.5.175",
-  "notes": "修「任一满足」条件会白等第一条超时；规则在敏感应用里补上降速；隐藏悬浮球覆盖规则与长操作",
+  "versionCode": 397,
+  "versionName": "0.5.176",
+  "notes": "修复：前置条件里的「延时 / 文字出现 / 等待文字 / 找图」以前恒判不成立（规则被永久拦下），现改由条件轮询判定；「任一满足」不再受事件型条件干扰。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "74caac128d364f959be8f2053af9218ea406fed80b514668ee15d282b6a23c7b",
-  "size": 9287308
+  "sha256": "b1d6200f510e67a04376ba655d89edcacc2849f1e0654445f4b63da6027dd93a",
+  "size": 9288040
 }
