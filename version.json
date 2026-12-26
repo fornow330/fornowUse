@@ -1,8 +1,8 @@
 {
-  "versionCode": 414,
-  "versionName": "0.5.193",
-  "notes": "修复深色模式看不清：底部弹层（功能菜单、设置、条件/动作选择等全局弹层）的底板原先写死白色，深色下浅色文字压在白底上几乎不可见，改为语义色 surface；主按钮文字改 on_brand。主题改为固定跟随系统，设置页只保留字号，旧的浅色/深色手动选择升级后自动归零。新增界面写死颜色的静态守卫单测",
+  "versionCode": 415,
+  "versionName": "0.5.194",
+  "notes": "美术一致性收尾：① 规则卡片图标圆底由写死的 6 个浅色 pastel 改为语义 token（深色下换同色系暗版），并按「序号+颜色」缓存避免切深色后残留浅色实例；② 规则/脚本卡片补 rippleColor 与统一的 surface 底色，点击有涟漪不再发闷；③ 清掉布局里最后 3 处写死颜色（搜索框提示色、两处白色图标 tint）；④ 守卫单测扩到布局层，textColor/background/tint 等写死十六进制色直接红",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8e3a36200a1488a2be4f9ec5d81bea09b1e23d3d1892f22e7e01d22c1d08be1a",
-  "size": 9077865
+  "sha256": "2fa57197091da6e459d45f8f6b099913cc6e79967406d93bcce4bc2665706e24",
+  "size": 9078353
 }
