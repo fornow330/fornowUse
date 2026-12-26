@@ -1,8 +1,8 @@
 {
-  "versionCode": 407,
-  "versionName": "0.5.186",
-  "notes": "1. 找图/找字「固定坐标」模式下，坐标是 (0,0) 时不再真的点屏幕左上角（那会点进状态栏），改为按识别到的位置点，并写一条日志。\n2. 调音量、手电筒、发送通知失败时补上失败原因：没闪光灯的设备不再静默失败，通知被系统拦下也能看到 reason。",
+  "versionCode": 408,
+  "versionName": "0.5.187",
+  "notes": "1. 亮度恢复顺序修正：原来倒序恢复会先把「自动亮度」打开再写亮度值，模式改动被当场覆盖；现在数值先写、亮度模式最后写。\n2. 调亮度/恢复亮度不再假装成功：系统拒绝写入（putInt 返回 false）时如实记失败，日志写明「系统拒绝写入屏幕亮度」。\n3. 应用名解析缓存加了上限（200 条），长期跑不再只增不减。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "900a13244393a0f5c32db752058c003c6b1e7821cc8badb92bc5bf72f6dc21ba",
-  "size": 9290784
+  "sha256": "fe939aa2e6ad21694aaf8a2ae03b7524cfa94dcdfacfb1c1c3a6a008c6954678",
+  "size": 9290764
 }
