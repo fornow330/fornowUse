@@ -1,8 +1,8 @@
 {
-  "versionCode": 410,
-  "versionName": "0.5.189",
-  "notes": "1. OCR 结果缓存的失效条件补全：缓存键现在包含「前台应用 + 屏幕尺寸 + 识别区域」。原来只有区域，3 秒 TTL 内切到别的 App 或转屏，旧画面的文字还会被当成当前界面命中，导致「出现某段文字」的条件误判成立、规则莫名被触发。\n2. 同一个 App 内弹窗/翻页不会误清缓存，只有在真的换了前台应用时才失效。",
+  "versionCode": 411,
+  "versionName": "0.5.190",
+  "notes": "深色模式与配色统一：全量语义色 token（values/values-night 双套），82 处布局硬编码文字色、底部弹层 47 处硬编码色、悬浮面板与桌面小组件全部改为语义色，深色下不再出现浅底浅字；新增 ThemeTokenTest 5 项对比度/覆盖门（正文≥4.5:1、彩色条白字≥3:1）；构建体积 9292596 B",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "77fab427aacc3ff5378b2f625f9f57eeccf77b9d4132ff27a03b81060e202d7e",
-  "size": 9291268
+  "sha256": "2cefcf601e1cf63a06c190b8b9773edafee7ccb7c516486656294df813fb03a3",
+  "size": 9292596
 }
