@@ -1,8 +1,8 @@
 {
-  "versionCode": 411,
-  "versionName": "0.5.190",
-  "notes": "深色模式与配色统一：全量语义色 token（values/values-night 双套），82 处布局硬编码文字色、底部弹层 47 处硬编码色、悬浮面板与桌面小组件全部改为语义色，深色下不再出现浅底浅字；新增 ThemeTokenTest 5 项对比度/覆盖门（正文≥4.5:1、彩色条白字≥3:1）；构建体积 9292596 B",
+  "versionCode": 412,
+  "versionName": "0.5.191",
+  "notes": "美术升级（第一组）：① 启动图标改自适应图标（前景矢量+品牌蓝底+monochrome 单色层，Android 13 主题图标可用），删掉 10 张老式 PNG，包体省 212KB；② 界面里 10 处 emoji/符号字形（▶ ⏸ 🎯 🧩 📱 ⏻ ⋮ ✕ ⚡ +）全部换成 24dp 单线矢量图标，随配色 token 自动变色，不再随 ROM 字体变形或出现豆腐块",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2cefcf601e1cf63a06c190b8b9773edafee7ccb7c516486656294df813fb03a3",
-  "size": 9292596
+  "sha256": "48fda9241248efdb4d5e3f9826ef91e7e0bae6bb7dd4f16e0154f3c27fe3b59e",
+  "size": 9075865
 }
