@@ -1,8 +1,8 @@
 {
-  "versionCode": 412,
-  "versionName": "0.5.191",
-  "notes": "美术升级（第一组）：① 启动图标改自适应图标（前景矢量+品牌蓝底+monochrome 单色层，Android 13 主题图标可用），删掉 10 张老式 PNG，包体省 212KB；② 界面里 10 处 emoji/符号字形（▶ ⏸ 🎯 🧩 📱 ⏻ ⋮ ✕ ⚡ +）全部换成 24dp 单线矢量图标，随配色 token 自动变色，不再随 ROM 字体变形或出现豆腐块",
+  "versionCode": 413,
+  "versionName": "0.5.192",
+  "notes": "美术升级（第二组）：① 字号收敛成 5 档 token（12/14/16/18/22sp，34 个布局共 84 处 textSize 全部改为 @dimen 引用），正文最小 12sp；② 规则页与脚本页空态补矢量插图（56 处旧字号与写死 sp 一并清理），新增 1 项字号单调性单测",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "48fda9241248efdb4d5e3f9826ef91e7e0bae6bb7dd4f16e0154f3c27fe3b59e",
-  "size": 9075865
+  "sha256": "8ef3606557f5165c3bb486fe2caa6fcd80b7899d4a65afb6ec9122e0820b40f6",
+  "size": 9077917
 }
