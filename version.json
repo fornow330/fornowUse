@@ -1,8 +1,9 @@
 {
-  "versionCode": 415,
-  "versionName": "0.5.194",
-  "notes": "美术一致性收尾：① 规则卡片图标圆底由写死的 6 个浅色 pastel 改为语义 token（深色下换同色系暗版），并按「序号+颜色」缓存避免切深色后残留浅色实例；② 规则/脚本卡片补 rippleColor 与统一的 surface 底色，点击有涟漪不再发闷；③ 清掉布局里最后 3 处写死颜色（搜索框提示色、两处白色图标 tint）；④ 守卫单测扩到布局层，textColor/background/tint 等写死十六进制色直接红",
+  "versionCode": 416,
+  "versionName": "0.5.195",
+  "notes": "功能菜单全部换成线稿矢量图标（手柄/奖章/摇一摇/AI/继续/脚本/日志/回放/撤销/云/报告/设置），跟着主题色 tint；底部弹层支持图标位，emoji 只作兜底",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2fa57197091da6e459d45f8f6b099913cc6e79967406d93bcce4bc2665706e24",
-  "size": 9078353
+  "sha256": "2c1b3fad12b6905b7ce4d2d79d9ee8e42b4d724d69d4c26edab11604b25979fd",
+  "size": 9086613,
+  "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
