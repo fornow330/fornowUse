@@ -1,7 +1,7 @@
 {
   "versionCode": 413,
   "versionName": "0.5.192",
-  "notes": "美术升级（第二组）：① 字号收敛成 5 档 token（12/14/16/18/22sp，34 个布局共 84 处 textSize 全部改为 @dimen 引用），正文最小 12sp；② 规则页与脚本页空态补矢量插图（56 处旧字号与写死 sp 一并清理），新增 1 项字号单调性单测",
+  "notes": "美术升级（第二组）：① 字号收敛成 5 档 token（12/14/16/18/22sp），17 个布局共 84 处写死 textSize 全部改为 @dimen 引用，正文最小 12sp；② 规则页与脚本页空态补矢量插图（il_empty_rules / il_empty_script，随 text_tertiary 着色）；③ 新增字号单调性与最小字号单测",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
   "sha256": "8ef3606557f5165c3bb486fe2caa6fcd80b7899d4a65afb6ec9122e0820b40f6",
   "size": 9077917
