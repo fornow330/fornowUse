@@ -1,9 +1,9 @@
 {
-  "versionCode": 427,
-  "versionName": "0.5.207",
-  "notes": "修复：严格级别的高风险动作只看 text，纯图标按钮（文字在内容描述里）会漏检；boc/hxb/pay 三个短关键字改成按包名段匹配，不再误伤博云、薪资类应用。",
+  "versionCode": 428,
+  "versionName": "0.5.208",
+  "notes": "修复：同一动作原地打转被自动收尾时，说明里会写「界面连续 0 步没变化」；失败归因也认不出这类停法，给出的建议和现场原因对不上。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8e6e30f60ae2bc319b284c9577c5e628ab5e3cc433002cd5bb6a1934e91f53c7",
-  "size": 9093321,
+  "sha256": "4db914103cd017c4c8d731a9d03045df75267edc538bf7e698247faa571a8c82",
+  "size": 9093329,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
