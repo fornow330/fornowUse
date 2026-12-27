@@ -1,9 +1,9 @@
 {
-  "versionCode": 426,
-  "versionName": "0.5.206",
-  "notes": "修复：进程被杀后前台服务被系统拉起时会挂一条永远撤不掉、也没有进度的「AI 正在替你操作手机」；现在没有在跑的任务就直接退出，并增加任务结束时自动撤通知的兜底。",
+  "versionCode": 427,
+  "versionName": "0.5.207",
+  "notes": "修复：严格级别的高风险动作只看 text，纯图标按钮（文字在内容描述里）会漏检；boc/hxb/pay 三个短关键字改成按包名段匹配，不再误伤博云、薪资类应用。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "fd784ed97bd36196582717890c1f3c8d3d52529536e4c199ef2256d55b7720f3",
-  "size": 9093325,
+  "sha256": "8e6e30f60ae2bc319b284c9577c5e628ab5e3cc433002cd5bb6a1934e91f53c7",
+  "size": 9093321,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
