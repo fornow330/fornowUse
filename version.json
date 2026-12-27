@@ -1,9 +1,9 @@
 {
-  "versionCode": 428,
-  "versionName": "0.5.208",
-  "notes": "修复：同一动作原地打转被自动收尾时，说明里会写「界面连续 0 步没变化」；失败归因也认不出这类停法，给出的建议和现场原因对不上。",
+  "versionCode": 429,
+  "versionName": "0.5.209",
+  "notes": "0.5.209：①长操作新增「只指引、不操作」开关（只标注下一步要点哪里，不真的点/输入）；②坐标动作点击前先画框标出目标；③固定短语本地直出：返回/回桌面/上滑/打开 WiFi·蓝牙·飞行模式·应用设置/静音/截屏/停止任务，全程不调模型；④时长到点收尾文案改为明确「时间到」，体检新增「屏幕截图」独立状态项；⑤敏感应用（微信/支付宝/银行）只上传可点控件的短标签，不再上传整屏文字与 OCR 结果。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "4db914103cd017c4c8d731a9d03045df75267edc538bf7e698247faa571a8c82",
-  "size": 9093329,
+  "sha256": "845b299d443e32dba5a0dbbd6af6f8b186263f3abebcc952ad92fbbd88bfb6d0",
+  "size": 9097901,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
