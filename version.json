@@ -1,9 +1,9 @@
 {
-  "versionCode": 416,
-  "versionName": "0.5.195",
-  "notes": "功能菜单全部换成线稿矢量图标（手柄/奖章/摇一摇/AI/继续/脚本/日志/回放/撤销/云/报告/设置），跟着主题色 tint；底部弹层支持图标位，emoji 只作兜底",
+  "versionCode": 417,
+  "versionName": "0.5.197",
+  "notes": "AI 长操作新增坐标动作 TAP_XY/LONG_PRESS_XY/SWIPE（0~100 百分比），带几何快照换算+屏幕尺寸校验，尺寸变了就丢弃重来；截图失败会写明原因；规则/脚本缓存改成后台核指纹、脚本支持外部改动检测",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2c1b3fad12b6905b7ce4d2d79d9ee8e42b4d724d69d4c26edab11604b25979fd",
-  "size": 9086613,
+  "sha256": "ddd81d245f802f41ae3b69f38f22e1a6a5c07e83d290a28b0ad30e860929e13b",
+  "size": 9091985,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
