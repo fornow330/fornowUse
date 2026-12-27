@@ -1,9 +1,9 @@
 {
-  "versionCode": 420,
-  "versionName": "0.5.200",
-  "notes": "① 取景悬浮窗：框选/取坐标两种用途切换时不再闪退（原来蒙层已显示又被要求换用途，确定时会类型强转崩溃），改为按新用途重建小球 ② 同一次取景没结束时再发起新请求会被直接挡掉，避免静态回调被覆盖、前一个页面永远等不到结果 ③ 取景回调异常不再把主线程带崩 ④ 守护服务销毁后看门狗不再每 60 秒复活一次，不再抓着已销毁的 Service 和线程池",
+  "versionCode": 421,
+  "versionName": "0.5.201",
+  "notes": "① 摇一摇关掉后不再补跑一次：关开关时会摘掉主线程队列里还没执行的触发，并清掉传感器回调缓存 ② 摇一摇启动时若开关已是关闭状态，顺手把残留的传感器/熄屏监听收干净，不再偷偷耗电 ③ 摇一摇触发前二次确认开关与监听状态，避免停止后仍被晃出规则 ④ 通知监听去重表补硬上限，群聊刷屏时不再随通知数无限增长",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "574cc49eae0a9cbc91ffdddb36cdadfb946b94a7523def52c8549ee2fd592b23",
-  "size": 9092993,
+  "sha256": "f3c71b67b2bd82664a7a8af7dd4b8416fe1c3d0969641649c5f75d29a7d2bc18",
+  "size": 9092877,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
