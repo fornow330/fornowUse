@@ -1,9 +1,9 @@
 {
-  "versionCode": 424,
-  "versionName": "0.5.204",
-  "notes": "修复：接管等待/提问等待的时间不再计入任务总时长（等人最长 10 分钟回来不会再被判超时收尾）；前台通知重建后重置限频缓存，避免状态不再刷新。",
+  "versionCode": 425,
+  "versionName": "0.5.205",
+  "notes": "修复：AI 提问通知里的按钮原来会把字符串 \"resume\" 当成你的回答交给模型；改为「不回答，按原目标继续」，语义与实际一致。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c16b34c2f50e660df44ef5031ddb5d4cba6c2193d6d1fb191d4aacfc1ed4050e",
-  "size": 9093189,
+  "sha256": "17b0dcc3209c0b82f307178d132539a441e9cbbd80b74ac1040342c6d24aab75",
+  "size": 9093225,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
