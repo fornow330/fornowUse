@@ -1,9 +1,9 @@
 {
-  "versionCode": 417,
-  "versionName": "0.5.197",
-  "notes": "AI 长操作新增坐标动作 TAP_XY/LONG_PRESS_XY/SWIPE（0~100 百分比），带几何快照换算+屏幕尺寸校验，尺寸变了就丢弃重来；截图失败会写明原因；规则/脚本缓存改成后台核指纹、脚本支持外部改动检测",
+  "versionCode": 418,
+  "versionName": "0.5.198",
+  "notes": "坐标动作修正：百分比写超的脏坐标不再被当成像素盲点、x 写成 [x,y]/point 数组也能解析、坐标动作会进回放步骤；长操作界面没重绘时不再重复整树读屏（每步省一次无障碍遍历）",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "ddd81d245f802f41ae3b69f38f22e1a6a5c07e83d290a28b0ad30e860929e13b",
-  "size": 9091985,
+  "sha256": "84d7a366a3cb2089a31357058926b502495ab86a8e7c20745eea0aac06f57d09",
+  "size": 9092993,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
