@@ -1,9 +1,9 @@
 {
-  "versionCode": 419,
-  "versionName": "0.5.199",
-  "notes": "① 本地快动作不再空转：打开App/填搜索词/滚屏这类捷径连发三次就交回模型，避免搜索框被清空后反复重填、页面滚到底还在滚，把步数烧光 ② 快动作补记进 history，模型能看到已做过什么，不再重复下同一个子目标 ③ 捷径填词排除密码框，避免把关键词打进登录/支付密码区",
+  "versionCode": 420,
+  "versionName": "0.5.200",
+  "notes": "① 取景悬浮窗：框选/取坐标两种用途切换时不再闪退（原来蒙层已显示又被要求换用途，确定时会类型强转崩溃），改为按新用途重建小球 ② 同一次取景没结束时再发起新请求会被直接挡掉，避免静态回调被覆盖、前一个页面永远等不到结果 ③ 取景回调异常不再把主线程带崩 ④ 守护服务销毁后看门狗不再每 60 秒复活一次，不再抓着已销毁的 Service 和线程池",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8361c28066dd73d62aaf62dda31ae8e72b646c14a389a10e6992795df24b1199",
-  "size": 9092965,
+  "sha256": "574cc49eae0a9cbc91ffdddb36cdadfb946b94a7523def52c8549ee2fd592b23",
+  "size": 9092993,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
