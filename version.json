@@ -1,9 +1,9 @@
 {
-  "versionCode": 421,
-  "versionName": "0.5.201",
-  "notes": "① 摇一摇关掉后不再补跑一次：关开关时会摘掉主线程队列里还没执行的触发，并清掉传感器回调缓存 ② 摇一摇启动时若开关已是关闭状态，顺手把残留的传感器/熄屏监听收干净，不再偷偷耗电 ③ 摇一摇触发前二次确认开关与监听状态，避免停止后仍被晃出规则 ④ 通知监听去重表补硬上限，群聊刷屏时不再随通知数无限增长",
+  "versionCode": 422,
+  "versionName": "0.5.202",
+  "notes": "① 录制：长按之后不再多记一条点击（长按也会刷新“刚记过点击”的时间，避免随后的选中事件被补录成多余 Tap）② 拟人逐字输入被输入框过滤拒绝时，自动改用整串覆盖再试一次，不再把整步判失败 ③ 这轮核过脚本回放的重试、接管闸、等待分片、滑动到底判定与轨迹录制，口径一致",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "f3c71b67b2bd82664a7a8af7dd4b8416fe1c3d0969641649c5f75d29a7d2bc18",
-  "size": 9092877,
+  "sha256": "0341d690192e013aa69481c05cddaedd805e29562b5615061cb6ca0f100f67f5",
+  "size": 9092897,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
