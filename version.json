@@ -1,9 +1,9 @@
 {
-  "versionCode": 418,
-  "versionName": "0.5.198",
-  "notes": "坐标动作修正：百分比写超的脏坐标不再被当成像素盲点、x 写成 [x,y]/point 数组也能解析、坐标动作会进回放步骤；长操作界面没重绘时不再重复整树读屏（每步省一次无障碍遍历）",
+  "versionCode": 419,
+  "versionName": "0.5.199",
+  "notes": "① 本地快动作不再空转：打开App/填搜索词/滚屏这类捷径连发三次就交回模型，避免搜索框被清空后反复重填、页面滚到底还在滚，把步数烧光 ② 快动作补记进 history，模型能看到已做过什么，不再重复下同一个子目标 ③ 捷径填词排除密码框，避免把关键词打进登录/支付密码区",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "84d7a366a3cb2089a31357058926b502495ab86a8e7c20745eea0aac06f57d09",
-  "size": 9092993,
+  "sha256": "8361c28066dd73d62aaf62dda31ae8e72b646c14a389a10e6992795df24b1199",
+  "size": 9092965,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
