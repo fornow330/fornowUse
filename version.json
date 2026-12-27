@@ -1,9 +1,9 @@
 {
-  "versionCode": 422,
-  "versionName": "0.5.202",
-  "notes": "① 录制：长按之后不再多记一条点击（长按也会刷新“刚记过点击”的时间，避免随后的选中事件被补录成多余 Tap）② 拟人逐字输入被输入框过滤拒绝时，自动改用整串覆盖再试一次，不再把整步判失败 ③ 这轮核过脚本回放的重试、接管闸、等待分片、滑动到底判定与轨迹录制，口径一致",
+  "versionCode": 423,
+  "versionName": "0.5.203",
+  "notes": "① 修复「读屏文字」没读到内容时不覆盖旧值：后续 {屏幕文字}/{lastText} 会拿到上一个页面的旧文字，现在会清空并写日志 ② 修复朗读引擎复用与空闲回收的竞态：原来「正在朗读」标记置得太晚，引擎可能被空闲回收中途 shutdown，导致这一句直接失败；现在从取引擎起就标记，任何出口都会放开标记并重新排空闲回收 ③ 这轮核过动作限时口径、白名单拦截、批量点击、找图/找字等待、通知 id 计数与亮度音量留痕，未发现口径不一致",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "0341d690192e013aa69481c05cddaedd805e29562b5615061cb6ca0f100f67f5",
-  "size": 9092897,
+  "sha256": "0a2dbcfc69e8b22f6d9a182393fd98847190547efd315369cb8172a462db0672",
+  "size": 9093249,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
