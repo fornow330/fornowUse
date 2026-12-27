@@ -1,9 +1,9 @@
 {
-  "versionCode": 423,
-  "versionName": "0.5.203",
-  "notes": "① 修复「读屏文字」没读到内容时不覆盖旧值：后续 {屏幕文字}/{lastText} 会拿到上一个页面的旧文字，现在会清空并写日志 ② 修复朗读引擎复用与空闲回收的竞态：原来「正在朗读」标记置得太晚，引擎可能被空闲回收中途 shutdown，导致这一句直接失败；现在从取引擎起就标记，任何出口都会放开标记并重新排空闲回收 ③ 这轮核过动作限时口径、白名单拦截、批量点击、找图/找字等待、通知 id 计数与亮度音量留痕，未发现口径不一致",
+  "versionCode": 424,
+  "versionName": "0.5.204",
+  "notes": "修复：接管等待/提问等待的时间不再计入任务总时长（等人最长 10 分钟回来不会再被判超时收尾）；前台通知重建后重置限频缓存，避免状态不再刷新。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "0a2dbcfc69e8b22f6d9a182393fd98847190547efd315369cb8172a462db0672",
-  "size": 9093249,
+  "sha256": "c16b34c2f50e660df44ef5031ddb5d4cba6c2193d6d1fb191d4aacfc1ed4050e",
+  "size": 9093189,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
