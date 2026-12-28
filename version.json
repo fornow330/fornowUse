@@ -1,9 +1,9 @@
 {
-  "versionCode": 441,
-  "versionName": "0.5.221",
-  "notes": "修掉「点完没反应就补点一次」带来的重复执行风险：这个补点默认是开的，而提交/支付/发送/删除这类按钮在无障碍事件上常常「没变化」（只弹 toast 或转圈），于是被真的点了第二次——重复下单、重复发消息、重复删除。现在按按钮文字做保守判断（提交/确认/支付/付款/立即购买/发送/转账/删除/清空/注销/退出登录/重置/开通/授权/充值/提现/预约/领取/兑换/秒杀等 30 多个词，夹空格也能认出），命中的按钮只点一次，日志写明「含「支付」会把状态改掉，这次不补点」。普通按钮（搜索/加入购物车/下一页等）照旧补点。新增 ClickSafety 与 3 条单测。",
+  "versionCode": 442,
+  "versionName": "0.5.222",
+  "notes": "任务链环数计数不再被无关触发清零（A→B→A 真会停）；手动触发的规则被上一条占住时给出提示",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b210e24f0de87a67434de360cef4138fa6d03d8488f3cd43583186d675b08326",
-  "size": 9149081,
+  "sha256": "b300d84842715d67f0b5a6f251e59d2ce645a10cbddd99b866318825d707e0c5",
+  "size": 9149285,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
