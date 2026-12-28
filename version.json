@@ -1,9 +1,9 @@
 {
-  "versionCode": 437,
-  "versionName": "0.5.217",
-  "notes": "权限体检补齐为六项：通知权限被拒的用户原来在体检里看不到这一项（13+ 才有运行时开关），现在单独一行、点一下直接申请；五项状态标记 ✅/⚠️ 全换成对勾与警告三角线稿（新增 ic_perm_warn）。任务历史的 ▶/📂、规则战绩的状态圆点 ○●✗、回放里的 🖼、导入菜单的 📋/🖼 一并换成线稿；规则战绩状态改为图标直读（停用=暂停、上次失败=警告、正常=对勾），副标题里多余的 ⚠️ 去掉。统计项只统计本机真有的检查项，13 以下不计通知权限、S 以下不计精确闹钟。",
+  "versionCode": 438,
+  "versionName": "0.5.218",
+  "notes": "修一处隐私相关的真漏洞：AI 长操作带截图调用失败后回退纯文字重试时，原来重拼提示词用的是整屏元素与完整历史，敏感应用（微信/支付宝/银行）「只上传短标签」的保护在这一次被绕过，自检提醒也一起丢了，现在沿用同一份 elementsForPrompt/histForExec/OCR/自检文本。提示词瘦身：元素列表的 cls 只留简单类名（每行省 20 多字符），短流程与长任务共用同一套元素与历史渲染；需求分析改成括号配平取 JSON，模型在 JSON 后附说明或输出被截断时不再整条丢空。宽松修 JSON 修掉一个反效果：原来数组尾逗号被统一补成 }，越修越坏。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "97e202943b1bf6feb5e95d7fa15a13897db271a4ed0355e5dd66164bc3a5dfc9",
-  "size": 9143797,
+  "sha256": "d9d103ef2a2b3b42d1416bf533c8ca1dcfff13fb63b95596974ed7bfb5e9500b",
+  "size": 9144057,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
