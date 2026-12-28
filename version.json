@@ -1,9 +1,9 @@
 {
-  "versionCode": 431,
-  "versionName": "0.5.211",
-  "notes": "0.5.211：三个菜单一起精简并修异常——①「功能」12 项→8 项，成就/回放/撤销改动/云模板/导出报告收进「更多工具」；②「快捷操作」8 项→4 项，体检+权限、分组筛选+批量启停、最近结果+排队+时间轴各合成一个二级页；③悬浮球面板把「坐标录制/控件录制」合成一行「录制脚本」再展开，语音行改为固定布局（不再每次展开都新建视图），深色模式下文字颜色改用主题色（原来写死深灰，暗色下几乎看不见），面板宽度按真实 148dp 计算并在量出宽高后同时收 X/Y（原来按 168dp 估算，贴右边缘会越界）。",
+  "versionCode": 432,
+  "versionName": "0.5.212",
+  "notes": "0.5.212：三个菜单里剩下的 emoji 全部换成自绘 24dp 线稿矢量（体检十字、文件夹、归档盒、对勾、盾牌、放大镜、排队、时钟、悬浮球、停止方块，共 10 个新图标），不同 ROM 上不再出现彩色方块或字形宽窄不一；新增单测守住「图标必须是 24dp vector」，防止又退回 emoji。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "a2e6f982a82ed66644c33d831ecbc79aa8e6fc7627a0f69516db304b25a05661",
-  "size": 9100133,
+  "sha256": "b43e79f4bf6de81dbc459acb756d1ca0762ac97eb7d7aa9b0c6cff4853f92b36",
+  "size": 9106602,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
