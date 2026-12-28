@@ -1,9 +1,9 @@
 {
-  "versionCode": 435,
-  "versionName": "0.5.215",
-  "notes": "成就与连击页从一段纯文字改成可点的列表：每条徽章一行、左侧线稿图标、已解锁/未解锁写在说明里，底部多一行「分享战绩」；玩法中心 12 条玩法的图标也换成线稿。新增 8 个 24dp 矢量（火焰、月亮、日出、书、购物车、券、碗、分享），徽章和玩法里的表情仍保留作兜底。性能：成就成绩单按「历史文件指纹 + 当天日期」记忆化，首页 onResume、每次开关规则不再把几百条任务历史重算一遍，跨天自动失效。",
+  "versionCode": 436,
+  "versionName": "0.5.216",
+  "notes": "规则长按菜单 7 项与「权限设置」7 项全部换成 24dp 线稿图标，新增标签、复制、垃圾桶、无障碍、悬浮窗、喇叭、亮度 7 个矢量；▶️ 直接复用已有的播放图标、📌 用应用格。至此三个菜单（功能 / 快捷操作 / 添加规则）、规则卡片、编辑页条件与动作行、成就与玩法中心的图标全部矢量化，emoji 仅作为认不出时的兜底。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "3f3eceef02965fa29ff56b650dcd57e982713d2d7be144a691e3b5ade91a492e",
-  "size": 9138181,
+  "sha256": "ceb261a8cec0be66f90717eff7708ac9e0187e4366474f291008c86db1e63451",
+  "size": 9143101,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
