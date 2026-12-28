@@ -1,9 +1,9 @@
 {
-  "versionCode": 438,
-  "versionName": "0.5.218",
-  "notes": "修一处隐私相关的真漏洞：AI 长操作带截图调用失败后回退纯文字重试时，原来重拼提示词用的是整屏元素与完整历史，敏感应用（微信/支付宝/银行）「只上传短标签」的保护在这一次被绕过，自检提醒也一起丢了，现在沿用同一份 elementsForPrompt/histForExec/OCR/自检文本。提示词瘦身：元素列表的 cls 只留简单类名（每行省 20 多字符），短流程与长任务共用同一套元素与历史渲染；需求分析改成括号配平取 JSON，模型在 JSON 后附说明或输出被截断时不再整条丢空。宽松修 JSON 修掉一个反效果：原来数组尾逗号被统一补成 }，越修越坏。",
+  "versionCode": 439,
+  "versionName": "0.5.219",
+  "notes": "规则编辑页新增「换图标」：右上角菜单里 50 个手绘线稿可选（闪电/手指/时钟/电池/购物车/奖牌…），当前那枚标「· 当前」，点一下直接写进 Rule.icon 并立即存盘，回首页卡片马上换。存的仍是字符串（英文键或原来的 emoji），条件、动作、分组一概不动，因此不需要迁移任何规则，老数据里的 emoji 照旧映射成线稿。顺带加了单测守住图标目录：键不重复、每个键都能画出线稿、中文名不为空。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d9d103ef2a2b3b42d1416bf533c8ca1dcfff13fb63b95596974ed7bfb5e9500b",
-  "size": 9144057,
+  "sha256": "8ada00f303b59415f11a298f74cf0cabcb794588db7b2be465a10fcf3da2bb7f",
+  "size": 9145577,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
