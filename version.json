@@ -1,9 +1,9 @@
 {
-  "versionCode": 432,
-  "versionName": "0.5.212",
-  "notes": "0.5.212：三个菜单里剩下的 emoji 全部换成自绘 24dp 线稿矢量（体检十字、文件夹、归档盒、对勾、盾牌、放大镜、排队、时钟、悬浮球、停止方块，共 10 个新图标），不同 ROM 上不再出现彩色方块或字形宽窄不一；新增单测守住「图标必须是 24dp vector」，防止又退回 emoji。",
+  "versionCode": 433,
+  "versionName": "0.5.213",
+  "notes": "规则卡片与编辑页的条件/动作/阶段图标全部改自绘线稿：新增 26 个 24dp 矢量（手指点按、电量、WiFi、地球、应用格、循环、邮件、插头、飞机、耳机、链接、手机、门、截图、文字、齿轮、音乐、灯泡、麦克风、剪贴板、振动、音量、手电、返回、沙漏、层叠、对话），Rule.icon 仍存 emoji，显示层按映射换成矢量，认不出的 emoji 原样显示，老规则/云模板/导入规则无需迁移；编辑页三类行也走同一套图标；新增图标映射单测（含模型里全部 36 个图标全覆盖断言）。顺手巡检 ConditionCenter / ConditionWaiter / GateChecker / ClickMemory / TrackChanges / RecordSession / TextFinder / OcrScreen / WebhookPush / UpdateChecker / RunLock / TemplateSync / MissGuard / FastPath，未发现新缺陷。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b43e79f4bf6de81dbc459acb756d1ca0762ac97eb7d7aa9b0c6cff4853f92b36",
-  "size": 9106602,
+  "sha256": "1a6639123083589076ec92ffd24db82fa82c5e86e5a2582904fb208ff2892d82",
+  "size": 9127265,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
