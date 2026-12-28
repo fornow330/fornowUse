@@ -1,9 +1,9 @@
 {
-  "versionCode": 433,
-  "versionName": "0.5.213",
-  "notes": "规则卡片与编辑页的条件/动作/阶段图标全部改自绘线稿：新增 26 个 24dp 矢量（手指点按、电量、WiFi、地球、应用格、循环、邮件、插头、飞机、耳机、链接、手机、门、截图、文字、齿轮、音乐、灯泡、麦克风、剪贴板、振动、音量、手电、返回、沙漏、层叠、对话），Rule.icon 仍存 emoji，显示层按映射换成矢量，认不出的 emoji 原样显示，老规则/云模板/导入规则无需迁移；编辑页三类行也走同一套图标；新增图标映射单测（含模型里全部 36 个图标全覆盖断言）。顺手巡检 ConditionCenter / ConditionWaiter / GateChecker / ClickMemory / TrackChanges / RecordSession / TextFinder / OcrScreen / WebhookPush / UpdateChecker / RunLock / TemplateSync / MissGuard / FastPath，未发现新缺陷。",
+  "versionCode": 434,
+  "versionName": "0.5.214",
+  "notes": "修了两处真缺陷：①比价归一化「满3000减500，券后799」这类句子原来取句子里第一个数字，把满减门槛当到手价，现在带「到手价/券后/折后/秒杀价/活动价/现价/拼单价」的句子从严到词后取数字；②比价三个正则原来写在函数里，一屏几十个文本元素每个都重新编译，改为预编译常量。性能：规则卡片「下次几点」的 SimpleDateFormat 从逐行 new 改成复用一份，滚动时少一列对象分配。界面：「添加规则」菜单 15 行全部换成 24dp 线稿图标，新增铅笔、魔棒、折线图、柱状图、导入、保存、恢复 7 个矢量；单测新增 5 条比价用例（千元不截断、门槛价不顶替到手价、逗号分组、无数字不造价、非价格文本）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1a6639123083589076ec92ffd24db82fa82c5e86e5a2582904fb208ff2892d82",
-  "size": 9127265,
+  "sha256": "88fda30c1198ac6057e411dacd1bd860dfc9d7858f5c0190acf80abb7ffeb8ee",
+  "size": 9132369,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
