@@ -1,9 +1,9 @@
 {
-  "versionCode": 442,
-  "versionName": "0.5.222",
-  "notes": "任务链环数计数不再被无关触发清零（A→B→A 真会停）；手动触发的规则被上一条占住时给出提示",
+  "versionCode": 443,
+  "versionName": "0.5.223",
+  "notes": "摇一摇：上次那条规则被删/停用时不再误报「没跑过」，只剩一条就直接跑它；预演：文字少但能走 OCR 的页面不再被判「会卡在页面可读性」",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b300d84842715d67f0b5a6f251e59d2ce645a10cbddd99b866318825d707e0c5",
-  "size": 9149285,
+  "sha256": "9c9b7682ecd29cc273bbbdeeaca56ea23400acecb592f5b320cddf42a493eb7a",
+  "size": 9149549,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
