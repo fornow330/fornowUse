@@ -1,9 +1,9 @@
 {
-  "versionCode": 458,
-  "versionName": "0.5.238",
-  "notes": "云模板接受规则修正：老格式裸数组只在本地无规则包时同步，空包一律拒绝，失败日志按原因分写；单测 303 条 0 失败",
+  "versionCode": 459,
+  "versionName": "0.5.239",
+  "notes": "规则卡片新增「上次触发」时间（失败标记与时间同源）；无统计不显示、时间回拨不编造时刻；新增 3 条单测，共 306 条 0 失败",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5319b67e475e602a5c9ba3d84f0d0e29b6e9e2d2978827f55a67a923e630f54b",
-  "size": 9152681,
+  "sha256": "28b2a1730c31a82b471224f5db862d0a7f6c6a36b206812886e70d0907ee7ab0",
+  "size": 9152581,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
