@@ -1,9 +1,9 @@
 {
-  "versionCode": 449,
-  "versionName": "0.5.229",
-  "notes": "修「原地打转自检」失效：同一目标反复点失败时签名带着「未生效」/「换招成功」后缀，重复计数永远停在 1，3 次提醒和 8 次自动收尾都不触发；现在签名只取动作+目标",
+  "versionCode": 450,
+  "versionName": "0.5.230",
+  "notes": "修复：Webhook 动作自身的限时（20s）短于它内部的重试最坏情况（约33.5s），重试途中会被外层判为「动作超时」——改为按连接/读取/重试间隔同源计算；体检页「一键修复」标题文案与实际位置不符。新增 Webhook 限时单测。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "f0d7d12a7c7cf20a67bb463b908db265434cf6190bf2af1f1a16157a587a53be",
-  "size": 9151673,
+  "sha256": "10974a4a76fe88c8f1721918a4002588e6e07e472f528572db44d2d0035a7214",
+  "size": 9151681,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
