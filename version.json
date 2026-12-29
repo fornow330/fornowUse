@@ -1,9 +1,9 @@
 {
-  "versionCode": 455,
-  "versionName": "0.5.235",
-  "notes": "性能：脚本里的「大模型决策」每步原来拍两次屏（步首、动作后），而动作后那张就是下一步的当前界面——改为成功后把这张快照接到下一轮，失败/异常路径仍重新读屏；整轮收尾统一回收，避免提前返回漏回收。每步省一次整树遍历（约上百次跨进程调用）。新增静态守卫单测 2 条。",
+  "versionCode": 456,
+  "versionName": "0.5.236",
+  "notes": "修复：长操作里 element_index 越界后的「按文字重找」只认 text，图标按钮（文字空、靠 desc 认）永远补不中导致反复重试；统一成 util/LabelMatch（文字或描述），批量点击共用同一口径。同时越界且没有文字可找时不再白扫一屏（省一次整树遍历）。新增口径单测 2 条。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "3adf1b6c34d9cd415e237f9d78f90b2f767a38eb3a7f57d5776f52241e0f50b5",
-  "size": 9152457,
+  "sha256": "50f3663bd8d06acc2ae6907616561cbfa2bf820fc2bbe829c06b3ec94689b3e0",
+  "size": 9152505,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
