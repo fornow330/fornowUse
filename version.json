@@ -1,9 +1,9 @@
 {
-  "versionCode": 450,
-  "versionName": "0.5.230",
-  "notes": "修复：Webhook 动作自身的限时（20s）短于它内部的重试最坏情况（约33.5s），重试途中会被外层判为「动作超时」——改为按连接/读取/重试间隔同源计算；体检页「一键修复」标题文案与实际位置不符。新增 Webhook 限时单测。",
+  "versionCode": 451,
+  "versionName": "0.5.231",
+  "notes": "修复：长操作里点击成功的按钮把 `el.cls` 当标签存进热区记忆（存成 android.widget.Button 这类类名，同页几十个控件共用 key），下次换招会按旧坐标点到别的图标——记忆只用真实文字标签，日志/指引也不再显示类名；热区「位置上是否还有控件」的两份重复实现统一到 ClickMemory.aliveAt。新增热区过期/时间回拨单测。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "10974a4a76fe88c8f1721918a4002588e6e07e472f528572db44d2d0035a7214",
-  "size": 9151681,
+  "sha256": "af0612a8904c2c5d5fd578a88b41068f4ce69a3712e9f85c6715c4c3be3c7803",
+  "size": 9151785,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
