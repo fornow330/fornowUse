@@ -1,9 +1,9 @@
 {
-  "versionCode": 446,
-  "versionName": "0.5.226",
-  "notes": "新增「暂停自动触发」在主界面有入口，并支持暂停 1 小时/到明早 8 点按时自动恢复；修「复制一条」副本继承任务链导致下游多跑；Webhook 请求头名称非法不再让整条请求失败",
+  "versionCode": 447,
+  "versionName": "0.5.227",
+  "notes": "点「停止」能立刻中断正在流式输出的模型回答，不再等整段说完；已停止时不再切备用通道重发请求；任务报告生成/自动归档改到后台线程，点导出不再卡主线程",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5e95cd1735db1d98517b1c7b403898a2982546c184c45719a4c93cf063150b2c",
-  "size": 9151241,
+  "sha256": "35434a81b91ec4c840cd2341db76de35079b699fa0df10bccb44513b5a005bb1",
+  "size": 9151449,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
