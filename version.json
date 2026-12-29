@@ -1,9 +1,9 @@
 {
-  "versionCode": 457,
-  "versionName": "0.5.237",
-  "notes": "整批节点回收统一到 SnapshotRecycle.all 单一入口（11 处调用点合并，新增两条静态守卫单测）；版本 0.5.237，单测 301 条 0 失败",
+  "versionCode": 458,
+  "versionName": "0.5.238",
+  "notes": "云模板接受规则修正：老格式裸数组只在本地无规则包时同步，空包一律拒绝，失败日志按原因分写；单测 303 条 0 失败",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "47062735149f28f1cd83ba0c202bb19378e19cc5a748e9f2eb2c681ee3a9e86d",
-  "size": 9152585,
+  "sha256": "5319b67e475e602a5c9ba3d84f0d0e29b6e9e2d2978827f55a67a923e630f54b",
+  "size": 9152681,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
