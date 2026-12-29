@@ -1,9 +1,9 @@
 {
-  "versionCode": 454,
-  "versionName": "0.5.234",
-  "notes": "性能/精简：读屏快照 snapshotElements 里 isClickable/isEditable/isScrollable/isVisibleToUser 原来同一节点要读两三遍（每次都是一次跨进程调用），改为 NodeFlags 读一次共用；首轮遍历与越界补轮的 12 字段构造统一到 elementOf，补轮先判配额再读属性。新增静态守卫单测防回潮。",
+  "versionCode": 455,
+  "versionName": "0.5.235",
+  "notes": "性能：脚本里的「大模型决策」每步原来拍两次屏（步首、动作后），而动作后那张就是下一步的当前界面——改为成功后把这张快照接到下一轮，失败/异常路径仍重新读屏；整轮收尾统一回收，避免提前返回漏回收。每步省一次整树遍历（约上百次跨进程调用）。新增静态守卫单测 2 条。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "ad0595279d4561854338c605be8813ae9d8cad954840a36c26f6676aab1879e8",
-  "size": 9152141,
+  "sha256": "3adf1b6c34d9cd415e237f9d78f90b2f767a38eb3a7f57d5776f52241e0f50b5",
+  "size": 9152457,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
