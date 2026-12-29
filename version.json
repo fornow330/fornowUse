@@ -1,9 +1,9 @@
 {
-  "versionCode": 448,
-  "versionName": "0.5.228",
-  "notes": "脚本里的「大模型决策」步骤在敏感应用（微信/支付宝/银行）不再上传整屏文字与 OCR，只上报可点控件短标签；这条路的模型输出也能被「停止」立刻中断",
+  "versionCode": 449,
+  "versionName": "0.5.229",
+  "notes": "修「原地打转自检」失效：同一目标反复点失败时签名带着「未生效」/「换招成功」后缀，重复计数永远停在 1，3 次提醒和 8 次自动收尾都不触发；现在签名只取动作+目标",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "2ffc91360c9af1e94368ee6cb23cae4537926733998a5788d909632ed90d07a9",
-  "size": 9151845,
+  "sha256": "f0d7d12a7c7cf20a67bb463b908db265434cf6190bf2af1f1a16157a587a53be",
+  "size": 9151673,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
