@@ -1,9 +1,9 @@
 {
-  "versionCode": 447,
-  "versionName": "0.5.227",
-  "notes": "点「停止」能立刻中断正在流式输出的模型回答，不再等整段说完；已停止时不再切备用通道重发请求；任务报告生成/自动归档改到后台线程，点导出不再卡主线程",
+  "versionCode": 448,
+  "versionName": "0.5.228",
+  "notes": "脚本里的「大模型决策」步骤在敏感应用（微信/支付宝/银行）不再上传整屏文字与 OCR，只上报可点控件短标签；这条路的模型输出也能被「停止」立刻中断",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "35434a81b91ec4c840cd2341db76de35079b699fa0df10bccb44513b5a005bb1",
-  "size": 9151449,
+  "sha256": "2ffc91360c9af1e94368ee6cb23cae4537926733998a5788d909632ed90d07a9",
+  "size": 9151845,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
