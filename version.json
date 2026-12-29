@@ -1,9 +1,9 @@
 {
-  "versionCode": 444,
-  "versionName": "0.5.224",
-  "notes": "严格级别的高风险词不再漏掉内容描述（「确定」按钮描述写着「发送」也会拦下）；摇一摇选目标与预演可读性判定沿用上版修正",
+  "versionCode": 445,
+  "versionName": "0.5.225",
+  "notes": "AI 一句话建规则的清洗环节补全规则属性：任务链/白名单/分组/任一满足/颜色/失败重试/分段执行不再被静默丢弃；Webhook 自定义请求头保留；老短信条件可正常解析",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d34cc8e0b6700b931178131c8b0e588dda17cb3e4a1fb8431328d8c7efa4e7de",
-  "size": 9149505,
+  "sha256": "c3d671f148c75735bea4c35ae4a21cdab9824ea53dcb1cba25f5cf89518744e5",
+  "size": 9150109,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
