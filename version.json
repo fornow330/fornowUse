@@ -1,9 +1,9 @@
 {
-  "versionCode": 461,
-  "versionName": "0.5.241",
-  "notes": "云模板列表新增「规则包详情」：版本/条数/指纹前16位/来源主机/同步时间/缓存大小，未同步不编造字段；新增 3 条单测，共 313 条 0 失败",
+  "versionCode": 462,
+  "versionName": "0.5.242",
+  "notes": "删除与默认表 100% 重复的 values-zh（默认已是中文，纯重复体积）；断点续跑缺 max 字段时默认 30 而非被夹成 1 步；新增 locale 守卫单测，共 314 条 0 失败",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "048927639c0eaaf111563fb3112558e66708e6b65d11d0e1a8522e904335a702",
-  "size": 9155381,
+  "sha256": "d9310e4ad04cc7c709c6256eeeca1f279a381abbcea6c566b4ed858f8fea1d49",
+  "size": 9152169,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
