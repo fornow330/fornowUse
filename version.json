@@ -1,9 +1,9 @@
 {
-  "versionCode": 453,
-  "versionName": "0.5.233",
-  "notes": "性能/精简：新增 util/RegexCache（200 条 LRU + 非法模式负缓存），Anchor.matchesText 与通知条件的正则改为共用这一份编译缓存——原来这两处在「每个界面元素」「每条通知」上就地 Regex(pattern) 反复编译同一个模式；通知侧自带的第二份缓存一并撤掉。新增 5 条单测（实例复用/非法模式/上限/Anchor 命中口径/编译耗时对比）。",
+  "versionCode": 454,
+  "versionName": "0.5.234",
+  "notes": "性能/精简：读屏快照 snapshotElements 里 isClickable/isEditable/isScrollable/isVisibleToUser 原来同一节点要读两三遍（每次都是一次跨进程调用），改为 NodeFlags 读一次共用；首轮遍历与越界补轮的 12 字段构造统一到 elementOf，补轮先判配额再读属性。新增静态守卫单测防回潮。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "b0f4873d4dc2cad1d70ec186db3bc8d0c6e1dbf1c82d808d69f7cca8cd887398",
-  "size": 9152077,
+  "sha256": "ad0595279d4561854338c605be8813ae9d8cad954840a36c26f6676aab1879e8",
+  "size": 9152141,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
