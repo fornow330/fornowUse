@@ -1,9 +1,9 @@
 {
-  "versionCode": 459,
-  "versionName": "0.5.239",
-  "notes": "规则卡片新增「上次触发」时间（失败标记与时间同源）；无统计不显示、时间回拨不编造时刻；新增 3 条单测，共 306 条 0 失败",
+  "versionCode": 460,
+  "versionName": "0.5.240",
+  "notes": "新增「试跑条件」：只判条件、不执行动作，逐条给出此刻满不满足；事件型/延时/识图类标明不预判，服务未连接不误报不满足；新增 4 条单测，共 310 条 0 失败",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "28b2a1730c31a82b471224f5db862d0a7f6c6a36b206812886e70d0907ee7ab0",
-  "size": 9152581,
+  "sha256": "ab499dbb4f389e19680776a6f9bae6bcf7e10ccafabf0c1785dbc24131c64746",
+  "size": 9154717,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
