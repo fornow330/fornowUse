@@ -1,9 +1,9 @@
 {
-  "versionCode": 443,
-  "versionName": "0.5.223",
-  "notes": "摇一摇：上次那条规则被删/停用时不再误报「没跑过」，只剩一条就直接跑它；预演：文字少但能走 OCR 的页面不再被判「会卡在页面可读性」",
+  "versionCode": 444,
+  "versionName": "0.5.224",
+  "notes": "严格级别的高风险词不再漏掉内容描述（「确定」按钮描述写着「发送」也会拦下）；摇一摇选目标与预演可读性判定沿用上版修正",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "9c9b7682ecd29cc273bbbdeeaca56ea23400acecb592f5b320cddf42a493eb7a",
-  "size": 9149549,
+  "sha256": "d34cc8e0b6700b931178131c8b0e588dda17cb3e4a1fb8431328d8c7efa4e7de",
+  "size": 9149505,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
