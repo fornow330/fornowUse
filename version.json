@@ -1,9 +1,9 @@
 {
-  "versionCode": 445,
-  "versionName": "0.5.225",
-  "notes": "AI 一句话建规则的清洗环节补全规则属性：任务链/白名单/分组/任一满足/颜色/失败重试/分段执行不再被静默丢弃；Webhook 自定义请求头保留；老短信条件可正常解析",
+  "versionCode": 446,
+  "versionName": "0.5.226",
+  "notes": "新增「暂停自动触发」在主界面有入口，并支持暂停 1 小时/到明早 8 点按时自动恢复；修「复制一条」副本继承任务链导致下游多跑；Webhook 请求头名称非法不再让整条请求失败",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c3d671f148c75735bea4c35ae4a21cdab9824ea53dcb1cba25f5cf89518744e5",
-  "size": 9150109,
+  "sha256": "5e95cd1735db1d98517b1c7b403898a2982546c184c45719a4c93cf063150b2c",
+  "size": 9151241,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
