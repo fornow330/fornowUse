@@ -1,9 +1,9 @@
 {
-  "versionCode": 452,
-  "versionName": "0.5.232",
-  "notes": "性能：找字/等文字把标签归一化（trim+小写+标点正则）从每轮 160 条重算改为 capture 时预归一化，实测该段扫描 43ms→5ms（约 8.6x）；编辑距离改为短串作列，DP 复用缓冲只到 min(len)+1；节点树与 OCR 两条候选路径合并为 consider()，命中口径唯一。新增幂等/对称/性能回归单测 3 条。",
+  "versionCode": 453,
+  "versionName": "0.5.233",
+  "notes": "性能/精简：新增 util/RegexCache（200 条 LRU + 非法模式负缓存），Anchor.matchesText 与通知条件的正则改为共用这一份编译缓存——原来这两处在「每个界面元素」「每条通知」上就地 Regex(pattern) 反复编译同一个模式；通知侧自带的第二份缓存一并撤掉。新增 5 条单测（实例复用/非法模式/上限/Anchor 命中口径/编译耗时对比）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e9715fcc21c550365d3bfd073b893fdba93a2a3603bbb4b88cc91daa5a331e7e",
-  "size": 9151825,
+  "sha256": "b0f4873d4dc2cad1d70ec186db3bc8d0c6e1dbf1c82d808d69f7cca8cd887398",
+  "size": 9152077,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
