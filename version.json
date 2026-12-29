@@ -1,9 +1,9 @@
 {
-  "versionCode": 456,
-  "versionName": "0.5.236",
-  "notes": "修复：长操作里 element_index 越界后的「按文字重找」只认 text，图标按钮（文字空、靠 desc 认）永远补不中导致反复重试；统一成 util/LabelMatch（文字或描述），批量点击共用同一口径。同时越界且没有文字可找时不再白扫一屏（省一次整树遍历）。新增口径单测 2 条。",
+  "versionCode": 457,
+  "versionName": "0.5.237",
+  "notes": "整批节点回收统一到 SnapshotRecycle.all 单一入口（11 处调用点合并，新增两条静态守卫单测）；版本 0.5.237，单测 301 条 0 失败",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "50f3663bd8d06acc2ae6907616561cbfa2bf820fc2bbe829c06b3ec94689b3e0",
-  "size": 9152505,
+  "sha256": "47062735149f28f1cd83ba0c202bb19378e19cc5a748e9f2eb2c681ee3a9e86d",
+  "size": 9152585,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
