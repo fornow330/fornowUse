@@ -1,9 +1,9 @@
 {
-  "versionCode": 472,
-  "versionName": "0.5.252",
-  "notes": "前置条件二次校验不再重复等待：执行中只判「此刻」，延时不再翻倍、等文字不再多等一轮；门槛原因带时间段实判说明",
+  "versionCode": 473,
+  "versionName": "0.5.253",
+  "notes": "前置条件可用性口径统一：短信前置不再被当成可用（会让规则永远不跑），编辑页与拦截原因分开说明",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "25ede6c20a424691a2521ca6641446175c5bcea729e486eecdcf7306815f635a",
-  "size": 9155393,
+  "sha256": "5b2df1395451c0d6944ebfaba96c220a2a5dc2a163466bd57f8d3b1c8ff1558f",
+  "size": 9155461,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
