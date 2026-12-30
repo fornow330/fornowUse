@@ -1,9 +1,9 @@
 {
-  "versionCode": 469,
-  "versionName": "0.5.249",
-  "notes": "0.5.249：把「点运行没反应」的真实原因铺到全部手动入口。桌面快捷方式、卡片「立即运行」、悬浮球一键运行、快捷磁贴、桌面小组件、摇一摇全部改用 fireWhy，被拒就说停用/暂停/没动作/任务链成环/服务没起来；悬浮球原来先弹「运行「X」」再派发，等于谎报成功，改成先派发再报结果；摇一摇被拒也弹提示（原来只写日志，晃半天以为摇一摇坏了）。333 条单测 0 失败，lint 0 error。",
+  "versionCode": 470,
+  "versionName": "0.5.250",
+  "notes": "试跑条件并入前置门槛：显示全部满足/任一满足模式下的门槛判定，条件全绿但门槛不过时会明确说明不会执行",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "6e974df45d819208dc4a03be178f63745b5af34ec303dd4f4ee33365d47ae221",
-  "size": 9154409,
+  "sha256": "d4fe2f1038326732b1789b7d4fa281feb7ca26463041818586672bf0cf95fa65",
+  "size": 9154885,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
