@@ -1,9 +1,9 @@
 {
-  "versionCode": 468,
-  "versionName": "0.5.248",
-  "notes": "0.5.248：规则「点运行没反应」时给出真实原因。RuleDispatcher 新增 fireWhy（返回空串=已启动），被拒时带一句人话：停用状态 / 全局暂停 / 没有动作 / 任务链已连跑 12 环可能成环 / 3 秒内刚跑过防重复 / 服务没起来（后台限制）；卡片菜单「立即运行」改用 fireWhy 弹真实原因，不再一律说「规则已停用或系统拒绝后台执行」。原 fire() 语义不变（转调 fireWhy.isEmpty），12 处调用点零改动。新增 4 条断言，333 条单测 0 失败。",
+  "versionCode": 469,
+  "versionName": "0.5.249",
+  "notes": "0.5.249：把「点运行没反应」的真实原因铺到全部手动入口。桌面快捷方式、卡片「立即运行」、悬浮球一键运行、快捷磁贴、桌面小组件、摇一摇全部改用 fireWhy，被拒就说停用/暂停/没动作/任务链成环/服务没起来；悬浮球原来先弹「运行「X」」再派发，等于谎报成功，改成先派发再报结果；摇一摇被拒也弹提示（原来只写日志，晃半天以为摇一摇坏了）。333 条单测 0 失败，lint 0 error。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "249de3c86171a995750a4d94a6db8e603b49ae15675b4c1f1b7cfa38568588a8",
-  "size": 9154349,
+  "sha256": "6e974df45d819208dc4a03be178f63745b5af34ec303dd4f4ee33365d47ae221",
+  "size": 9154409,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
