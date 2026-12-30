@@ -1,9 +1,9 @@
 {
-  "versionCode": 463,
-  "versionName": "0.5.243",
-  "notes": "0.5.243：找图灰度缓冲按屏幕/模板两档线程复用，单次 find 少约 1.5 MB 垃圾（0.4 秒轮询下 30 秒省约 100 MB 分配压力），判定口径与命中位置不变；新增找图几何/阈值 3 项断言（317 条单测 0 失败）。",
+  "versionCode": 464,
+  "versionName": "0.5.244",
+  "notes": "0.5.244：修规则行图标的老布局回落分支（tvIcon 早已是 FrameLayout，强转 TextView 恒为 null，老布局那行图标填不上），改为运行时类型判断；首次跑通 lintRelease（0 error，android:tint 降为 warning 并写明理由：悬浮球面板是纯框架 ImageView，app:tint 会被忽略）；新增 3 条行图标绑定断言，320 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "de0c7ecce508df9e2607c048bcb5b7207697ee52ad6d7d5957e2f5f8cb59193b",
-  "size": 9151977,
+  "sha256": "bdec3aa3779a2b3b8c8cb695e5c149e2d96a76e707c0a8623ac9bf0b8ac692cd",
+  "size": 9151973,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
