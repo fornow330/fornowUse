@@ -1,9 +1,9 @@
 {
-  "versionCode": 466,
-  "versionName": "0.5.246",
-  "notes": "0.5.246：新增「定时规则下次触发」提示。规则卡片「试跑条件」里，时间触发这一条不再只说「事件型不参与」，而是直接给出下次触发时刻（形如「12-31 08:00 周四」），并且和真正排闹钟用同一个函数算，界面说法与调度不会打架；时分写法非法、星期值非法都会在文案里说明「实际按 08:00 / 每天处理」。新增 5 条断言（固定 2026-12-30 周三 10:00 为基准，不受运行日期影响），325 条单测 0 失败。",
+  "versionCode": 467,
+  "versionName": "0.5.247",
+  "notes": "0.5.247：试跑条件把「时间段」和「每隔 N 分钟」也说清楚了。时间段判定收成 GateChecker.timeWindow 一个出口，同时返回成不成立与人话原因（在窗内 / 不在窗内 / 今天不在生效星期 / 写法无效），gate 判定与界面说明不可能再各说各话；间隔触发补一句「要留在后台，省电策略可能掐掉」。新增 4 条断言（相对当前时刻造窗，含「说明与 stateOk 同源」一致性检查），329 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "be528ac31353fa3db36cb3221e0fdbc14cf7a90e1cccfb2a667242c096266560",
-  "size": 9153625,
+  "sha256": "9d3c2a2acd88fc479daea8bdf85606b13fd4e49f17a334f004ff2d225c780dfc",
+  "size": 9153957,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
