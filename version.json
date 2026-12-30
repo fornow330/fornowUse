@@ -1,9 +1,9 @@
 {
-  "versionCode": 474,
-  "versionName": "0.5.254",
-  "notes": "任一满足判定口径收紧：延时不再被算作判定项、也不再写进失败原因；轮询里找字/找图降到约 1.2 秒一次，等待期少掉约 2/3 截图与 OCR",
+  "versionCode": 475,
+  "versionName": "0.5.255",
+  "notes": "条件试跑支持分段规则：逐段判定段内条件与前置，并提示顶层条件不参与执行；空段明确标注每轮必跑",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "6b8c8b275063c8a2a6e2d036b5203d87df6ec63a80024fdde44321d97d9e13fa",
-  "size": 9156049,
+  "sha256": "13be8181567cd5a107cc537cc757776942d6ac956d7634b93897ce9309ae8d02",
+  "size": 9156865,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
