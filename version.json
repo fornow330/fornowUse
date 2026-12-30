@@ -1,9 +1,9 @@
 {
-  "versionCode": 467,
-  "versionName": "0.5.247",
-  "notes": "0.5.247：试跑条件把「时间段」和「每隔 N 分钟」也说清楚了。时间段判定收成 GateChecker.timeWindow 一个出口，同时返回成不成立与人话原因（在窗内 / 不在窗内 / 今天不在生效星期 / 写法无效），gate 判定与界面说明不可能再各说各话；间隔触发补一句「要留在后台，省电策略可能掐掉」。新增 4 条断言（相对当前时刻造窗，含「说明与 stateOk 同源」一致性检查），329 条单测 0 失败。",
+  "versionCode": 468,
+  "versionName": "0.5.248",
+  "notes": "0.5.248：规则「点运行没反应」时给出真实原因。RuleDispatcher 新增 fireWhy（返回空串=已启动），被拒时带一句人话：停用状态 / 全局暂停 / 没有动作 / 任务链已连跑 12 环可能成环 / 3 秒内刚跑过防重复 / 服务没起来（后台限制）；卡片菜单「立即运行」改用 fireWhy 弹真实原因，不再一律说「规则已停用或系统拒绝后台执行」。原 fire() 语义不变（转调 fireWhy.isEmpty），12 处调用点零改动。新增 4 条断言，333 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "9d3c2a2acd88fc479daea8bdf85606b13fd4e49f17a334f004ff2d225c780dfc",
-  "size": 9153957,
+  "sha256": "249de3c86171a995750a4d94a6db8e603b49ae15675b4c1f1b7cfa38568588a8",
+  "size": 9154349,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
