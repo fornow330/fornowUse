@@ -1,9 +1,9 @@
 {
-  "versionCode": 462,
-  "versionName": "0.5.242",
-  "notes": "删除与默认表 100% 重复的 values-zh（默认已是中文，纯重复体积）；断点续跑缺 max 字段时默认 30 而非被夹成 1 步；新增 locale 守卫单测，共 314 条 0 失败",
+  "versionCode": 463,
+  "versionName": "0.5.243",
+  "notes": "0.5.243：找图灰度缓冲按屏幕/模板两档线程复用，单次 find 少约 1.5 MB 垃圾（0.4 秒轮询下 30 秒省约 100 MB 分配压力），判定口径与命中位置不变；新增找图几何/阈值 3 项断言（317 条单测 0 失败）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d9310e4ad04cc7c709c6256eeeca1f279a381abbcea6c566b4ed858f8fea1d49",
-  "size": 9152169,
+  "sha256": "de0c7ecce508df9e2607c048bcb5b7207697ee52ad6d7d5957e2f5f8cb59193b",
+  "size": 9151977,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
