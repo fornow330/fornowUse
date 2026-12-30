@@ -1,9 +1,9 @@
 {
-  "versionCode": 464,
-  "versionName": "0.5.244",
-  "notes": "0.5.244：修规则行图标的老布局回落分支（tvIcon 早已是 FrameLayout，强转 TextView 恒为 null，老布局那行图标填不上），改为运行时类型判断；首次跑通 lintRelease（0 error，android:tint 降为 warning 并写明理由：悬浮球面板是纯框架 ImageView，app:tint 会被忽略）；新增 3 条行图标绑定断言，320 条单测 0 失败。",
+  "versionCode": 465,
+  "versionName": "0.5.245",
+  "notes": "0.5.245：按 lint 报告做无障碍与精简（android:tint 保留理由见 app/lint.xml）。规则行「⋮ / 运行 / 删除 / 添加条件 / 添加条件组 / 添加动作」六个图标按钮补 contentDescription，TalkBack 现在念得出来；悬浮球面板与规则线稿共 13 处纯装饰图标标 importantForAccessibility=no，不再抢朗读焦点。小组件、悬浮球「暂停自动」与设置页三个链接标题改为字符串资源。删掉 minSdk 26 下恒真的旧版 stopForeground 分支与 9 条无引用符号字符串。lint 警告 60→40、0 error；320 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "bdec3aa3779a2b3b8c8cb695e5c149e2d96a76e707c0a8623ac9bf0b8ac692cd",
-  "size": 9151973,
+  "sha256": "8ce554cc43426dfa0a16435f5c483e6c82318b8cf8cf80592a3813afa93c8857",
+  "size": 9152773,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
