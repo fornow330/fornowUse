@@ -1,9 +1,9 @@
 {
-  "versionCode": 475,
-  "versionName": "0.5.255",
-  "notes": "条件试跑支持分段规则：逐段判定段内条件与前置，并提示顶层条件不参与执行；空段明确标注每轮必跑",
+  "versionCode": 476,
+  "versionName": "0.5.256",
+  "notes": "分段规则每段前置改走与顶层同一口径：短信前置给出「已下线、建议删掉」的明确原因，时间段写法无效/事件型条件不再静默跳过；段条件残留短信条件时日志直接点明这一段永不执行",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "13be8181567cd5a107cc537cc757776942d6ac956d7634b93897ce9309ae8d02",
-  "size": 9156865,
+  "sha256": "7756396686a48c93feede978571a346ffc8bd3179bcbda885ed700a12415ebd8",
+  "size": 9157057,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
