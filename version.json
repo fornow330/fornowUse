@@ -1,9 +1,9 @@
 {
-  "versionCode": 465,
-  "versionName": "0.5.245",
-  "notes": "0.5.245：按 lint 报告做无障碍与精简（android:tint 保留理由见 app/lint.xml）。规则行「⋮ / 运行 / 删除 / 添加条件 / 添加条件组 / 添加动作」六个图标按钮补 contentDescription，TalkBack 现在念得出来；悬浮球面板与规则线稿共 13 处纯装饰图标标 importantForAccessibility=no，不再抢朗读焦点。小组件、悬浮球「暂停自动」与设置页三个链接标题改为字符串资源。删掉 minSdk 26 下恒真的旧版 stopForeground 分支与 9 条无引用符号字符串。lint 警告 60→40、0 error；320 条单测 0 失败。",
+  "versionCode": 466,
+  "versionName": "0.5.246",
+  "notes": "0.5.246：新增「定时规则下次触发」提示。规则卡片「试跑条件」里，时间触发这一条不再只说「事件型不参与」，而是直接给出下次触发时刻（形如「12-31 08:00 周四」），并且和真正排闹钟用同一个函数算，界面说法与调度不会打架；时分写法非法、星期值非法都会在文案里说明「实际按 08:00 / 每天处理」。新增 5 条断言（固定 2026-12-30 周三 10:00 为基准，不受运行日期影响），325 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8ce554cc43426dfa0a16435f5c483e6c82318b8cf8cf80592a3813afa93c8857",
-  "size": 9152773,
+  "sha256": "be528ac31353fa3db36cb3221e0fdbc14cf7a90e1cccfb2a667242c096266560",
+  "size": 9153625,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
