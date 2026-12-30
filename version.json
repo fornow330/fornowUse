@@ -1,9 +1,9 @@
 {
-  "versionCode": 473,
-  "versionName": "0.5.253",
-  "notes": "前置条件可用性口径统一：短信前置不再被当成可用（会让规则永远不跑），编辑页与拦截原因分开说明",
+  "versionCode": 474,
+  "versionName": "0.5.254",
+  "notes": "任一满足判定口径收紧：延时不再被算作判定项、也不再写进失败原因；轮询里找字/找图降到约 1.2 秒一次，等待期少掉约 2/3 截图与 OCR",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5b2df1395451c0d6944ebfaba96c220a2a5dc2a163466bd57f8d3b1c8ff1558f",
-  "size": 9155461,
+  "sha256": "6b8c8b275063c8a2a6e2d036b5203d87df6ec63a80024fdde44321d97d9e13fa",
+  "size": 9156049,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
