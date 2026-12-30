@@ -1,9 +1,9 @@
 {
-  "versionCode": 470,
-  "versionName": "0.5.250",
-  "notes": "试跑条件并入前置门槛：显示全部满足/任一满足模式下的门槛判定，条件全绿但门槛不过时会明确说明不会执行",
+  "versionCode": 471,
+  "versionName": "0.5.251",
+  "notes": "跨午夜时间段修正：22:00–06:00 这类窗口凌晨一截按昨天算生效星期，勾周一不再漏跑周二凌晨",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "d4fe2f1038326732b1789b7d4fa281feb7ca26463041818586672bf0cf95fa65",
-  "size": 9154885,
+  "sha256": "5b77491a3f9b1370631dad5d7e6bcbd327de7ced07103bbfa253016de984d3f3",
+  "size": 9155033,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
