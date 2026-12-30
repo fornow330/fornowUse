@@ -1,9 +1,9 @@
 {
-  "versionCode": 471,
-  "versionName": "0.5.251",
-  "notes": "跨午夜时间段修正：22:00–06:00 这类窗口凌晨一截按昨天算生效星期，勾周一不再漏跑周二凌晨",
+  "versionCode": 472,
+  "versionName": "0.5.252",
+  "notes": "前置条件二次校验不再重复等待：执行中只判「此刻」，延时不再翻倍、等文字不再多等一轮；门槛原因带时间段实判说明",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "5b77491a3f9b1370631dad5d7e6bcbd327de7ced07103bbfa253016de984d3f3",
-  "size": 9155033,
+  "sha256": "25ede6c20a424691a2521ca6641446175c5bcea729e486eecdcf7306815f635a",
+  "size": 9155393,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
