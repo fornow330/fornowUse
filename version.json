@@ -1,9 +1,9 @@
 {
-  "versionCode": 476,
-  "versionName": "0.5.256",
-  "notes": "分段规则每段前置改走与顶层同一口径：短信前置给出「已下线、建议删掉」的明确原因，时间段写法无效/事件型条件不再静默跳过；段条件残留短信条件时日志直接点明这一段永不执行",
+  "versionCode": 477,
+  "versionName": "0.5.257",
+  "notes": "触发扫描覆盖段内条件：定时/通知/开机/间隔/离开应用放在某一段里也能正常触发（原来只读顶层条件，这类规则永远不响）；卡片「下次」一并按段内定时计算；段里加事件型条件时会明确提示它同时是触发条件",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "7756396686a48c93feede978571a346ffc8bd3179bcbda885ed700a12415ebd8",
-  "size": 9157057,
+  "sha256": "1adf7859249bcfa9b51f1c857e73fc56150ffbb6c4b1c87cec25509b96259b3c",
+  "size": 9157465,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
