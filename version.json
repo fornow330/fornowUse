@@ -1,9 +1,9 @@
 {
-  "versionCode": 481,
-  "versionName": "0.5.261",
-  "notes": "时间段起止填成同一分钟不再静默失效：判定与卡片都标明「只有这一分钟」，保存时弹提示；另含 388 条单测、lint 0 error。",
+  "versionCode": 482,
+  "versionName": "0.5.262",
+  "notes": "导出 CSV 防公式注入（=+@- 开头的格子不再被 Excel/WPS 当公式执行，纯数字不误转义）；分段规则试跑清单写明段前置固定全部满足、不受顶层「任一满足」影响；395 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "dffb721af2d501d8beb054a8195520c6be0401e9decec99f548acf574c12a47d",
-  "size": 9157413,
+  "sha256": "e539442483fcc17230fcf19d2a573ff67360fe93c84b5156ad8ebac32be9ad28",
+  "size": 9157901,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
