@@ -1,9 +1,9 @@
 {
-  "versionCode": 488,
-  "versionName": "0.5.268",
-  "notes": "备份恢复保留规则原 id：原实现无条件换新 UUID，恢复后任务链 nextOnSuccess/nextOnFail、桌面快捷方式、小组件、冷却、历史全断且无提示，同机反复恢复还会堆出重名规则。新增 RuleImport 纯函数收敛 id 分配与链重连：备份恢复保留 id（同 id 覆盖前弹确认，旧版进历史）；粘贴/扫码导入仍换新 id，但同批内的链改为映射到新 id，指向本机不存在规则的链清空并在 Toast 报数。新增 RuleImportTest(5)。",
+  "versionCode": 489,
+  "versionName": "0.5.269",
+  "notes": "删规则时清掉指向它的任务链：原实现删完规则，其它规则 nextOnSuccess/nextOnFail 仍指向已删 id，RunService 只落一行「任务链目标规则不存在」的日志，用户感受是「A 跑成功了 B 却没动」。RuleStore 新增 chainedTo/clearChainsTo，delete 内一并断开并写日志；首页与编辑页删除确认弹层先说清「N 条规则的任务链指向它」，删完 Toast 报断开条数。新增 ChainDeleteTest(3)。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "4fbc8f4baf4f1e21ddb816cd35bc3fd0c96a3453925a2bf8a4d84112ef22e24a",
-  "size": 9160705,
+  "sha256": "7642929a78d864971cacdc5b1102858322303ebc20550747782708fa86f41f1f",
+  "size": 9161181,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
