@@ -1,9 +1,9 @@
 {
-  "versionCode": 484,
-  "versionName": "0.5.264",
-  "notes": "界面锁心跳补到规则/脚本两条路径：延时、等文字、暂停、等接管这些长等待会持续刷锁，不再被看门狗 10 分钟后误判僵死、让另一条规则插进来同时点屏；延时条件改分片等待，中途可按停止。399 条单测 0 失败。",
+  "versionCode": 485,
+  "versionName": "0.5.265",
+  "notes": "悬浮球「暂停」对规则执行也生效了（原来只有脚本回放检查这个标志，规则照样点到底、提示却写已暂停）；按钮文案从「暂停回放」改为「暂停执行」，暂停期间保持界面锁心跳。401 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "104e74d03c9998afb7c78144ef1b5b5e18af75b43c348e4b56544e80a4a17f79",
-  "size": 9158585,
+  "sha256": "6d8560a8becc045fcd15c1efab5b9adfcef488395d7ece83f82555d5ca75c5c5",
+  "size": 9159233,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
