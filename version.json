@@ -1,9 +1,9 @@
 {
-  "versionCode": 486,
-  "versionName": "0.5.266",
-  "notes": "手动停止不再算作失败：不点亮「上次失败」、不顺着 nextOnFail 去跑下一条规则、汇总通知显示「已停止」而不是「失败」；界面被占用/冷却内的跳过也不再记成失败。402 条单测 0 失败。",
+  "versionCode": 487,
+  "versionName": "0.5.267",
+  "notes": "删脚本前先用 RuleStore.byActionScript 列出正在引用它的规则（含分段规则），单条删除确认弹层写清数量与规则名、删完 Toast 报受影响条数；批量删除先聚合并去重受影响的规则名，删完长提示「N 条规则需要重新选脚本」。原实现只有一句笼统的「如果规则里引用了它，需要重新选脚本」，用户不知道是哪几条。新增 ScriptRefWarningTest。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "8f7243164b14d3952de3315e4c836c28bb0dcf84b130757054b31abe84c8a27b",
-  "size": 9159501,
+  "sha256": "153ca5912e2654d7b9beb36dbc9f75ac36110dfd2852bee288788f9937839551",
+  "size": 9159913,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
