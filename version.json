@@ -1,9 +1,9 @@
 {
-  "versionCode": 480,
-  "versionName": "0.5.260",
-  "notes": "断点续跑不再随版本号作废：断点格式版本独立（CKPT_SCHEMA），小版本升级后可正常「继续上次任务」；另含 383 条单测、lint 0 error。",
+  "versionCode": 481,
+  "versionName": "0.5.261",
+  "notes": "时间段起止填成同一分钟不再静默失效：判定与卡片都标明「只有这一分钟」，保存时弹提示；另含 388 条单测、lint 0 error。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1219cc63546f205638c440c0bc98c56e3e9efecd624935455aa65f6ac8cfc7da",
-  "size": 9157237,
+  "sha256": "dffb721af2d501d8beb054a8195520c6be0401e9decec99f548acf574c12a47d",
+  "size": 9157413,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
