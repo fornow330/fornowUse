@@ -1,9 +1,9 @@
 {
-  "versionCode": 489,
-  "versionName": "0.5.269",
-  "notes": "删规则时清掉指向它的任务链：原实现删完规则，其它规则 nextOnSuccess/nextOnFail 仍指向已删 id，RunService 只落一行「任务链目标规则不存在」的日志，用户感受是「A 跑成功了 B 却没动」。RuleStore 新增 chainedTo/clearChainsTo，delete 内一并断开并写日志；首页与编辑页删除确认弹层先说清「N 条规则的任务链指向它」，删完 Toast 报断开条数。新增 ChainDeleteTest(3)。",
+  "versionCode": 490,
+  "versionName": "0.5.270",
+  "notes": "补上「执行其他规则」动作对规则的引用：「删规则」前只查任务链 nextOnSuccess/nextOnFail，动作里嵌的引用全漏——删完那条规则的「执行其他规则」跑到那一步就是「规则不存在」，界面上看不出牵连。新增 Rule.usesRule（含分段动作）与 RuleStore.actionRefsTo，delete 时在日志点名受牵连规则（不替用户改动作序列）；首页与编辑页删除确认同时列出「N 条任务链指向它」与「N 条动作引用了它」，删完 Toast 分别报数；编辑页动作行若目标规则已删，详情直接标「目标规则已删除，这个动作会失败」。新增 RuleActionRefTest(2)。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "7642929a78d864971cacdc5b1102858322303ebc20550747782708fa86f41f1f",
-  "size": 9161181,
+  "sha256": "704a77a835f3715cb5dcec9ba8e05ae37165331d54f5cdb609456def36129ef3",
+  "size": 9162081,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
