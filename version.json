@@ -1,9 +1,9 @@
 {
-  "versionCode": 487,
-  "versionName": "0.5.267",
-  "notes": "删脚本前先用 RuleStore.byActionScript 列出正在引用它的规则（含分段规则），单条删除确认弹层写清数量与规则名、删完 Toast 报受影响条数；批量删除先聚合并去重受影响的规则名，删完长提示「N 条规则需要重新选脚本」。原实现只有一句笼统的「如果规则里引用了它，需要重新选脚本」，用户不知道是哪几条。新增 ScriptRefWarningTest。",
+  "versionCode": 488,
+  "versionName": "0.5.268",
+  "notes": "备份恢复保留规则原 id：原实现无条件换新 UUID，恢复后任务链 nextOnSuccess/nextOnFail、桌面快捷方式、小组件、冷却、历史全断且无提示，同机反复恢复还会堆出重名规则。新增 RuleImport 纯函数收敛 id 分配与链重连：备份恢复保留 id（同 id 覆盖前弹确认，旧版进历史）；粘贴/扫码导入仍换新 id，但同批内的链改为映射到新 id，指向本机不存在规则的链清空并在 Toast 报数。新增 RuleImportTest(5)。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "153ca5912e2654d7b9beb36dbc9f75ac36110dfd2852bee288788f9937839551",
-  "size": 9159913,
+  "sha256": "4fbc8f4baf4f1e21ddb816cd35bc3fd0c96a3453925a2bf8a4d84112ef22e24a",
+  "size": 9160705,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
