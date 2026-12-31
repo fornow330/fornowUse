@@ -1,9 +1,9 @@
 {
-  "versionCode": 479,
-  "versionName": "0.5.259",
-  "notes": "分段规则「试跑条件」不再拿顶层条件下结论：顶层条件与前置只作现状展示并注明不参与执行，真正的判定交给逐段清单（原来会误报「现在不会触发」，把人引去改一个不生效的条件）",
+  "versionCode": 480,
+  "versionName": "0.5.260",
+  "notes": "断点续跑不再随版本号作废：断点格式版本独立（CKPT_SCHEMA），小版本升级后可正常「继续上次任务」；另含 383 条单测、lint 0 error。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "64c23ea1080218d7e1a3ad386733a879253211576afb5c9c4f97cc840f195fec",
-  "size": 9157549,
+  "sha256": "1219cc63546f205638c440c0bc98c56e3e9efecd624935455aa65f6ac8cfc7da",
+  "size": 9157237,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
