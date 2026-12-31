@@ -1,9 +1,9 @@
 {
-  "versionCode": 483,
-  "versionName": "0.5.263",
-  "notes": "修正分段规则试跑的口径错误：顶层前置其实每轮都会先判（不成立整轮不跑），原来与顶层条件一起写「不参与执行」；重试日志写明「整条从头再跑、已成功的动作会再做一遍」。396 条单测 0 失败。",
+  "versionCode": 484,
+  "versionName": "0.5.264",
+  "notes": "界面锁心跳补到规则/脚本两条路径：延时、等文字、暂停、等接管这些长等待会持续刷锁，不再被看门狗 10 分钟后误判僵死、让另一条规则插进来同时点屏；延时条件改分片等待，中途可按停止。399 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "aaa02a6cd1be393a31ed8f4489a2701d4f17c0cb007528a6c4f1172a069145cb",
-  "size": 9158033,
+  "sha256": "104e74d03c9998afb7c78144ef1b5b5e18af75b43c348e4b56544e80a4a17f79",
+  "size": 9158585,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
