@@ -1,9 +1,9 @@
 {
-  "versionCode": 482,
-  "versionName": "0.5.262",
-  "notes": "导出 CSV 防公式注入（=+@- 开头的格子不再被 Excel/WPS 当公式执行，纯数字不误转义）；分段规则试跑清单写明段前置固定全部满足、不受顶层「任一满足」影响；395 条单测 0 失败。",
+  "versionCode": 483,
+  "versionName": "0.5.263",
+  "notes": "修正分段规则试跑的口径错误：顶层前置其实每轮都会先判（不成立整轮不跑），原来与顶层条件一起写「不参与执行」；重试日志写明「整条从头再跑、已成功的动作会再做一遍」。396 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "e539442483fcc17230fcf19d2a573ff67360fe93c84b5156ad8ebac32be9ad28",
-  "size": 9157901,
+  "sha256": "aaa02a6cd1be393a31ed8f4489a2701d4f17c0cb007528a6c4f1172a069145cb",
+  "size": 9158033,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
