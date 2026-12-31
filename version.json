@@ -1,9 +1,9 @@
 {
-  "versionCode": 477,
-  "versionName": "0.5.257",
-  "notes": "触发扫描覆盖段内条件：定时/通知/开机/间隔/离开应用放在某一段里也能正常触发（原来只读顶层条件，这类规则永远不响）；卡片「下次」一并按段内定时计算；段里加事件型条件时会明确提示它同时是触发条件",
+  "versionCode": 478,
+  "versionName": "0.5.258",
+  "notes": "段内触发条件补齐配套口径：段里有定时/通知的规则不再被当成「手动规则」（卡片给出启用开关、摘要写真实触发条件）；「一直没触发」提醒、AI 生成规则的确认弹层也按段内条件与段内动作展示",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "1adf7859249bcfa9b51f1c857e73fc56150ffbb6c4b1c87cec25509b96259b3c",
-  "size": 9157465,
+  "sha256": "167d692fb9b6506f07609413f71c6a1e734d76851b0e3e935db18f98e7c41978",
+  "size": 9157449,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
