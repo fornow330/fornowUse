@@ -1,9 +1,9 @@
 {
-  "versionCode": 485,
-  "versionName": "0.5.265",
-  "notes": "悬浮球「暂停」对规则执行也生效了（原来只有脚本回放检查这个标志，规则照样点到底、提示却写已暂停）；按钮文案从「暂停回放」改为「暂停执行」，暂停期间保持界面锁心跳。401 条单测 0 失败。",
+  "versionCode": 486,
+  "versionName": "0.5.266",
+  "notes": "手动停止不再算作失败：不点亮「上次失败」、不顺着 nextOnFail 去跑下一条规则、汇总通知显示「已停止」而不是「失败」；界面被占用/冷却内的跳过也不再记成失败。402 条单测 0 失败。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "6d8560a8becc045fcd15c1efab5b9adfcef488395d7ece83f82555d5ca75c5c5",
-  "size": 9159233,
+  "sha256": "8f7243164b14d3952de3315e4c836c28bb0dcf84b130757054b31abe84c8a27b",
+  "size": 9159501,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
