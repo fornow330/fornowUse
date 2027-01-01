@@ -1,9 +1,9 @@
 {
-  "versionCode": 491,
-  "versionName": "0.5.271",
-  "notes": "段条件里的事件型条件恒成立却无任何提示：通知/定时/开机/间隔/离开应用/手动放进某段的条件里，走到这一段时一律算成立（等于没加限制），用户以为「这段只在收到某通知后才跑」。新增 GateChecker.eventLike 统一口径；ActionRunner.runStages 在评估前点名这几条并给出正确写法（改段前置或放顶层触发）；RulePreview.stages 在试跑对应行上标注「这是段条件，走到这一段一律算成立」。顺带性能：删规则先把任务链/动作引用各查一次再动手，避免每清一条 save 刷新指纹后把全部规则 JSON 重新解析一遍。新增 StageEventConditionTest(3)。",
+  "versionCode": 492,
+  "versionName": "0.5.272",
+  "notes": "审查发现一个整条功能死掉的问题：「只指引、不操作」只有执行侧在读（LongTaskEngine.isAssistOnly，共 11 处分支按它只标注不下发手势），但全工程没有任何 setAssistOnly 调用点——没有入口能打开，这套分支永远是死代码。设置页「AI 与自动化设置」新增「只指引不操作（AI 长操作）」开关，开启后长操作只标出下一步位置、不点击不输入，并写运行日志；副标题说明规则与脚本回放不受影响。新增 AssistOnlySettingTest(2) 锁住存储层契约（默认关、开关往返）。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "4aab109526e6d63a4dba0d7f6484614dadb20b7eff06fdeff96c4b6ac7410d13",
-  "size": 9162573,
+  "sha256": "c0f339f337549a33be75c30b2c6ffaddff16388d5d7fb4fb85e6978deb747f82",
+  "size": 9162861,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
