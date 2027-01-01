@@ -1,9 +1,9 @@
 {
-  "versionCode": 492,
-  "versionName": "0.5.272",
-  "notes": "审查发现一个整条功能死掉的问题：「只指引、不操作」只有执行侧在读（LongTaskEngine.isAssistOnly，共 11 处分支按它只标注不下发手势），但全工程没有任何 setAssistOnly 调用点——没有入口能打开，这套分支永远是死代码。设置页「AI 与自动化设置」新增「只指引不操作（AI 长操作）」开关，开启后长操作只标出下一步位置、不点击不输入，并写运行日志；副标题说明规则与脚本回放不受影响。新增 AssistOnlySettingTest(2) 锁住存储层契约（默认关、开关往返）。",
+  "versionCode": 493,
+  "versionName": "0.5.273",
+  "notes": "隐私口径对齐：运行日志一直做手机号/验证码/身份证打码，但任务报告（要发给别人的 HTML）、每日归档 txt、结果 txt 却是原文带出——步骤备注里写着「验证码 123456」「收件人 13812345678」，一分享就连验证码一起交出去。现在这三处统一走 LogStore.mask，HTML 顺带补了 \" 的转义。新增 ReportMaskTest(2)。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "c0f339f337549a33be75c30b2c6ffaddff16388d5d7fb4fb85e6978deb747f82",
-  "size": 9162861,
+  "sha256": "6dd0af5877e8ad452edb940dc735a0f8534cd2e5fb8f2addbf58d5899d4655e6",
+  "size": 9162889,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
