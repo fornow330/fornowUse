@@ -1,9 +1,9 @@
 {
-  "versionCode": 490,
-  "versionName": "0.5.270",
-  "notes": "补上「执行其他规则」动作对规则的引用：「删规则」前只查任务链 nextOnSuccess/nextOnFail，动作里嵌的引用全漏——删完那条规则的「执行其他规则」跑到那一步就是「规则不存在」，界面上看不出牵连。新增 Rule.usesRule（含分段动作）与 RuleStore.actionRefsTo，delete 时在日志点名受牵连规则（不替用户改动作序列）；首页与编辑页删除确认同时列出「N 条任务链指向它」与「N 条动作引用了它」，删完 Toast 分别报数；编辑页动作行若目标规则已删，详情直接标「目标规则已删除，这个动作会失败」。新增 RuleActionRefTest(2)。",
+  "versionCode": 491,
+  "versionName": "0.5.271",
+  "notes": "段条件里的事件型条件恒成立却无任何提示：通知/定时/开机/间隔/离开应用/手动放进某段的条件里，走到这一段时一律算成立（等于没加限制），用户以为「这段只在收到某通知后才跑」。新增 GateChecker.eventLike 统一口径；ActionRunner.runStages 在评估前点名这几条并给出正确写法（改段前置或放顶层触发）；RulePreview.stages 在试跑对应行上标注「这是段条件，走到这一段一律算成立」。顺带性能：删规则先把任务链/动作引用各查一次再动手，避免每清一条 save 刷新指纹后把全部规则 JSON 重新解析一遍。新增 StageEventConditionTest(3)。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "704a77a835f3715cb5dcec9ba8e05ae37165331d54f5cdb609456def36129ef3",
-  "size": 9162081,
+  "sha256": "4aab109526e6d63a4dba0d7f6484614dadb20b7eff06fdeff96c4b6ac7410d13",
+  "size": 9162573,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
