@@ -1,9 +1,9 @@
 {
-  "versionCode": 493,
-  "versionName": "0.5.273",
-  "notes": "隐私口径对齐：运行日志一直做手机号/验证码/身份证打码，但任务报告（要发给别人的 HTML）、每日归档 txt、结果 txt 却是原文带出——步骤备注里写着「验证码 123456」「收件人 13812345678」，一分享就连验证码一起交出去。现在这三处统一走 LogStore.mask，HTML 顺带补了 \" 的转义。新增 ReportMaskTest(2)。",
+  "versionCode": 494,
+  "versionName": "0.5.274",
+  "notes": "「上次任务改过这些设置 → 全部恢复」会恢复几天前的旧账：亮度/音量的记账本只有 AI 长操作开始时会清空，规则和脚本回放改的设置一直累加（上限 10 条），点一次就把与刚才无关的旧亮度写回屏幕。现在每次顶层执行开始时清账（长操作正在跑时不清，避免规则在旁边触发时把长操作刚记的改动抹掉）。新增 TrackChangesScopeTest(2)。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "6dd0af5877e8ad452edb940dc735a0f8534cd2e5fb8f2addbf58d5899d4655e6",
-  "size": 9162889,
+  "sha256": "0a9c35c739768a4ce569ce3fbec34753043457fa0b3e0c4bfe3df240a9e739fa",
+  "size": 9162873,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
