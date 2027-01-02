@@ -1,9 +1,9 @@
 {
-  "versionCode": 494,
-  "versionName": "0.5.274",
-  "notes": "「上次任务改过这些设置 → 全部恢复」会恢复几天前的旧账：亮度/音量的记账本只有 AI 长操作开始时会清空，规则和脚本回放改的设置一直累加（上限 10 条），点一次就把与刚才无关的旧亮度写回屏幕。现在每次顶层执行开始时清账（长操作正在跑时不清，避免规则在旁边触发时把长操作刚记的改动抹掉）。新增 TrackChangesScopeTest(2)。",
+  "versionCode": 495,
+  "versionName": "0.5.275",
+  "notes": "「读屏文字」动作跑完会无条件弹出自家文字结果页：这个页面是 Activity，一弹就把正在操作的目标应用挤到后台，后面按坐标点的动作全落到自家页面上；通知/定时在后台触发时 Android 10+ 还会直接拒绝启动，等于静默失败。现改为默认不弹，只把文字写进 {屏幕文字}、剪贴板和运行日志；想看结果页可在设置「AI 与自动化设置」里打开。新增 ReadTextPageSettingTest(2)。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "0a9c35c739768a4ce569ce3fbec34753043457fa0b3e0c4bfe3df240a9e739fa",
-  "size": 9162873,
+  "sha256": "4e23a4792c95c800868756664163d55be203cde325676b7c71b5a5c106b0d3f8",
+  "size": 9163197,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
