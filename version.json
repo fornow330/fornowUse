@@ -1,9 +1,9 @@
 {
-  "versionCode": 495,
-  "versionName": "0.5.275",
-  "notes": "「读屏文字」动作跑完会无条件弹出自家文字结果页：这个页面是 Activity，一弹就把正在操作的目标应用挤到后台，后面按坐标点的动作全落到自家页面上；通知/定时在后台触发时 Android 10+ 还会直接拒绝启动，等于静默失败。现改为默认不弹，只把文字写进 {屏幕文字}、剪贴板和运行日志；想看结果页可在设置「AI 与自动化设置」里打开。新增 ReadTextPageSettingTest(2)。",
+  "versionCode": 496,
+  "versionName": "0.5.276",
+  "notes": "① 任务看板同一张表两个口径：「手动停止不计入成功率」，但「最常跑的小时」把用户自己按停止的任务也数了进去（「22点(8次)」里一半没跑完）。统计口径统一到 data/Board，两处同判定。② 预演把「无障碍权限开着但服务没连上」说成「没开，先去设置里开」，用户去设置里看见它已开着只能来回关开；现单独说明并给出有效动作（关一次再打开/重启）。新增 BoardTest(2) 与 PreflightA11yTest(3)。",
   "downloadUrl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd",
-  "sha256": "4e23a4792c95c800868756664163d55be203cde325676b7c71b5a5c106b0d3f8",
-  "size": 9163197,
+  "sha256": "07df54d0a048684cfd150aa8a4b60df0de4f003bd29732f3600ef62d32609d30",
+  "size": 9163285,
   "downurl": "https://my.feishu.cn/file/W4mzbpsUqoaXqcxEiNqcFK3Mncd"
 }
